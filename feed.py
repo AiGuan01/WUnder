@@ -8,6 +8,10 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
     ('gh', 'bitpanda', 'Bitpanda'), ('gh', 'bitmovin', 'Bitmovin'), ('gh', 'planradar', 'PlanRadar'),
     ('gh', 'gostudent', 'GoStudent'), ('gh', 'kununu', 'kununu'), ('gh', 'fiskaly', 'fiskaly'),
     ('gh', 'wolt', 'Wolt'), ('gh', 'sumup', 'SumUp'), ('gh', 'datadog', 'Datadog'),
+    # 主要为了全球远程职位
+    ('gh', 'roblox', 'Roblox'), ('gh', 'dropbox', 'Dropbox'), ('gh', 'labelbox', 'Labelbox'), ('gh', 'instacart', 'Instacart'),
+    ('gh', 'pinterest', 'Pinterest'), ('gh', 'gitlab', 'GitLab'), ('gh', 'canonical', 'Canonical'), ('gh', 'grafanalabs', 'Grafana Labs'),
+    ('gh', 'remotecom', 'Remote'), ('gh', 'mozilla', 'Mozilla'),
     ('sr', 'BoschGroup', 'Bosch'), ('sr', 'RedBull', 'Red Bull'), ('sr', 'Continental', 'Continental'),
     ('sr', 'SIXT', 'SIXT'), ('sr', 'Sportradar', 'Sportradar'), ('sr', 'Eurofins', 'Eurofins'),
     ('sr', 'DeliveryHero', 'Delivery Hero'), ('sr', 'AccorHotel', 'Accor'), ('sr', 'NielsenIQ', 'NielsenIQ'),
@@ -15,6 +19,12 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
 ]
 AUSTRIA = re.compile(r'\b(vienna|wien|austria|österreich|graz|linz|salzburg|innsbruck|klagenfurt)\b', re.I)
 VIENNA = re.compile(r'\b(wien|vienna|wiener neudorf|schwechat|vösendorf|klosterneuburg|mödling|brunn am gebirge)\b', re.I)
+# shortcut: 只看 Greenhouse 的地点和标题；SmartRecruiters 的 remote 标记不可靠（门店工作也会标），等它可靠了再接
+REMOTE = re.compile(r'\bremote\b|home.?based', re.I)
+def no_country(title, place):  # 公司没有限定国家或地区
+    rest = re.sub(r'remote|home.?based|worldwide|anywhere|global|[^a-z]', '', place, flags=re.I)
+    return not rest and not re.search(r'\b(LATAM|USA?|UK|EMEA|APAC|Canada|India)\b', title)
+
 PLZ = json.load(open('plz.json'))
 CITIES = {'wien|vienna': '1010', 'graz': '8010', 'linz': '4020', 'salzburg': '5020', 'innsbruck': '6020', 'klagenfurt': '9020'}
 def points(place, loc):  # 坐标：公司给的优先，其次邮编，最后城市中心
@@ -76,6 +86,7 @@ def pay_quote(text):
     return ''
 
 NUM = r'\d[\d.,]*'
+USD = re.compile(r'\$\s?\d[\d,.]*(?:\s?[-–—]\s?\$\s?\d[\d,.]*)?(?: USD\b| monthly\b| per (?:hour|month|year)\b)+')
 def pay(text):
     # 金额、按月/年/小时、按多少工时算；公司没写的就留空，不猜
     q = pay_quote(text)
@@ -84,7 +95,9 @@ def pay(text):
         near = q[max(0, m.start() - 22):m.start()] + '|' + q[m.end():m.end() + 24]
         per = next((k for k, rx in (('month', r'monat|month'), ('hour', r'pro stunde|per hour'), ('year', r'jahr|year|annual')) if re.search(rx, near, re.I)), '')
         found.append((re.sub(r'(,00|[.,])$', '', m[1] or m[2]), per))
-    if not found: return None
+    if not found:
+        usd = list(dict.fromkeys(USD.findall(text)))
+        return {'text': usd[0] + (' …' if len(usd) > 1 else '')} if usd else None
     amount, per = next((f for f in found if f[1] == 'month'), found[0]) if found[0][1] == 'year' else found[0]
     h = re.search(r'(\d+(?:[.,]\d)?)\s?(?:h\b|Std)', q)
     return {'amount': amount, 'per': per, 'base': h[1] if h else 'full' if re.search(r'vollzeit|full.?time', q, re.I) else ''}
@@ -101,7 +114,7 @@ def start(title, text):
 
 WORDS = {'three': '3', 'drei': '3', 'six': '6', 'sechs': '6', 'eight': '8', 'twelve': '12', 'zwölf': '12'}
 def duration(text):  # 几个月
-    for m in re.finditer(rf'(?:(mindestens|at least|min\.) )?\b(\d+|{"|".join(WORDS)})(?:\s?[-–]\s?(\d+))?[ -](?:Monat|month)', text, re.I):
+    for m in re.finditer(rf'(?:(mindestens|at least|min\.) )?(?<![\d.,$€])\b(\d+|{"|".join(WORDS)})(?:\s?[-–]\s?(\d+))?[ -](?:Monat|months?\b)', text, re.I):
         around = text[max(0, m.start() - 30):m.start()] + '|' + text[m.end():m.end() + 45]
         if re.search(r"nach |with us|previous|experience|erfahrung|probezeit|letzten|last ", around, re.I): continue
         n = WORDS.get(m[2].lower(), m[2])
@@ -128,7 +141,7 @@ def needs(text):  # 语言要求，引用公司原文
 
 def job(jid, title, place, url, api, posted, text, employment='', loc={}):
     street = loc.get('address') or ''
-    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text),
+    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text),
             'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
@@ -136,7 +149,7 @@ def greenhouse(slug, year):
     out = []
     for j in get(base)['jobs']:
         place = j['location']['name']
-        if AUSTRIA.search(place) and wanted(j['title'], '', year):
+        if (AUSTRIA.search(place) or REMOTE.search(f"{place} {j['title']}")) and wanted(j['title'], '', year):
             d = get(f"{base}/{j['id']}")
             out.append(job(f"{slug}-{j['id']}", j['title'], place, j['absolute_url'], f"{base}/{j['id']}", j.get('first_published'), plain(html.unescape(d['content']))))
     return out
@@ -192,6 +205,9 @@ def selftest():
     assert hours('Sales (20-25 Wochenstunden)', '') == '20–25' and hours('', '2.000 € brutto pro Monat für 38,5h/Woche') == '' and hours('', 'ab 20h/Woche') == '20'
     assert needs('Wir sind in Deutschland.\n- Sprachen: gute Deutsch- und Englischkenntnisse') == 'Gute Deutsch- und Englischkenntnisse'
     assert points('Vienna; Klagenfurt; Berlin', {}) == [PLZ['1010'], PLZ['9020']] and points('Hallein', {'postalCode': '5400'}) == [PLZ['5400']] and points('Austria', {}) == []
+    assert duration('between $7,000 - $9,500 monthly') == '' and duration('Dauer: 6 Monate') == '6'
+    assert pay('$40—$45 USD\n$38—$42 USD') == {'text': '$40—$45 USD …'} and pay('is $7,000 - $9,500 monthly.') == {'text': '$7,000 - $9,500 monthly'}
+    assert no_country('Intern', 'Remote') and no_country('Intern', 'Home based - Worldwide') and not no_country('Intern', 'Remote - Ireland') and not no_country('Rep - LATAM', 'Remote')
     old = [{'company': 'Bitpanda', 'checked': 'gestern'}]
     assert merge(old, [None] * len(COMPANIES)) == old
     assert merge(old, [{'company': 'Bitpanda', 'checked': 'heute'}] + [None] * (len(COMPANIES) - 1))[0]['checked'] == 'heute'
@@ -204,4 +220,4 @@ if __name__ == '__main__':
     if not ok: sys.exit('no company could be read, jobs.json unchanged')
     with open('jobs.json', 'w') as f: json.dump(merge(old, new), f, ensure_ascii=False, indent=1)
     jobs = [j for c in ok for j in c['jobs']]
-    print(f'{len(ok)}/{len(new)} companies, {len(jobs)} jobs, {sum(j["near"] for j in jobs)} near Vienna')
+    print(f'{len(ok)}/{len(new)} companies, {len(jobs)} jobs, {sum(j["near"] for j in jobs)} near Vienna, {sum(j["remote"] for j in jobs)} remote worldwide')
