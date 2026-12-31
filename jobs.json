@@ -1,7 +1,7 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -15,6 +15,8 @@
     "title": "Intern, Engineering",
     "place": "Vienna, Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs/5055922101",
     "posted": "2026-12-01",
@@ -33,7 +35,7 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -51,6 +53,8 @@
     "title": "AI Intern - Product, Business & Marketing - Summer 2027 (AI & Beyond Incubator)",
     "place": "Vienna; Klagenfurt; Berlin",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://bitmovin.com/careers/8916614002?gh_jid=8916614002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916614002",
     "posted": "2026-10-26",
@@ -83,6 +87,8 @@
     "title": "Software Engineer Intern - Summer 2027 (AI & Beyond Incubator)",
     "place": "Vienna; Klagenfurt; Berlin",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://bitmovin.com/careers/8916523002?gh_jid=8916523002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916523002",
     "posted": "2026-10-26",
@@ -101,17 +107,17 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -125,6 +131,8 @@
     "title": "Werkstudent Content Quality & Support – Content Operations (m/w/d)",
     "place": "Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5082904101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5082904101",
     "posted": "2026-12-17",
@@ -157,6 +165,8 @@
     "title": "Werkstudent Data Management (m/w/d)",
     "place": "Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5039980101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5039980101",
     "posted": "2026-11-26",
@@ -187,6 +197,8 @@
     "title": "Werkstudent People & Culture (m/w/d)",
     "place": "Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5086858101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5086858101",
     "posted": "2026-12-22",
@@ -209,7 +221,7 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -223,6 +235,8 @@
     "title": "AI Engineering Intern, Summer 2027",
     "place": "Vienna, Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://www.fiskaly.com/jobs/5082225101?gh_jid=5082225101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5082225101",
     "posted": "2026-12-16",
@@ -249,6 +263,8 @@
     "title": "Sales Assistant – New Business (Part-time)",
     "place": "Vienna, Vienna, Austria",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://www.fiskaly.com/jobs/5036219101?gh_jid=5036219101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5036219101",
     "posted": "2026-11-17",
@@ -267,22 +283,367 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T12:37:17+00:00",
-  "jobs": []
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "wolt-7943989",
+    "title": "English speaking Support Associate (Part-Time, Remote)",
+    "place": "Belgrade - Savski Venac, Serbia",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://job-boards.greenhouse.io/wolt/jobs/7943989",
+    "api": "https://boards-api.greenhouse.io/v1/boards/wolt/jobs/7943989",
+    "posted": "2026-05-20",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "You’re fluent in both Serbian and English (C1)",
+    "kind": "兼职",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   }
+  ]
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Roblox",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "roblox-7705949",
+    "title": "Developer Engagement Representative - LATAM (Part-Time Contract)",
+    "place": "Remote",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
+    "api": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs/7705949",
+    "posted": "2026-03-11",
+    "pay": null,
+    "start": "",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Excellent speaking and writing skills in both English and Spanish",
+    "kind": "兼职",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "roblox-7736682",
+    "title": "Global Developer Engagement Representative, Part-Time, Contractor",
+    "place": "Remote",
+    "near": false,
+    "remote": true,
+    "open": true,
+    "url": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
+    "api": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs/7736682",
+    "posted": "2026-03-23",
+    "pay": {
+     "text": "$20—$20 USD"
+    },
+    "start": "",
+    "dur": "6",
+    "hrs": "20",
+    "needs": "",
+    "kind": "兼职",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "roblox-8493017",
+    "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+    "place": "Remote",
+    "near": false,
+    "remote": true,
+    "open": true,
+    "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+    "api": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs/8493017",
+    "posted": "2026-12-30",
+    "pay": {
+     "text": "$50—$55 USD"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "",
+    "kind": "兼职",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "销售和客服"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Dropbox",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "dropbox-8471857",
+    "title": "Global Collections Analyst Intern (Summer 2027)",
+    "place": "Remote - Ireland",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+    "api": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs/8471857",
+    "posted": "2026-12-10",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Is fluent in English, both written and spoken",
+    "kind": "实习",
+    "lang": "en",
+    "areas": []
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "dropbox-8509807",
+    "title": "Global Marketing Campaigns Intern (Summer 2027)",
+    "place": "Remote - US: All locations",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://jobs.dropbox.com/listing/8509807?gh_jid=8509807",
+    "api": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs/8509807",
+    "posted": "2026-12-28",
+    "pay": {
+     "text": "$5,000—$6,000 USD"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "市场和传播"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Labelbox",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "labelbox-5177341007",
+    "title": "Cyber Security Intern (contract)",
+    "place": "Remote, United States",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
+    "api": "https://boards-api.greenhouse.io/v1/boards/labelbox/jobs/5177341007",
+    "posted": "2026-07-07",
+    "pay": {
+     "text": "$40—$55 USD"
+    },
+    "start": "",
+    "dur": "6",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": []
+   }
+  ]
+ },
+ {
+  "company": "Instacart",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "instacart-8488275",
+    "title": "Data Science PhD Intern",
+    "place": "United States - Remote",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://instacart.careers/job/?gh_jid=8488275",
+    "api": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs/8488275",
+    "posted": "2026-12-16",
+    "pay": {
+     "text": "$36.80—$41.40 USD …"
+    },
+    "start": "",
+    "dur": "6–12",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "instacart-8487902",
+    "title": "Machine Learning Engineer, PhD Intern",
+    "place": "United States - Remote",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://instacart.careers/job/?gh_jid=8487902",
+    "api": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs/8487902",
+    "posted": "2026-12-15",
+    "pay": {
+     "text": "$40—$45 USD …"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "instacart-8487972",
+    "title": "Machine Learning PhD Intern, Economics",
+    "place": "United States - Remote",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://instacart.careers/job/?gh_jid=8487972",
+    "api": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs/8487972",
+    "posted": "2026-12-15",
+    "pay": {
+     "text": "$40—$45 USD …"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": []
+   }
+  ]
+ },
+ {
+  "company": "Pinterest",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": [
+   {
+    "geo": [],
+    "addr": "",
+    "id": "pinterest-8214783",
+    "title": "Sales Analytics Intern 2027 (USA)",
+    "place": "San Francisco, CA, US; Remote, US",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
+    "api": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8214783",
+    "posted": "2026-11-12",
+    "pay": {
+     "text": "$7,000 - $9,500 monthly"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "pinterest-8140217",
+    "title": "UX Quantitative Research Intern (USA)",
+    "place": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
+    "near": false,
+    "remote": true,
+    "open": false,
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
+    "api": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs/8140217",
+    "posted": "2026-10-01",
+    "pay": {
+     "text": "$11,000 monthly"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "产品和设计"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "GitLab",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Canonical",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Grafana Labs",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Remote",
+  "checked": "2026-12-31T12:48:46+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Mozilla",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -296,6 +657,8 @@
     "title": "Ferialpraktikum Uni/FH Linz (w/m/div.)",
     "place": "Linz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168542519-ferialpraktikum-uni-fh-linz-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168542519",
     "posted": "2026-12-22",
@@ -324,6 +687,8 @@
     "title": "Ferialpraktikum TU/FH Wien (w/m/div.)",
     "place": "Wien",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541830-ferialpraktikum-tu-fh-wien-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541830",
     "posted": "2026-12-22",
@@ -352,6 +717,8 @@
     "title": "Praktikum im technischen Projekt- & Qualitätsmanagement (w/m/div.)",
     "place": "Wien",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541289-praktikum-im-technischen-projekt-qualitatsmanagement-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541289",
     "posted": "2026-12-22",
@@ -382,6 +749,8 @@
     "title": "Praktikum UX/UI Design (w/m/div.)",
     "place": "Wien",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168479372-praktikum-ux-ui-design-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168479372",
     "posted": "2026-12-22",
@@ -412,6 +781,8 @@
     "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
     "place": "Wien",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477589-praktikum-hardware-erprobungsdatenverwaltung-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168477589",
     "posted": "2026-12-22",
@@ -442,6 +813,8 @@
     "title": "Ferialpraktikum 2027 (w/m/div.)",
     "place": "Hallein",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167656659-ferialpraktikum-2027-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167656659",
     "posted": "2026-12-17",
@@ -470,6 +843,8 @@
     "title": "Praktikum Internationales Projektmanagement & Industrialisierung (w/m/div.) ab Februar 2027",
     "place": "Hallein",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166880945-praktikum-internationales-projektmanagement-industrialisierung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166880945",
     "posted": "2026-12-14",
@@ -500,6 +875,8 @@
     "title": "Praktikum Qualitätsmanagement Abgasnachbehandlung (w/m/div.) ab Februar 2027",
     "place": "Hallein",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166467890-praktikum-qualitatsmanagement-abgasnachbehandlung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166467890",
     "posted": "2026-12-10",
@@ -530,6 +907,8 @@
     "title": "Praktikum Fertigungsprozessentwicklung & Technische IT (w/m/div.) ab Februar 2026",
     "place": "Hallein",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390435-praktikum-fertigungsprozessentwicklung-technische-it-w-m-div-ab-februar-2026",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000163390435",
     "posted": "2026-11-24",
@@ -553,7 +932,7 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -567,6 +946,8 @@
     "title": "Internship Global Partnerships",
     "place": "Fuschl",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168477269-internship-global-partnerships",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168477269",
     "posted": "2026-12-22",
@@ -597,6 +978,8 @@
     "title": "Praktikum Kommunikation Red Bull Österreich",
     "place": "Fuschl",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168209430-praktikum-kommunikation-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168209430",
     "posted": "2026-12-21",
@@ -627,6 +1010,8 @@
     "title": "Praktikum Culture Marketing Red Bull Österreich",
     "place": "Vienna",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168202449-praktikum-culture-marketing-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168202449",
     "posted": "2026-12-21",
@@ -657,6 +1042,8 @@
     "title": "Internship AI Product Engineering",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168171900",
     "posted": "2026-12-21",
@@ -688,6 +1075,8 @@
     "title": "Working Student Knowledge Management",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167881339-working-student-knowledge-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167881339",
     "posted": "2026-12-18",
@@ -718,6 +1107,8 @@
     "title": "Internship International Revenue Management",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167861290-internship-international-revenue-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167861290",
     "posted": "2026-12-18",
@@ -748,6 +1139,8 @@
     "title": "Internship Transactional Data & Process Development - Procurement",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167817669-internship-transactional-data-process-development-procurement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167817669",
     "posted": "2026-12-18",
@@ -780,6 +1173,8 @@
     "title": "Working Student Manufacturing",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167707859-working-student-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167707859",
     "posted": "2026-12-17",
@@ -810,6 +1205,8 @@
     "title": "Internship Portfolio Management Finance",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167624150-internship-portfolio-management-finance",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167624150",
     "posted": "2026-12-17",
@@ -841,6 +1238,8 @@
     "title": "Internship Project- and Portfoliomanagement",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167508109-internship-project-and-portfoliomanagement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167508109",
     "posted": "2026-12-16",
@@ -871,6 +1270,8 @@
     "title": "Abwäscher",
     "place": "Salzburg",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167111995-abwascher",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167111995",
     "posted": "2026-12-15",
@@ -899,6 +1300,8 @@
     "title": "Internship International Off Premise Field Sales",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167003620-internship-international-off-premise-field-sales",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167003620",
     "posted": "2026-12-14",
@@ -929,6 +1332,8 @@
     "title": "Internship Global Music Marketing",
     "place": "Fuschl",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000166633942-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000166633942",
     "posted": "2026-12-11",
@@ -959,6 +1364,8 @@
     "title": "Internship Manufacturing",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165742979-internship-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165742979",
     "posted": "2026-12-07",
@@ -989,6 +1396,8 @@
     "title": "Internship International Category",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165305179-internship-international-category",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165305179",
     "posted": "2026-12-04",
@@ -1019,6 +1428,8 @@
     "title": "Internship Automation Solutions",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164796879-internship-automation-solutions",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164796879",
     "posted": "2026-12-02",
@@ -1049,6 +1460,8 @@
     "title": "Internship Transactional Data & Process Development",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164750379-internship-transactional-data-process-development",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164750379",
     "posted": "2026-12-02",
@@ -1080,6 +1493,8 @@
     "title": "Spieltagsmitarbeiter/in Bullstore",
     "place": "Salzburg",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164347739-spieltagsmitarbeiter-in-bullstore",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164347739",
     "posted": "2026-11-30",
@@ -1106,6 +1521,8 @@
     "title": "Internship International Q-Commerce",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164306409-internship-international-q-commerce",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164306409",
     "posted": "2026-11-30",
@@ -1136,6 +1553,8 @@
     "title": "Internship AI Product",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164026999",
     "posted": "2026-11-27",
@@ -1167,6 +1586,8 @@
     "title": "Studentische Aushilfe - Legal Servus Media",
     "place": "Wals",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163877662-studentische-aushilfe-legal-servus-media",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163877662",
     "posted": "2026-11-26",
@@ -1198,6 +1619,8 @@
     "title": "Internship Global Music Marketing",
     "place": "Fuschl",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163390684-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163390684",
     "posted": "2026-11-24",
@@ -1228,6 +1651,8 @@
     "title": "Internship Process Mining",
     "place": "Elsbethen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000162456909-internship-process-mining",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000162456909",
     "posted": "2026-11-19",
@@ -1259,6 +1684,8 @@
     "title": "Red Bull Student Marketeer - Klagenfurt",
     "place": "Klagenfurt am Wörthersee",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000149527759-red-bull-student-marketeer-klagenfurt",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000149527759",
     "posted": "2026-09-15",
@@ -1289,6 +1716,8 @@
     "title": "Red Bull Student Marketeer - Linz",
     "place": "Linz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000103317985-red-bull-student-marketeer-linz",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000103317985",
     "posted": "2026-01-13",
@@ -1311,7 +1740,7 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -1325,6 +1754,8 @@
     "title": "Praktikant Buchhaltung (m/w/d) - ab 20 Wochenstunden",
     "place": "Wiener Neudorf",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/Continental/744000164537860-praktikant-buchhaltung-m-w-d-ab-20-wochenstunden",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000164537860",
     "posted": "2026-12-01",
@@ -1351,6 +1782,8 @@
     "title": "Reifenmonteur (m/w/d) / Saisonaushilfe befristet",
     "place": "Wiener Neustadt",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/Continental/744000156261229-reifenmonteur-m-w-d-saisonaushilfe-befristet-",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000156261229",
     "posted": "2026-10-19",
@@ -1367,7 +1800,7 @@
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": [
    {
     "geo": [
@@ -1381,6 +1814,8 @@
     "title": "Digital Branch Lead (m/w/d) Linz - 20 h",
     "place": "Linz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000169415429-digital-branch-lead-m-w-d-linz-20-h",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000169415429",
     "posted": "2026-12-30",
@@ -1409,6 +1844,8 @@
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit / Vollzeit",
     "place": "Linz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000166649139-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000166649139",
     "posted": "2026-12-11",
@@ -1439,6 +1876,8 @@
     "title": "Nebenjob für Studenten: Sales Talent Autovermietung (m/w/d) Teilzeit",
     "place": "Linz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242091-nebenjob-fur-studenten-sales-talent-autovermietung-m-w-d-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242091",
     "posted": "2026-11-18",
@@ -1469,6 +1908,8 @@
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit/ Vollzeit",
     "place": "Vienna",
     "near": true,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242554-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242554",
     "posted": "2026-11-18",
@@ -1499,6 +1940,8 @@
     "title": "Nebenjob mit Zukunft: Sales Talent (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017709-nebenjob-mit-zukunft-sales-talent-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017709",
     "posted": "2026-11-17",
@@ -1529,6 +1972,8 @@
     "title": "Tourismus Talent in der Kundenberatung (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017619-tourismus-talent-in-der-kundenberatung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017619",
     "posted": "2026-11-17",
@@ -1559,6 +2004,8 @@
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017259-verkaufsberater-kundenberater-autovermietung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017259",
     "posted": "2026-11-17",
@@ -1581,32 +2028,32 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:46+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:47+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:47+00:00",
   "jobs": [
    {
     "geo": [
@@ -1620,6 +2067,8 @@
     "title": "Sales Advisor (m/w/d) - Kufstein (25 Wochenstunden)",
     "place": "Kufstein",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168880239-sales-advisor-m-w-d-kufstein-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168880239",
     "posted": "2026-12-24",
@@ -1650,6 +2099,8 @@
     "title": "Sales Advisor (w/m/d) - Lienz (geringfügig Samstag 08:15-17:15)",
     "place": "Lienz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168872400-sales-advisor-w-m-d-lienz-geringfugig-samstag-08-15-17-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168872400",
     "posted": "2026-12-24",
@@ -1680,6 +2131,8 @@
     "title": "Sales Advisor (w/m/d) - BISCHOFSHOFEN (30 Wochenstunden)",
     "place": "Bischofshofen",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168866909-sales-advisor-w-m-d-bischofshofen-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168866909",
     "posted": "2026-12-24",
@@ -1710,6 +2163,8 @@
     "title": "Sales Advisor (w/m/d) - Getreidegasse Salzburg (25 Wochenstunden AB FEBRUAR 2027)",
     "place": "Salzburg",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865266-sales-advisor-w-m-d-getreidegasse-salzburg-25-wochenstunden-ab-februar-2027-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865266",
     "posted": "2026-12-24",
@@ -1740,6 +2195,8 @@
     "title": "Sales Advisor (m/w/d) - Stadtgalerien Schwaz (20 Wochenstunden)",
     "place": "Schwaz",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865079-sales-advisor-m-w-d-stadtgalerien-schwaz-20-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865079",
     "posted": "2026-12-24",
@@ -1770,6 +2227,8 @@
     "title": "Sales Advisor (m/w/d) - Shopping City Seiersberg (30 Wochenstunden)",
     "place": "Seiersberg",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864682-sales-advisor-m-w-d-shopping-city-seiersberg-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864682",
     "posted": "2026-12-24",
@@ -1800,6 +2259,8 @@
     "title": "Sales Advisor (m/w/d) - Feldkirch (geringfügig Samstag 08:45-18:15)",
     "place": "Feldkirch",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864199-sales-advisor-m-w-d-feldkirch-geringfugig-samstag-08-45-18-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864199",
     "posted": "2026-12-24",
@@ -1830,6 +2291,8 @@
     "title": "Sales Advisor (w/m/d) - KREMS (25 Wochenstunden)",
     "place": "Krems an der Donau",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864119-sales-advisor-w-m-d-krems-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864119",
     "posted": "2026-12-24",
@@ -1860,6 +2323,8 @@
     "title": "Sales Advisor (m/w/d) - EISENSTADT (20-25 Wochenstunden)",
     "place": "Eisenstadt",
     "near": false,
+    "remote": false,
+    "open": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864044-sales-advisor-m-w-d-eisenstadt-20-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864044",
     "posted": "2026-12-24",
@@ -1882,7 +2347,7 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T12:37:17+00:00",
+  "checked": "2026-12-31T12:48:47+00:00",
   "jobs": []
  }
 ]
