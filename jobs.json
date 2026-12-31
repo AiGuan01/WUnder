@@ -1,7 +1,7 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "bitpanda-5055922101",
@@ -10,6 +10,8 @@
     "near": true,
     "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs/5055922101",
+    "posted": "2026-12-01",
+    "pay": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -20,7 +22,7 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "bitmovin-8916614002",
@@ -29,6 +31,8 @@
     "near": true,
     "url": "https://bitmovin.com/careers/8916614002?gh_jid=8916614002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916614002",
+    "posted": "2026-10-26",
+    "pay": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -44,6 +48,8 @@
     "near": true,
     "url": "https://bitmovin.com/careers/8916523002?gh_jid=8916523002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916523002",
+    "posted": "2026-10-26",
+    "pay": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -54,17 +60,17 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "kununu-5082904101",
@@ -73,6 +79,8 @@
     "near": true,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5082904101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5082904101",
+    "posted": "2026-12-17",
+    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 21.070,- pro Jahr / € 1.505,- pro Monat (25 Std.).",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -88,6 +96,8 @@
     "near": true,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5039980101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5039980101",
+    "posted": "2026-11-26",
+    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 21.070,- pro Jahr / € 1.505,- pro Monat (25 Std.).",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -101,6 +111,8 @@
     "near": true,
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5086858101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5086858101",
+    "posted": "2026-12-22",
+    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 16.856 pro Jahr / € 1.204,- pro Monat (20 Std.).",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -111,7 +123,7 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "fiskaly-5082225101",
@@ -120,6 +132,8 @@
     "near": true,
     "url": "https://www.fiskaly.com/jobs/5082225101?gh_jid=5082225101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5082225101",
+    "posted": "2026-12-16",
+    "pay": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -133,6 +147,8 @@
     "near": true,
     "url": "https://www.fiskaly.com/jobs/5036219101?gh_jid=5036219101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5036219101",
+    "posted": "2026-11-17",
+    "pay": "",
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -143,22 +159,22 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "BoschGroup-744000168542519",
@@ -167,6 +183,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168542519-ferialpraktikum-uni-fh-linz-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168542519",
+    "posted": "2026-12-22",
+    "pay": "Das Bruttogehalt für ein Ferialpraktikum beträgt 2.000 € brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -178,6 +196,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541830-ferialpraktikum-tu-fh-wien-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541830",
+    "posted": "2026-12-22",
+    "pay": "Das Bruttogehalt für ein Ferialpraktikum beträgt 2.000 € brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -189,6 +209,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541289-praktikum-im-technischen-projekt-qualitatsmanagement-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541289",
+    "posted": "2026-12-22",
+    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -202,6 +224,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168479372-praktikum-ux-ui-design-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168479372",
+    "posted": "2026-12-22",
+    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -215,6 +239,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477589-praktikum-hardware-erprobungsdatenverwaltung-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168477589",
+    "posted": "2026-12-22",
+    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -228,6 +254,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167656659-ferialpraktikum-2027-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167656659",
+    "posted": "2026-12-17",
+    "pay": "Dieses beträgt 2.066,00 EUR brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -239,6 +267,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166880945-praktikum-internationales-projektmanagement-industrialisierung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166880945",
+    "posted": "2026-12-14",
+    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -252,6 +282,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166467890-praktikum-qualitatsmanagement-abgasnachbehandlung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166467890",
+    "posted": "2026-12-10",
+    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -265,6 +297,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390435-praktikum-fertigungsprozessentwicklung-technische-it-w-m-div-ab-februar-2026",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000163390435",
+    "posted": "2026-11-24",
+    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -276,7 +310,7 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "RedBull-744000168477269",
@@ -285,6 +319,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168477269-internship-global-partnerships",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168477269",
+    "posted": "2026-12-22",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -298,6 +334,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168209430-praktikum-kommunikation-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168209430",
+    "posted": "2026-12-21",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -311,6 +349,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168202449-praktikum-culture-marketing-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168202449",
+    "posted": "2026-12-21",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -324,6 +364,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168171900",
+    "posted": "2026-12-21",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -338,6 +380,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167881339-working-student-knowledge-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167881339",
+    "posted": "2026-12-18",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -351,6 +395,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167861290-internship-international-revenue-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167861290",
+    "posted": "2026-12-18",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -364,6 +410,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167817669-internship-transactional-data-process-development-procurement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167817669",
+    "posted": "2026-12-18",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -379,6 +427,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167707859-working-student-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167707859",
+    "posted": "2026-12-17",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -392,6 +442,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167624150-internship-portfolio-management-finance",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167624150",
+    "posted": "2026-12-17",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -406,6 +458,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167508109-internship-project-and-portfoliomanagement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167508109",
+    "posted": "2026-12-16",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -419,6 +473,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167111995-abwascher",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167111995",
+    "posted": "2026-12-15",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich EUR 2.500 brutto auf Basis einer Vollzeitstelle liegt.",
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -430,6 +486,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167003620-internship-international-off-premise-field-sales",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167003620",
+    "posted": "2026-12-14",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -443,6 +501,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000166633942-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000166633942",
+    "posted": "2026-12-11",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -456,6 +516,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165742979-internship-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165742979",
+    "posted": "2026-12-07",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -469,6 +531,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165305179-internship-international-category",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165305179",
+    "posted": "2026-12-04",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -482,6 +546,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164796879-internship-automation-solutions",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164796879",
+    "posted": "2026-12-02",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -495,6 +561,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164750379-internship-transactional-data-process-development",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164750379",
+    "posted": "2026-12-02",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -509,6 +577,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164347739-spieltagsmitarbeiter-in-bullstore",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164347739",
+    "posted": "2026-11-30",
+    "pay": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -522,6 +592,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164306409-internship-international-q-commerce",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164306409",
+    "posted": "2026-11-30",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -535,6 +607,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164026999",
+    "posted": "2026-11-27",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -549,6 +623,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163877662-studentische-aushilfe-legal-servus-media",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163877662",
+    "posted": "2026-11-26",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -563,6 +639,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163390684-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163390684",
+    "posted": "2026-11-24",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -576,6 +654,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000162456909-internship-process-mining",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000162456909",
+    "posted": "2026-11-19",
+    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -590,6 +670,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000149527759-red-bull-student-marketeer-klagenfurt",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000149527759",
+    "posted": "2026-09-15",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei € 16,05 brutto pro Stunde liegt.",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -603,6 +685,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/RedBull/744000103317985-red-bull-student-marketeer-linz",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000103317985",
+    "posted": "2026-01-13",
+    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei € 16,05 brutto pro Stunde liegt.",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -613,7 +697,7 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "Continental-744000164537860",
@@ -622,6 +706,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/Continental/744000164537860-praktikant-buchhaltung-m-w-d-ab-20-wochenstunden",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000164537860",
+    "posted": "2026-12-01",
+    "pay": "",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -635,6 +721,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/Continental/744000156261229-reifenmonteur-m-w-d-saisonaushilfe-befristet-",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000156261229",
+    "posted": "2026-10-19",
+    "pay": "",
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -643,7 +731,7 @@
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "SIXT-744000169415429",
@@ -652,6 +740,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000169415429-digital-branch-lead-m-w-d-linz-20-h",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000169415429",
+    "posted": "2026-12-30",
+    "pay": "Du erhältst ein Grundgehalt von EUR 1.075,- brutto (Basis 20h/Woche, zzgl. Feiertags- und Sonntagszuschlägen) und einen monatlich auf EUR 140,- brutto festgelegten Bonus (Basis 20/Woche).",
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -663,6 +753,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000166649139-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000166649139",
+    "posted": "2026-12-11",
+    "pay": "Dein Zielgehalt bei 40h/Woche für diese Position liegt monatlich bei EUR 2.300,- brutto.",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -676,6 +768,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242091-nebenjob-fur-studenten-sales-talent-autovermietung-m-w-d-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242091",
+    "posted": "2026-11-18",
+    "pay": "Dein Zielgehalt bei 20h/Woche für diese Position liegt monatlich bei EUR 1.150,- brutto.",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -689,6 +783,8 @@
     "near": true,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242554-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242554",
+    "posted": "2026-11-18",
+    "pay": "Dein Zielgehalt für diese Position liegt monatlich bei EUR 2.750,- brutto.",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -702,6 +798,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017709-nebenjob-mit-zukunft-sales-talent-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017709",
+    "posted": "2026-11-17",
+    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -715,6 +813,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017619-tourismus-talent-in-der-kundenberatung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017619",
+    "posted": "2026-11-17",
+    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -728,6 +828,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017259-verkaufsberater-kundenberater-autovermietung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017259",
+    "posted": "2026-11-17",
+    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -738,32 +840,32 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:16+00:00",
   "jobs": [
    {
     "id": "HMGroup-744000168880239",
@@ -772,6 +874,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168880239-sales-advisor-m-w-d-kufstein-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168880239",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -785,6 +889,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168872400-sales-advisor-w-m-d-lienz-geringfugig-samstag-08-15-17-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168872400",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -798,6 +904,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168866909-sales-advisor-w-m-d-bischofshofen-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168866909",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -811,6 +919,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865266-sales-advisor-w-m-d-getreidegasse-salzburg-25-wochenstunden-ab-februar-2027-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865266",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -824,6 +934,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865079-sales-advisor-m-w-d-stadtgalerien-schwaz-20-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865079",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -837,6 +949,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864682-sales-advisor-m-w-d-shopping-city-seiersberg-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864682",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -850,6 +964,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864199-sales-advisor-m-w-d-feldkirch-geringfugig-samstag-08-45-18-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864199",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -863,6 +979,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864119-sales-advisor-w-m-d-krems-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864119",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -876,6 +994,8 @@
     "near": false,
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864044-sales-advisor-m-w-d-eisenstadt-20-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864044",
+    "posted": "2026-12-24",
+    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -886,7 +1006,7 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T12:13:11+00:00",
+  "checked": "2026-12-31T12:27:17+00:00",
   "jobs": []
  }
 ]
