@@ -15,6 +15,13 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
 ]
 AUSTRIA = re.compile(r'\b(vienna|wien|austria|österreich|graz|linz|salzburg|innsbruck|klagenfurt)\b', re.I)
 VIENNA = re.compile(r'\b(wien|vienna|wiener neudorf|schwechat|vösendorf|klosterneuburg|mödling|brunn am gebirge)\b', re.I)
+PLZ = json.load(open('plz.json'))
+CITIES = {'wien|vienna': '1010', 'graz': '8010', 'linz': '4020', 'salzburg': '5020', 'innsbruck': '6020', 'klagenfurt': '9020'}
+def points(place, loc):  # 坐标：公司给的优先，其次邮编，最后城市中心
+    if loc.get('latitude'): return [[round(float(loc['latitude']), 3), round(float(loc['longitude']), 3)]]
+    if loc.get('postalCode') in PLZ: return [PLZ[loc['postalCode']]]
+    return [PLZ[z] for rx, z in CITIES.items() if re.search(rf'\b({rx})\b', place, re.I)]
+
 KINDS = [('实习', r'praktik|\bintern(ship)?s?\b'), ('学生工', r'werkstud|working student|student'),
          ('兼职', r'geringf|teilzeit|part.?time|aushilfe|nebenjob')]
 # HTL/HAK/Lehre 是给中学生的；Trainee、Lead 等是全职岗位
@@ -56,7 +63,7 @@ def lang(text):
     w = re.findall(r'[a-zäöüß]+', text.lower())
     return 'de' if sum(x in ('und', 'der', 'die', 'mit', 'für', 'wir') for x in w) > sum(x in ('and', 'the', 'with', 'for', 'we', 'you') for x in w) else 'en'
 
-def pay(text):
+def pay_quote(text):
     # 薪资常按全职换算，自己解读容易误导，所以原样引用公司那句话
     for line in text.split('\n'):
         for m in re.finditer(r'(?:€|EUR)\s?\d[\d.,]*|\d[\d.,]*\s?(?:€|EUR)', line):
@@ -68,8 +75,60 @@ def pay(text):
                 return q if len(q) <= 220 else '… ' + line[max(a, m.start() - 90):m.end() + 90].strip().split(' ', 1)[-1].rsplit(' ', 1)[0] + ' …'
     return ''
 
-def job(jid, title, place, url, api, posted, text, employment=''):
-    return {'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text),
+NUM = r'\d[\d.,]*'
+def pay(text):
+    # 金额、按月/年/小时、按多少工时算；公司没写的就留空，不猜
+    q = pay_quote(text)
+    found = []
+    for m in re.finditer(rf'(?:€|EUR)\s?({NUM})|({NUM})\s?(?:€|EUR)', q):
+        near = q[max(0, m.start() - 22):m.start()] + '|' + q[m.end():m.end() + 24]
+        per = next((k for k, rx in (('month', r'monat|month'), ('hour', r'pro stunde|per hour'), ('year', r'jahr|year|annual')) if re.search(rx, near, re.I)), '')
+        found.append((re.sub(r'(,00|[.,])$', '', m[1] or m[2]), per))
+    if not found: return None
+    amount, per = next((f for f in found if f[1] == 'month'), found[0]) if found[0][1] == 'year' else found[0]
+    h = re.search(r'(\d+(?:[.,]\d)?)\s?(?:h\b|Std)', q)
+    return {'amount': amount, 'per': per, 'base': h[1] if h else 'full' if re.search(r'vollzeit|full.?time', q, re.I) else ''}
+
+MONTH = 'Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|May|June|July|October|December'
+DATE = rf'(?:(?:[Mm]id |Mitte |Anfang |Ende )?(?:\d{{1,2}}(?:st|nd|rd|th|\.) )?(?:{MONTH}|{MONTH.upper()})\b(?: \d{{1,2}}(?:st|nd|rd|th)?\b)?(?:,? 20\d\d)?)'
+def start(title, text):
+    t = title + '\n' + text
+    for rx in (rf'\b(?:[Ss]tart|START|Beginn|Eintritt)\w*(?: TIME| time| date)?(?: in| on| ab|:)+ (?:ab )?(?:\w+day )?({DATE})',
+               rf'\b(?:[Aa]b|AB|[Aa]s of)(?: dem)? ({DATE}|sofort)\b', rf'\b({DATE}) (?:for|für) ', rf'months in ({DATE})'):
+        m = re.search(rx, t)
+        if m: return m[1].title() if m[1].isupper() else m[1]
+    return ''
+
+WORDS = {'three': '3', 'drei': '3', 'six': '6', 'sechs': '6', 'eight': '8', 'twelve': '12', 'zwölf': '12'}
+def duration(text):  # 几个月
+    for m in re.finditer(rf'(?:(mindestens|at least|min\.) )?\b(\d+|{"|".join(WORDS)})(?:\s?[-–]\s?(\d+))?[ -](?:Monat|month)', text, re.I):
+        around = text[max(0, m.start() - 30):m.start()] + '|' + text[m.end():m.end() + 45]
+        if re.search(r"nach |with us|previous|experience|erfahrung|probezeit|letzten|last ", around, re.I): continue
+        n = WORDS.get(m[2].lower(), m[2])
+        return ('≥ ' if m[1] else '') + n + ('–' + m[3] if m[3] else '')
+    return ''
+
+def hours(title, text):  # 每周几小时；薪资计算用的全职工时不算
+    n = r'(\d{1,2}(?:[.,]\d)?)(?:\s?[-–]\s?(\d{1,2}))?\s?'
+    tries = [(title, n + r'(?:Wochenstunden|Std|Stunden|h\b)'), (text, n + r'(?:h/Woche|(?:Stunden|Std\.?|hours)(?: pro| die| in der| per| a)? (?:Woche|week))'),
+             (text, r'pro Woche[^.\n]{0,25}? ' + n + r'Stunden'), (text, r'\(' + n + r'Std\.?\)')]
+    for src, rx in tries:
+        for m in re.finditer(rx, src, re.I):
+            if src is text and not rx.startswith(r'\(') and re.search(r'brutto|gross|gehalt|basis|salary', src[max(0, m.start() - 45):m.start()], re.I): continue
+            return m[1] + ('–' + m[2] if m[2] else '')
+    return ''
+
+def needs(text):  # 语言要求，引用公司原文
+    for line in re.split(r'\n|(?<=[.!?]) ', text):
+        if re.search(r'\b(Deutsch(?!land)|German(?!y)|Englisch|English)', line) and re.search(r'kenntnis|fluen|fließend|skills|command|sicher|proficien|professional|written|language', line, re.I):
+            q = re.sub(r'^[- ]*(?:(?:Sprachen|Languages): ?)?(?:Du (?:verfügst über|hast|bringst) )?', '', line).strip(' .')
+            q = q[:1].upper() + q[1:]
+            return q if len(q) <= 95 else q[:95].rsplit(' ', 1)[0] + ' …'
+    return ''
+
+def job(jid, title, place, url, api, posted, text, employment='', loc={}):
+    street = loc.get('address') or ''
+    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text),
             'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
@@ -98,7 +157,7 @@ def smartrecruiters(slug, year):
         d = get(f"{base}/{p['id']}")
         s = d['jobAd']['sections']
         text = '\n\n'.join(filter(None, (plain(f"{s[k].get('title') or ''}\n{s[k].get('text') or ''}") for k in ('companyDescription', 'jobDescription', 'qualifications', 'additionalInformation') if k in s)))
-        out.append(job(f"{slug}-{p['id']}", p['name'], p['location'].get('city', ''), d.get('postingUrl') or f"https://jobs.smartrecruiters.com/{slug}/{p['id']}", f"{base}/{p['id']}", p.get('releasedDate'), text, emp))
+        out.append(job(f"{slug}-{p['id']}", p['name'], p['location'].get('city', ''), d.get('postingUrl') or f"https://jobs.smartrecruiters.com/{slug}/{p['id']}", f"{base}/{p['id']}", p.get('releasedDate'), text, emp, p['location']))
     return out
 
 def company(c):
@@ -121,9 +180,18 @@ def selftest():
     assert wanted('Intern - Summer 2027', '', 2027) and not wanted('International Sales Manager', '', 2027)
     assert not wanted('Internal Auditor', '', 2027)
     assert plain('<p>A &amp; B</p><ul><li>x</li><li>y</li></ul>') == 'A & B\n- x\n- y'
-    assert pay('Deine Prämie von EUR 1.500,- brutto als Gehalt') == ''
-    assert pay('Wir sind toll. Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.). Mehr dazu.') == 'Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.).'
-    assert pay('Ein Grundgehalt von EUR 1.075,- brutto (Basis 20h, zzgl. Zuschläge). Mehr.').endswith('Zuschläge).')
+    assert pay_quote('Deine Prämie von EUR 1.500,- brutto als Gehalt') == ''
+    assert pay_quote('Wir sind toll. Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.). Mehr dazu.') == 'Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.).'
+    assert pay_quote('Ein Grundgehalt von EUR 1.075,- brutto (Basis 20h, zzgl. Zuschläge). Mehr.').endswith('Zuschläge).')
+    assert pay('Das Jahresbruttogehalt liegt bei € 16.856 pro Jahr / € 1.204,- pro Monat (20 Std.).') == {'amount': '1.204', 'per': 'month', 'base': '20'}
+    assert pay('Das Mindestgehalt liegt bei monatlich € 2.221,00 brutto.') == {'amount': '2.221', 'per': 'month', 'base': ''} and pay('Obst') is None
+    assert pay('Grundgehalt von EUR 1.075,- brutto (Basis 20h/Woche) und einen monatlich auf EUR 140,- brutto festgelegten Bonus.')['amount'] == '1.075'
+    assert start('', 'starting on February 1, 2027') == 'February 1, 2027'
+    assert start('Praktikum ab Februar 2027', '') == 'Februar 2027' and start('', 'You may start whenever') == '' and start('', 'STARTING TIME: June 28th') == 'June 28th'
+    assert duration('at least six months, starting') == '≥ 6' and duration('nach 6 Monaten im Team') == '' and duration('a 3–6 month full-time') == '3–6'
+    assert hours('Sales (20-25 Wochenstunden)', '') == '20–25' and hours('', '2.000 € brutto pro Monat für 38,5h/Woche') == '' and hours('', 'ab 20h/Woche') == '20'
+    assert needs('Wir sind in Deutschland.\n- Sprachen: gute Deutsch- und Englischkenntnisse') == 'Gute Deutsch- und Englischkenntnisse'
+    assert points('Vienna; Klagenfurt; Berlin', {}) == [PLZ['1010'], PLZ['9020']] and points('Hallein', {'postalCode': '5400'}) == [PLZ['5400']] and points('Austria', {}) == []
     old = [{'company': 'Bitpanda', 'checked': 'gestern'}]
     assert merge(old, [None] * len(COMPANIES)) == old
     assert merge(old, [{'company': 'Bitpanda', 'checked': 'heute'}] + [None] * (len(COMPANIES) - 1))[0]['checked'] == 'heute'
