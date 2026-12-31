@@ -17,7 +17,7 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
     ('sr', 'DeliveryHero', 'Delivery Hero'), ('sr', 'AccorHotel', 'Accor'), ('sr', 'NielsenIQ', 'NielsenIQ'),
     ('sr', 'HMGroup', 'H&M'), ('sr', 'AbbVie', 'AbbVie'),
     # 门店、酒店、保安等普通兼职
-    ('sr', 'JYSK', 'JYSK'), ('sr', 'MotelOne', 'Motel One'), ('sr', 'Securitas', 'Securitas'),
+    ('sr', 'JYSK', 'JYSK'), ('sr', 'MotelOne', 'Motel One'), ('sr', 'Securitas', 'Securitas'), ('ld', 'karriere.lidl.at', 'Lidl'),
 ]
 AUSTRIA = re.compile(r'\b(vienna|wien|austria|österreich|graz|linz|salzburg|innsbruck|klagenfurt)\b', re.I)
 VIENNA = re.compile(r'\b(wien|vienna|wiener neudorf|schwechat|vösendorf|klosterneuburg|mödling|brunn am gebirge)\b', re.I)
@@ -46,11 +46,11 @@ AREAS = [('数据和 IT', r'data|daten|software|\bIT\b|\bAI\b|\bKI\b|engineer|de
          ('项目和运营', r'proje[ck]t|portfolio|operations|prozess|process|qualit|supply|logisti|manufactur|knowledge'),
          ('产品和设计', r'product\b|produkt|design|\bUX\b'), ('法律', r'legal|recht|compliance')]
 
-def get(url):
+def get(url, raw=False):
     req = urllib.request.Request(url, headers={'User-Agent': 'student-job-feed'})
     for wait in (2, 6, None):  # 偶尔会断线或被限速，重试两次
         try:
-            with urllib.request.urlopen(req, timeout=20) as r: return json.load(r)
+            with urllib.request.urlopen(req, timeout=20) as r: return r.read().decode('utf-8', 'replace') if raw else json.load(r)
         except Exception as e:
             if wait is None or getattr(e, 'code', 500) not in (429, 500, 502, 503, 504): raise
             time.sleep(wait)
@@ -76,15 +76,14 @@ def lang(text):
     return 'de' if sum(x in ('und', 'der', 'die', 'mit', 'für', 'wir') for x in w) > sum(x in ('and', 'the', 'with', 'for', 'we', 'you') for x in w) else 'en'
 
 def pay_quote(text):
-    # 薪资常按全职换算，自己解读容易误导，所以原样引用公司那句话
+    # 找到公司写薪资的那句话
     for line in text.split('\n'):
         for m in re.finditer(r'(?:€|EUR)\s?\d[\d.,]*|\d[\d.,]*\s?(?:€|EUR)', line):
             around = line[max(0, m.start() - 110):m.end() + 60]
             if re.search(r'gehalt|salary|entgelt|beträgt', around, re.I) and re.search(r'brutto|gross', around, re.I) and not re.search(r'prämie|bonus von|voucher|gutschein', line[max(0, m.start() - 40):m.start()], re.I):
                 a = max([x.end() for x in re.finditer(r'[.!?] (?=[A-ZÄÖÜ])', line[:m.start()])] or [0])
                 e = re.search(r'(?<!Std)(?<!zzgl)[.!?)](?= [A-ZÄÖÜ]|$)', line[m.end():])
-                q = line[a:m.end() + (e.end() if e else 999)].strip('- ')
-                return q if len(q) <= 220 else '… ' + line[max(a, m.start() - 90):m.end() + 90].strip().split(' ', 1)[-1].rsplit(' ', 1)[0] + ' …'
+                return line[a:m.end() + (e.end() if e else 999)].strip('- ')
     return ''
 
 NUM = r'\d[\d.,]*'
@@ -101,7 +100,7 @@ def pay(text):
         usd = list(dict.fromkeys(USD.findall(text)))
         return {'text': usd[0] + (' …' if len(usd) > 1 else '')} if usd else None
     amount, per = next((f for f in found if f[1] == 'month'), found[0]) if found[0][1] == 'year' else found[0]
-    h = re.search(r'(\d+(?:[.,]\d)?)\s?(?:h\b|Std)', q)
+    h = re.search(r'(\d+(?:[.,]\d)?)\s?(?:h\b|Std|Stunden)', q)
     return {'amount': amount, 'per': per, 'base': h[1] if h else 'full' if re.search(r'vollzeit|full.?time', q, re.I) else ''}
 
 MONTH = 'Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|May|June|July|October|December'
@@ -124,7 +123,7 @@ def duration(text):  # 几个月
     return ''
 
 def hours(title, text):  # 每周几小时；薪资计算用的全职工时不算
-    n = r'(\d{1,2}(?:[.,]\d)?)(?:\s?[-–]\s?(\d{1,2}))?\s?'
+    n = r'(\d{1,2}(?:[.,]\d)?)(?:\s?[-–]\s?(\d{1,2}(?:[.,]\d)?))?\s?'
     tries = [(title, n + r'(?:Wochenstunden|Std|Stunden|h\b)'), (text, n + r'(?:h/Woche|(?:Stunden|Std\.?|hours)(?: pro| die| in der| per| a)? (?:Woche|week))'),
              (text, r'pro Woche[^.\n]{0,25}? ' + n + r'Stunden'), (text, r'\(' + n + r'Std\.?\)')]
     for src, rx in tries:
@@ -180,11 +179,31 @@ def smartrecruiters(slug, year):
         out.append(job(f"{slug}-{p['id']}", p['name'], p['location'].get('city', ''), d.get('postingUrl') or f"https://jobs.smartrecruiters.com/{slug}/{p['id']}", f"{base}/{p['id']}", p.get('releasedDate'), text, emp, p['location']))
     return out
 
+def low_hours(url):  # 网址里写着工时，例如 7-4-std（7,4 小时）或 15-30-std（15 到 30 小时）
+    m = re.search(r'-(\d+)(?:-\d+)*-std', url)
+    return bool(m) and int(m[1]) <= 20 and not re.search(r'fuehrung|lehrling|leitung|trainee', url)
+
+def lidl(host, year):
+    # 公司公开的职位目录加每页的标准数据（schema.org JobPosting）；robots.txt 允许
+    urls = [html.unescape(u) for u in re.findall(r'<loc>([^<]+)', get(f'https://{host}/sitemap-jobs.xml', raw=True))]
+    if not urls: raise ValueError('empty list')
+    out = []
+    for u in filter(low_hours, urls):
+        page = get(u, raw=True)
+        found = [d for d in (json.loads(m, strict=False) for m in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', page, re.S)) if d.get('@type') == 'JobPosting']
+        if not found: continue
+        d = found[0]
+        loc = d['jobLocation'][0] if isinstance(d['jobLocation'], list) else d['jobLocation']
+        a = loc['address']
+        out.append(job(f"lidl-{u.rsplit('-', 1)[1]}", html.unescape(d['title']), a.get('addressLocality') or '', u, '', d.get('datePosted'), plain(html.unescape(d['description'])), 'part-time',
+                       {'address': a.get('streetAddress'), 'postalCode': a.get('postalCode'), **{k: v for k, v in (loc.get('geo') or {}).items() if k in ('latitude', 'longitude')}}))
+    return out
+
 def company(c):
     system, slug, name = c
     now = datetime.now(timezone.utc)
     try:
-        jobs = {'gh': greenhouse, 'sr': smartrecruiters}[system](slug, now.year)
+        jobs = {'gh': greenhouse, 'sr': smartrecruiters, 'ld': lidl}[system](slug, now.year)
         for j in jobs: assert j['url'].startswith('https://'), j['id']
         return {'company': name, 'checked': now.isoformat(timespec='seconds'), 'jobs': jobs}
     except Exception as e:
@@ -217,6 +236,9 @@ def selftest():
     assert no_country('Intern', 'Remote') and no_country('Intern', 'Home based - Worldwide') and not no_country('Intern', 'Remote - Ireland') and not no_country('Rep - LATAM', 'Remote')
     assert wanted('VERKÄUFER:IN TEILZEIT (30 Std) – 2000  STOCKERAU', 'part-time', 2027)
     assert slots('SAMSTAGSAUSHILFE (7,5 Std)', '', '7,5') == ['sat', 'h20'] and slots('Security - Geringfügig', '', '') == ['ger', 'h20'] and slots('Verkauf', '', '30') == []
+    assert low_hours('x-w-m-d-7-4-std.-woche-wien-1') and low_hours('x-15-30-std.-woche-graz-1') and not low_hours('x-24-30-std.-woche-graz-1') and not low_hours('lehrling-wien-1')
+    assert pay('*Brutto-Monatsgehalt von € 1.277,- für 20 Stunden/Woche bzw. von € 1.526,- für 24 Stunden/Woche; auf Vollzeitbasis entspricht dies einem Jahresbruttogehalt von € 34.300,-; mit der Bereitschaft zur Überzahlung je nach Berufserfahrung') == {'amount': '1.277', 'per': 'month', 'base': '20'}
+    assert hours('Samstagsjob Verkauf 6-7,4 Std./Woche', '') == '6–7,4'
     old = [{'company': 'Bitpanda', 'checked': 'gestern'}]
     assert merge(old, [None] * len(COMPANIES)) == old
     assert merge(old, [{'company': 'Bitpanda', 'checked': 'heute'}] + [None] * (len(COMPANIES) - 1))[0]['checked'] == 'heute'

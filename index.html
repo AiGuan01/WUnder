@@ -95,7 +95,8 @@ async function load(o){
   if(d.content)return plain(new DOMParser().parseFromString(d.content,'text/html').body.textContent);
   const s=d.jobAd.sections;return ['companyDescription','jobDescription','qualifications','additionalInformation'].filter(k=>s[k]?.text).map(k=>(s[k].title||'')+'\n'+plain(s[k].text)).join('\n\n');
 }
-const text=o=>`<details data-id="${esc(o.id)}" ${texts[o.id]||failed[o.id]?'open':''}><summary>${t('full')}</summary><div class="text">${body(o.id)}</div></details>`;
+// Lidl 不允许别的网站直接读取全文，所以只给官网链接
+const text=o=>!o.api?'':`<details data-id="${esc(o.id)}" ${texts[o.id]||failed[o.id]?'open':''}><summary>${t('full')}</summary><div class="text">${body(o.id)}</div></details>`;
 const body=id=>texts[id]?`<button class="link" data-do="copy" data-id="${esc(id)}">${t('copy')}</button><pre>${esc(texts[id])}</pre>`:`<p class="mute">${t(failed[id]?'loadFail':'loading')}</p>`;
 const SHOW=['pay','start','hrs','addr','dur','needs','date','tags'];
 const payText=p=>p&&p.text?p.text+', '+t('seeAd'):p&&['€ '+p.amount,p.per&&t('per_'+p.per),t('gross')].filter(Boolean).join(' ')+(p.per==='hour'?'':', '+(p.base==='full'?t('full100'):p.base?t('base',p.base):t('noBase')));
