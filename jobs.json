@@ -1,9 +1,16 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "bitpanda-5055922101",
     "title": "Intern, Engineering",
     "place": "Vienna, Vienna, Austria",
@@ -11,7 +18,11 @@
     "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs/5055922101",
     "posted": "2026-12-01",
-    "pay": "",
+    "pay": null,
+    "start": "February 1, 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -22,9 +33,20 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ],
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
     "id": "bitmovin-8916614002",
     "title": "AI Intern - Product, Business & Marketing - Summer 2027 (AI & Beyond Incubator)",
     "place": "Vienna; Klagenfurt; Berlin",
@@ -32,7 +54,11 @@
     "url": "https://bitmovin.com/careers/8916614002?gh_jid=8916614002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916614002",
     "posted": "2026-10-26",
-    "pay": "",
+    "pay": null,
+    "start": "28th June, 2027",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -42,6 +68,17 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ],
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
     "id": "bitmovin-8916523002",
     "title": "Software Engineer Intern - Summer 2027 (AI & Beyond Incubator)",
     "place": "Vienna; Klagenfurt; Berlin",
@@ -49,7 +86,11 @@
     "url": "https://bitmovin.com/careers/8916523002?gh_jid=8916523002",
     "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916523002",
     "posted": "2026-10-26",
-    "pay": "",
+    "pay": null,
+    "start": "June 28th",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -60,19 +101,26 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "kununu-5082904101",
     "title": "Werkstudent Content Quality & Support – Content Operations (m/w/d)",
     "place": "Vienna, Austria",
@@ -80,7 +128,15 @@
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5082904101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5082904101",
     "posted": "2026-12-17",
-    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 21.070,- pro Jahr / € 1.505,- pro Monat (25 Std.).",
+    "pay": {
+     "amount": "1.505",
+     "per": "month",
+     "base": "25"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20–25",
+    "needs": "Ausgezeichnete Deutsch- und Englischkenntnisse",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -90,6 +146,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "kununu-5039980101",
     "title": "Werkstudent Data Management (m/w/d)",
     "place": "Vienna, Austria",
@@ -97,7 +160,15 @@
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5039980101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5039980101",
     "posted": "2026-11-26",
-    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 21.070,- pro Jahr / € 1.505,- pro Monat (25 Std.).",
+    "pay": {
+     "amount": "1.505",
+     "per": "month",
+     "base": "25"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25",
+    "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -105,6 +176,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "kununu-5086858101",
     "title": "Werkstudent People & Culture (m/w/d)",
     "place": "Vienna, Austria",
@@ -112,7 +190,15 @@
     "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5086858101",
     "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5086858101",
     "posted": "2026-12-22",
-    "pay": "Das Jahresbruttogehalt für diese Position liegt bei € 16.856 pro Jahr / € 1.204,- pro Monat (20 Std.).",
+    "pay": {
+     "amount": "1.204",
+     "per": "month",
+     "base": "20"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Du fühlst dich in Deutsch und Englisch sehr sicher",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -123,9 +209,16 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "fiskaly-5082225101",
     "title": "AI Engineering Intern, Summer 2027",
     "place": "Vienna, Vienna, Austria",
@@ -133,7 +226,11 @@
     "url": "https://www.fiskaly.com/jobs/5082225101?gh_jid=5082225101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5082225101",
     "posted": "2026-12-16",
-    "pay": "",
+    "pay": null,
+    "start": "June 2027",
+    "dur": "3",
+    "hrs": "",
+    "needs": "Professional English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -141,6 +238,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
     "id": "fiskaly-5036219101",
     "title": "Sales Assistant – New Business (Part-time)",
     "place": "Vienna, Vienna, Austria",
@@ -148,7 +252,11 @@
     "url": "https://www.fiskaly.com/jobs/5036219101?gh_jid=5036219101",
     "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5036219101",
     "posted": "2026-11-17",
-    "pay": "",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fluent German and English, plus fluency in Italian, Spanish or French",
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -159,24 +267,31 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.308,
+      14.309
+     ]
+    ],
+    "addr": "Robert-Bosch-Straße 1, 4020 Linz",
     "id": "BoschGroup-744000168542519",
     "title": "Ferialpraktikum Uni/FH Linz (w/m/div.)",
     "place": "Linz",
@@ -184,12 +299,27 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168542519-ferialpraktikum-uni-fh-linz-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168542519",
     "posted": "2026-12-22",
-    "pay": "Das Bruttogehalt für ein Ferialpraktikum beträgt 2.000 € brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
+    "pay": {
+     "amount": "2.000",
+     "per": "month",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fließendes Deutsch und Englisch",
     "kind": "实习",
     "lang": "de",
     "areas": []
    },
    {
+    "geo": [
+     [
+      48.2,
+      16.401
+     ]
+    ],
+    "addr": "Göllnergasse, 1030 Wien",
     "id": "BoschGroup-744000168541830",
     "title": "Ferialpraktikum TU/FH Wien (w/m/div.)",
     "place": "Wien",
@@ -197,12 +327,27 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541830-ferialpraktikum-tu-fh-wien-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541830",
     "posted": "2026-12-22",
-    "pay": "Das Bruttogehalt für ein Ferialpraktikum beträgt 2.000 € brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
+    "pay": {
+     "amount": "2.000",
+     "per": "month",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fließendes Deutsch und Englisch",
     "kind": "实习",
     "lang": "de",
     "areas": []
    },
    {
+    "geo": [
+     [
+      48.2,
+      16.401
+     ]
+    ],
+    "addr": "Göllnergasse, 1030 Wien",
     "id": "BoschGroup-744000168541289",
     "title": "Praktikum im technischen Projekt- & Qualitätsmanagement (w/m/div.)",
     "place": "Wien",
@@ -210,7 +355,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541289-praktikum-im-technischen-projekt-qualitatsmanagement-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541289",
     "posted": "2026-12-22",
-    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
+    "pay": {
+     "amount": "38.948",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Fließende Deutsch- und Englischkenntnisse",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -218,6 +371,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.201,
+      16.4
+     ]
+    ],
+    "addr": "Göllnergasse 15, 1030 Wien",
     "id": "BoschGroup-744000168479372",
     "title": "Praktikum UX/UI Design (w/m/div.)",
     "place": "Wien",
@@ -225,7 +385,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168479372-praktikum-ux-ui-design-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168479372",
     "posted": "2026-12-22",
-    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
+    "pay": {
+     "amount": "38.948",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Fließendes Deutsch und Englisch",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -233,6 +401,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.201,
+      16.4
+     ]
+    ],
+    "addr": "Göllnergasse 15, 1030 Wien",
     "id": "BoschGroup-744000168477589",
     "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
     "place": "Wien",
@@ -240,7 +415,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477589-praktikum-hardware-erprobungsdatenverwaltung-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168477589",
     "posted": "2026-12-22",
-    "pay": "Dieses beträgt 38.948 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallgewerbe).",
+    "pay": {
+     "amount": "38.948",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Fließendes Deutsch und Englisch",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -248,6 +431,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.686,
+      13.1
+     ]
+    ],
+    "addr": "Boschstraße 7, 5400 Hallein",
     "id": "BoschGroup-744000167656659",
     "title": "Ferialpraktikum 2027 (w/m/div.)",
     "place": "Hallein",
@@ -255,12 +445,27 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167656659-ferialpraktikum-2027-w-m-div-",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167656659",
     "posted": "2026-12-17",
-    "pay": "Dieses beträgt 2.066,00 EUR brutto pro Monat für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
+    "pay": {
+     "amount": "2.066",
+     "per": "month",
+     "base": "38,5"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutsch und gute Englischkenntnisse",
     "kind": "实习",
     "lang": "de",
     "areas": []
    },
    {
+    "geo": [
+     [
+      47.686,
+      13.1
+     ]
+    ],
+    "addr": "Boschstraße 7, 5400 Hallein",
     "id": "BoschGroup-744000166880945",
     "title": "Praktikum Internationales Projektmanagement & Industrialisierung (w/m/div.) ab Februar 2027",
     "place": "Hallein",
@@ -268,7 +473,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166880945-praktikum-internationales-projektmanagement-industrialisierung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166880945",
     "posted": "2026-12-14",
-    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
+    "pay": {
+     "amount": "32.144",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "Februar 2027",
+    "dur": "≥ 6",
+    "hrs": "",
+    "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -276,6 +489,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.686,
+      13.1
+     ]
+    ],
+    "addr": "Rifer Hauptstraße 21, 5400 Hallein",
     "id": "BoschGroup-744000166467890",
     "title": "Praktikum Qualitätsmanagement Abgasnachbehandlung (w/m/div.) ab Februar 2027",
     "place": "Hallein",
@@ -283,7 +503,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166467890-praktikum-qualitatsmanagement-abgasnachbehandlung-w-m-div-ab-februar-2027",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166467890",
     "posted": "2026-12-10",
-    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
+    "pay": {
+     "amount": "32.144",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "Februar 2027",
+    "dur": "≥ 6",
+    "hrs": "",
+    "needs": "Gute Deutsch- und Englischkenntnisse",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -291,6 +519,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.686,
+      13.1
+     ]
+    ],
+    "addr": "Boschstraße 7, 5400 Hallein",
     "id": "BoschGroup-744000163390435",
     "title": "Praktikum Fertigungsprozessentwicklung & Technische IT (w/m/div.) ab Februar 2026",
     "place": "Hallein",
@@ -298,7 +533,15 @@
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390435-praktikum-fertigungsprozessentwicklung-technische-it-w-m-div-ab-februar-2026",
     "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000163390435",
     "posted": "2026-11-24",
-    "pay": "Dieses beträgt 32.144,00 EUR brutto pro Jahr für 38,5h/Woche (Kollektivvertrag Metallindustrie).",
+    "pay": {
+     "amount": "32.144",
+     "per": "year",
+     "base": "38,5"
+    },
+    "start": "Februar 2027",
+    "dur": "≥ 6",
+    "hrs": "",
+    "needs": "Sehr gute Deutsch- und Englischkenntnisse",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -310,9 +553,16 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      47.796,
+      13.304
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000168477269",
     "title": "Internship Global Partnerships",
     "place": "Fuschl",
@@ -320,7 +570,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168477269-internship-global-partnerships",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168477269",
     "posted": "2026-12-22",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "February 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Fluent in English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -328,6 +586,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.796,
+      13.304
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000168209430",
     "title": "Praktikum Kommunikation Red Bull Österreich",
     "place": "Fuschl",
@@ -335,7 +600,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168209430-praktikum-kommunikation-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168209430",
     "posted": "2026-12-21",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "März 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -343,6 +616,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.208,
+      16.371
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000168202449",
     "title": "Praktikum Culture Marketing Red Bull Österreich",
     "place": "Vienna",
@@ -350,7 +630,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168202449-praktikum-culture-marketing-red-bull-osterreich",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168202449",
     "posted": "2026-12-21",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "April 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -358,6 +646,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000168171900",
     "title": "Internship AI Product Engineering",
     "place": "Elsbethen",
@@ -365,7 +660,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168171900",
     "posted": "2026-12-21",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fluent English skills; German language skills are a plus",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -374,6 +677,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167881339",
     "title": "Working Student Knowledge Management",
     "place": "Elsbethen",
@@ -381,7 +691,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167881339-working-student-knowledge-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167881339",
     "posted": "2026-12-18",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "10",
+    "needs": "English language skills; German is a plus",
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -389,6 +707,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167861290",
     "title": "Internship International Revenue Management",
     "place": "Elsbethen",
@@ -396,7 +721,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167861290-internship-international-revenue-management-",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167861290",
     "posted": "2026-12-18",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "March 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Confident spoken and written English; German is an advantage",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -404,6 +737,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167817669",
     "title": "Internship Transactional Data & Process Development - Procurement",
     "place": "Elsbethen",
@@ -411,7 +751,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167817669-internship-transactional-data-process-development-procurement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167817669",
     "posted": "2026-12-18",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Fluency in English (spoken & written); German skills are an advantage",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -421,6 +769,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167707859",
     "title": "Working Student Manufacturing",
     "place": "Elsbethen",
@@ -428,7 +783,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167707859-working-student-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167707859",
     "posted": "2026-12-17",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fluent written and spoken English; German is an advantage but not a prerequisite",
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -436,6 +799,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167624150",
     "title": "Internship Portfolio Management Finance",
     "place": "Elsbethen",
@@ -443,7 +813,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167624150-internship-portfolio-management-finance",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167624150",
     "posted": "2026-12-17",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "February 2027",
+    "dur": "8",
+    "hrs": "",
+    "needs": "Very good command of English; German is an advantage but not a must",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -452,6 +830,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167508109",
     "title": "Internship Project- and Portfoliomanagement",
     "place": "Elsbethen",
@@ -459,7 +844,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167508109-internship-project-and-portfoliomanagement",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167508109",
     "posted": "2026-12-16",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "8",
+    "hrs": "",
+    "needs": "Very good command of English; German is an advantage but not a must",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -467,6 +860,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.801,
+      13.045
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167111995",
     "title": "Abwäscher",
     "place": "Salzburg",
@@ -474,12 +874,27 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167111995-abwascher",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167111995",
     "posted": "2026-12-15",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich EUR 2.500 brutto auf Basis einer Vollzeitstelle liegt.",
+    "pay": {
+     "amount": "2.500",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "sofort",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Gute Deutschkenntnisse",
     "kind": "兼职",
     "lang": "de",
     "areas": []
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000167003620",
     "title": "Internship International Off Premise Field Sales",
     "place": "Elsbethen",
@@ -487,7 +902,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000167003620-internship-international-off-premise-field-sales",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167003620",
     "posted": "2026-12-14",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "February 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Excellent communication skills in English (written and verbal)",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -495,6 +918,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.796,
+      13.304
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000166633942",
     "title": "Internship Global Music Marketing",
     "place": "Fuschl",
@@ -502,7 +932,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000166633942-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000166633942",
     "posted": "2026-12-11",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "mid February 2027",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fluent in written and spoken English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -510,6 +948,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000165742979",
     "title": "Internship Manufacturing",
     "place": "Elsbethen",
@@ -517,7 +962,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165742979-internship-manufacturing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165742979",
     "posted": "2026-12-07",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "3–6",
+    "hrs": "",
+    "needs": "Fluent written and spoken English, German language skills are an advantage",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -525,6 +978,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000165305179",
     "title": "Internship International Category",
     "place": "Elsbethen",
@@ -532,7 +992,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000165305179-internship-international-category",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165305179",
     "posted": "2026-12-04",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Fluent in English, both written and spoken",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -540,6 +1008,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000164796879",
     "title": "Internship Automation Solutions",
     "place": "Elsbethen",
@@ -547,7 +1022,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164796879-internship-automation-solutions",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164796879",
     "posted": "2026-12-02",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -555,6 +1038,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000164750379",
     "title": "Internship Transactional Data & Process Development",
     "place": "Elsbethen",
@@ -562,7 +1052,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164750379-internship-transactional-data-process-development",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164750379",
     "posted": "2026-12-02",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Fluent written and spoken English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -571,6 +1069,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.801,
+      13.045
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000164347739",
     "title": "Spieltagsmitarbeiter/in Bullstore",
     "place": "Salzburg",
@@ -578,7 +1083,11 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164347739-spieltagsmitarbeiter-in-bullstore",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164347739",
     "posted": "2026-11-30",
-    "pay": "",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -586,6 +1095,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000164306409",
     "title": "Internship International Q-Commerce",
     "place": "Elsbethen",
@@ -593,7 +1109,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164306409-internship-international-q-commerce",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164306409",
     "posted": "2026-11-30",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Strong written and spoken English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -601,6 +1125,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000164026999",
     "title": "Internship AI Product",
     "place": "Elsbethen",
@@ -608,7 +1139,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164026999",
     "posted": "2026-11-27",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "6",
+    "hrs": "",
+    "needs": "Fluent in English; German is an advantage",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -617,6 +1156,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.79,
+      12.968
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000163877662",
     "title": "Studentische Aushilfe - Legal Servus Media",
     "place": "Wals",
@@ -624,7 +1170,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163877662-studentische-aushilfe-legal-servus-media",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163877662",
     "posted": "2026-11-26",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei monatlich € 2.221,00 brutto liegt.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "≥ 12",
+    "hrs": "25",
+    "needs": "Sehr gute Englischkenntnisse in Wort und Schrift",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -633,6 +1187,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.796,
+      13.304
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000163390684",
     "title": "Internship Global Music Marketing",
     "place": "Fuschl",
@@ -640,7 +1201,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000163390684-internship-global-music-marketing",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163390684",
     "posted": "2026-11-24",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fluent in written and spoken English",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -648,6 +1217,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.761,
+      13.083
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000162456909",
     "title": "Internship Process Mining",
     "place": "Elsbethen",
@@ -655,7 +1231,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000162456909-internship-process-mining",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000162456909",
     "posted": "2026-11-19",
-    "pay": "Due to legal reasons, we are obliged to disclose the minimum salary according to the collective agreement for this position, which is € 2.221,00 gross per month.",
+    "pay": {
+     "amount": "2.221",
+     "per": "month",
+     "base": ""
+    },
+    "start": "January 2027",
+    "dur": "6",
+    "hrs": "",
+    "needs": "",
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -664,6 +1248,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      46.636,
+      14.312
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000149527759",
     "title": "Red Bull Student Marketeer - Klagenfurt",
     "place": "Klagenfurt am Wörthersee",
@@ -671,7 +1262,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000149527759-red-bull-student-marketeer-klagenfurt",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000149527759",
     "posted": "2026-09-15",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei € 16,05 brutto pro Stunde liegt.",
+    "pay": {
+     "amount": "16,05",
+     "per": "hour",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -679,6 +1278,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.307,
+      14.286
+     ]
+    ],
+    "addr": "",
     "id": "RedBull-744000103317985",
     "title": "Red Bull Student Marketeer - Linz",
     "place": "Linz",
@@ -686,7 +1292,15 @@
     "url": "https://jobs.smartrecruiters.com/RedBull/744000103317985-red-bull-student-marketeer-linz",
     "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000103317985",
     "posted": "2026-01-13",
-    "pay": "Aus gesetzlichen Gründen sind wir verpflichtet darauf hinzuweisen, dass das kollektivvertragliche Mindestgehalt für diese Position bei € 16,05 brutto pro Stunde liegt.",
+    "pay": {
+     "amount": "16,05",
+     "per": "hour",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -697,9 +1311,16 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.056,
+      16.309
+     ]
+    ],
+    "addr": "Triester Straße 14, 2351 Wiener Neudorf",
     "id": "Continental-744000164537860",
     "title": "Praktikant Buchhaltung (m/w/d) - ab 20 Wochenstunden",
     "place": "Wiener Neudorf",
@@ -707,7 +1328,11 @@
     "url": "https://jobs.smartrecruiters.com/Continental/744000164537860-praktikant-buchhaltung-m-w-d-ab-20-wochenstunden",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000164537860",
     "posted": "2026-12-01",
-    "pay": "",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "Englischkenntnisse von Vorteil",
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -715,6 +1340,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.803,
+      16.24
+     ]
+    ],
+    "addr": "Marktgasse 10, 2700 Wiener Neustadt",
     "id": "Continental-744000156261229",
     "title": "Reifenmonteur (m/w/d) / Saisonaushilfe befristet",
     "place": "Wiener Neustadt",
@@ -722,7 +1354,11 @@
     "url": "https://jobs.smartrecruiters.com/Continental/744000156261229-reifenmonteur-m-w-d-saisonaushilfe-befristet-",
     "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000156261229",
     "posted": "2026-10-19",
-    "pay": "",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -731,9 +1367,16 @@
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      48.307,
+      14.286
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000169415429",
     "title": "Digital Branch Lead (m/w/d) Linz - 20 h",
     "place": "Linz",
@@ -741,12 +1384,27 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000169415429-digital-branch-lead-m-w-d-linz-20-h",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000169415429",
     "posted": "2026-12-30",
-    "pay": "Du erhältst ein Grundgehalt von EUR 1.075,- brutto (Basis 20h/Woche, zzgl. Feiertags- und Sonntagszuschlägen) und einen monatlich auf EUR 140,- brutto festgelegten Bonus (Basis 20/Woche).",
+    "pay": {
+     "amount": "1.075",
+     "per": "",
+     "base": "20"
+    },
+    "start": "sofort",
+    "dur": "",
+    "hrs": "20",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": []
    },
    {
+    "geo": [
+     [
+      48.307,
+      14.286
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000166649139",
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit / Vollzeit",
     "place": "Linz",
@@ -754,7 +1412,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000166649139-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000166649139",
     "posted": "2026-12-11",
-    "pay": "Dein Zielgehalt bei 40h/Woche für diese Position liegt monatlich bei EUR 2.300,- brutto.",
+    "pay": {
+     "amount": "2.300",
+     "per": "month",
+     "base": "40"
+    },
+    "start": "sofort",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -762,6 +1428,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.307,
+      14.286
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000162242091",
     "title": "Nebenjob für Studenten: Sales Talent Autovermietung (m/w/d) Teilzeit",
     "place": "Linz",
@@ -769,7 +1442,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242091-nebenjob-fur-studenten-sales-talent-autovermietung-m-w-d-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242091",
     "posted": "2026-11-18",
-    "pay": "Dein Zielgehalt bei 20h/Woche für diese Position liegt monatlich bei EUR 1.150,- brutto.",
+    "pay": {
+     "amount": "1.150",
+     "per": "month",
+     "base": "20"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -777,6 +1458,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.208,
+      16.371
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000162242554",
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit/ Vollzeit",
     "place": "Vienna",
@@ -784,7 +1472,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162242554-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242554",
     "posted": "2026-11-18",
-    "pay": "Dein Zielgehalt für diese Position liegt monatlich bei EUR 2.750,- brutto.",
+    "pay": {
+     "amount": "2.750",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -792,6 +1488,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.268,
+      11.391
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000162017709",
     "title": "Nebenjob mit Zukunft: Sales Talent (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
@@ -799,7 +1502,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017709-nebenjob-mit-zukunft-sales-talent-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017709",
     "posted": "2026-11-17",
-    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
+    "pay": {
+     "amount": "2.750",
+     "per": "month",
+     "base": "40"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -807,6 +1518,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.268,
+      11.391
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000162017619",
     "title": "Tourismus Talent in der Kundenberatung (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
@@ -814,7 +1532,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017619-tourismus-talent-in-der-kundenberatung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017619",
     "posted": "2026-11-17",
-    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
+    "pay": {
+     "amount": "2.750",
+     "per": "month",
+     "base": "40"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -822,6 +1548,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.268,
+      11.391
+     ]
+    ],
+    "addr": "",
     "id": "SIXT-744000162017259",
     "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Flughafen Teilzeit",
     "place": "Innsbruck",
@@ -829,7 +1562,15 @@
     "url": "https://jobs.smartrecruiters.com/SIXT/744000162017259-verkaufsberater-kundenberater-autovermietung-m-w-d-flughafen-teilzeit",
     "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017259",
     "posted": "2026-11-17",
-    "pay": "Dein Zielgehalt auf der Basis 40 h Vollzeit für diese Position liegt monatlich bei EUR 2.750,- brutto.",
+    "pay": {
+     "amount": "2.750",
+     "per": "month",
+     "base": "40"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -840,34 +1581,41 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T12:29:25+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": [
    {
+    "geo": [
+     [
+      47.585,
+      12.17
+     ]
+    ],
+    "addr": "Feldgasse 1, 6330 Kufstein",
     "id": "HMGroup-744000168880239",
     "title": "Sales Advisor (m/w/d) - Kufstein (25 Wochenstunden)",
     "place": "Kufstein",
@@ -875,7 +1623,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168880239-sales-advisor-m-w-d-kufstein-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168880239",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -883,6 +1639,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      46.829,
+      12.766
+     ]
+    ],
+    "addr": "Rosengasse 1, 9900 Lienz",
     "id": "HMGroup-744000168872400",
     "title": "Sales Advisor (w/m/d) - Lienz (geringfügig Samstag 08:15-17:15)",
     "place": "Lienz",
@@ -890,7 +1653,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168872400-sales-advisor-w-m-d-lienz-geringfugig-samstag-08-15-17-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168872400",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -898,6 +1669,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.417,
+      13.219
+     ]
+    ],
+    "addr": "Bahnhofstraße 34, 5500 Bischofshofen",
     "id": "HMGroup-744000168866909",
     "title": "Sales Advisor (w/m/d) - BISCHOFSHOFEN (30 Wochenstunden)",
     "place": "Bischofshofen",
@@ -905,7 +1683,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168866909-sales-advisor-w-m-d-bischofshofen-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168866909",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -913,6 +1699,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.8,
+      13.042
+     ]
+    ],
+    "addr": "Getreidegasse, 5020 Salzburg",
     "id": "HMGroup-744000168865266",
     "title": "Sales Advisor (w/m/d) - Getreidegasse Salzburg (25 Wochenstunden AB FEBRUAR 2027)",
     "place": "Salzburg",
@@ -920,7 +1713,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865266-sales-advisor-w-m-d-getreidegasse-salzburg-25-wochenstunden-ab-februar-2027-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865266",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "Februar 2027",
+    "dur": "",
+    "hrs": "25",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -928,6 +1729,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.347,
+      11.707
+     ]
+    ],
+    "addr": "Andreas Hofer Straße 10, 6130 Schwaz",
     "id": "HMGroup-744000168865079",
     "title": "Sales Advisor (m/w/d) - Stadtgalerien Schwaz (20 Wochenstunden)",
     "place": "Schwaz",
@@ -935,7 +1743,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865079-sales-advisor-m-w-d-stadtgalerien-schwaz-20-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865079",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -943,6 +1759,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.012,
+      15.411
+     ]
+    ],
+    "addr": "Shopping City Seiersberg 5, 8055 Seiersberg",
     "id": "HMGroup-744000168864682",
     "title": "Sales Advisor (m/w/d) - Shopping City Seiersberg (30 Wochenstunden)",
     "place": "Seiersberg",
@@ -950,7 +1773,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864682-sales-advisor-m-w-d-shopping-city-seiersberg-30-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864682",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -958,6 +1789,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.237,
+      9.597
+     ]
+    ],
+    "addr": "Marktgasse 12, 6800 Feldkirch",
     "id": "HMGroup-744000168864199",
     "title": "Sales Advisor (m/w/d) - Feldkirch (geringfügig Samstag 08:45-18:15)",
     "place": "Feldkirch",
@@ -965,7 +1803,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864199-sales-advisor-m-w-d-feldkirch-geringfugig-samstag-08-45-18-15-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864199",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -973,6 +1819,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      48.416,
+      15.621
+     ]
+    ],
+    "addr": "Wiener Straße 96, 3500 Krems an der Donau",
     "id": "HMGroup-744000168864119",
     "title": "Sales Advisor (w/m/d) - KREMS (25 Wochenstunden)",
     "place": "Krems an der Donau",
@@ -980,7 +1833,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864119-sales-advisor-w-m-d-krems-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864119",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -988,6 +1849,13 @@
     ]
    },
    {
+    "geo": [
+     [
+      47.847,
+      16.526
+     ]
+    ],
+    "addr": "Hauptstraße 50, 7000 Eisenstadt",
     "id": "HMGroup-744000168864044",
     "title": "Sales Advisor (m/w/d) - EISENSTADT (20-25 Wochenstunden)",
     "place": "Eisenstadt",
@@ -995,7 +1863,15 @@
     "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864044-sales-advisor-m-w-d-eisenstadt-20-25-wochenstunden-",
     "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864044",
     "posted": "2026-12-24",
-    "pay": "Dein Bruttogehalt richtet sich nach der vereinbarten Wochenarbeitszeit und basiert auf einem Vollzeitgehalt ab € 2.251,- brutto monatlich (14-mal jährlich).",
+    "pay": {
+     "amount": "2.251",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20–25",
+    "needs": "",
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -1006,7 +1882,7 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T12:29:26+00:00",
+  "checked": "2026-12-31T12:37:17+00:00",
   "jobs": []
  }
 ]
