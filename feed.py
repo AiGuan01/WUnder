@@ -56,8 +56,20 @@ def lang(text):
     w = re.findall(r'[a-zäöüß]+', text.lower())
     return 'de' if sum(x in ('und', 'der', 'die', 'mit', 'für', 'wir') for x in w) > sum(x in ('and', 'the', 'with', 'for', 'we', 'you') for x in w) else 'en'
 
-def job(jid, title, place, url, api, text, employment=''):
-    return {'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'url': url, 'api': api,
+def pay(text):
+    # 薪资常按全职换算，自己解读容易误导，所以原样引用公司那句话
+    for line in text.split('\n'):
+        for m in re.finditer(r'(?:€|EUR)\s?\d[\d.,]*|\d[\d.,]*\s?(?:€|EUR)', line):
+            around = line[max(0, m.start() - 110):m.end() + 60]
+            if re.search(r'gehalt|salary|entgelt|beträgt', around, re.I) and re.search(r'brutto|gross', around, re.I) and not re.search(r'prämie|bonus von|voucher|gutschein', line[max(0, m.start() - 40):m.start()], re.I):
+                a = max([x.end() for x in re.finditer(r'[.!?] (?=[A-ZÄÖÜ])', line[:m.start()])] or [0])
+                e = re.search(r'(?<!Std)(?<!zzgl)[.!?)](?= [A-ZÄÖÜ]|$)', line[m.end():])
+                q = line[a:m.end() + (e.end() if e else 999)].strip('- ')
+                return q if len(q) <= 220 else '… ' + line[max(a, m.start() - 90):m.end() + 90].strip().split(' ', 1)[-1].rsplit(' ', 1)[0] + ' …'
+    return ''
+
+def job(jid, title, place, url, api, posted, text, employment=''):
+    return {'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text),
             'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
@@ -67,7 +79,7 @@ def greenhouse(slug, year):
         place = j['location']['name']
         if AUSTRIA.search(place) and wanted(j['title'], '', year):
             d = get(f"{base}/{j['id']}")
-            out.append(job(f"{slug}-{j['id']}", j['title'], place, j['absolute_url'], f"{base}/{j['id']}", plain(html.unescape(d['content']))))
+            out.append(job(f"{slug}-{j['id']}", j['title'], place, j['absolute_url'], f"{base}/{j['id']}", j.get('first_published'), plain(html.unescape(d['content']))))
     return out
 
 def smartrecruiters(slug, year):
@@ -86,7 +98,7 @@ def smartrecruiters(slug, year):
         d = get(f"{base}/{p['id']}")
         s = d['jobAd']['sections']
         text = '\n\n'.join(filter(None, (plain(f"{s[k].get('title') or ''}\n{s[k].get('text') or ''}") for k in ('companyDescription', 'jobDescription', 'qualifications', 'additionalInformation') if k in s)))
-        out.append(job(f"{slug}-{p['id']}", p['name'], p['location'].get('city', ''), d.get('postingUrl') or f"https://jobs.smartrecruiters.com/{slug}/{p['id']}", f"{base}/{p['id']}", text, emp))
+        out.append(job(f"{slug}-{p['id']}", p['name'], p['location'].get('city', ''), d.get('postingUrl') or f"https://jobs.smartrecruiters.com/{slug}/{p['id']}", f"{base}/{p['id']}", p.get('releasedDate'), text, emp))
     return out
 
 def company(c):
@@ -109,6 +121,9 @@ def selftest():
     assert wanted('Intern - Summer 2027', '', 2027) and not wanted('International Sales Manager', '', 2027)
     assert not wanted('Internal Auditor', '', 2027)
     assert plain('<p>A &amp; B</p><ul><li>x</li><li>y</li></ul>') == 'A & B\n- x\n- y'
+    assert pay('Deine Prämie von EUR 1.500,- brutto als Gehalt') == ''
+    assert pay('Wir sind toll. Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.). Mehr dazu.') == 'Das Gehalt liegt bei € 1.204,- pro Monat brutto (20 Std.).'
+    assert pay('Ein Grundgehalt von EUR 1.075,- brutto (Basis 20h, zzgl. Zuschläge). Mehr.').endswith('Zuschläge).')
     old = [{'company': 'Bitpanda', 'checked': 'gestern'}]
     assert merge(old, [None] * len(COMPANIES)) == old
     assert merge(old, [{'company': 'Bitpanda', 'checked': 'heute'}] + [None] * (len(COMPANIES) - 1))[0]['checked'] == 'heute'

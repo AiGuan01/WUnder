@@ -6,4 +6,4 @@
 - `index.html`：网页。学生的选择只保存在自己的浏览器里。
 - `.github/workflows/update.yml`：每天自动更新并部署。
 
-首次使用：在 Settings → Pages 把 Source 设为 **GitHub Actions**，再到 Actions 里手动运行一次。
+网站在 `gh-pages` 分支，由定时任务自动覆盖，不要手动修改那里。
