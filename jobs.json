@@ -1,7 +1,7 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": [
    {
     "geo": [
@@ -22,6 +22,7 @@
     "posted": "2026-12-01",
     "pay": null,
     "start": "February 1, 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "",
@@ -36,7 +37,7 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": [
    {
     "geo": [
@@ -61,6 +62,7 @@
     "posted": "2026-10-26",
     "pay": null,
     "start": "28th June, 2027",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -96,6 +98,7 @@
     "posted": "2026-10-26",
     "pay": null,
     "start": "June 28th",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -110,17 +113,17 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": [
    {
     "geo": [
@@ -145,6 +148,7 @@
      "base": "25"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–25",
     "needs": "Ausgezeichnete Deutsch- und Englischkenntnisse",
@@ -182,6 +186,7 @@
      "base": "25"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
@@ -215,6 +220,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Du fühlst dich in Deutsch und Englisch sehr sicher",
@@ -231,7 +237,7 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": [
    {
     "geo": [
@@ -252,6 +258,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "June 2027",
+    "end": "",
     "dur": "3",
     "hrs": "",
     "needs": "Professional English",
@@ -281,6 +288,7 @@
     "posted": "2026-11-17",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fluent German and English, plus fluency in Italian, Spanish or French",
@@ -295,7 +303,7 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": [
    {
     "geo": [],
@@ -311,6 +319,7 @@
     "posted": "2026-05-20",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "You’re fluent in both Serbian and English (C1)",
@@ -325,17 +334,17 @@
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:52+00:00",
   "jobs": []
  },
  {
   "company": "Roblox",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [],
@@ -351,6 +360,7 @@
     "posted": "2026-03-11",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Excellent speaking and writing skills in both English and Spanish",
@@ -377,6 +387,7 @@
      "text": "$20—$20 USD"
     },
     "start": "",
+    "end": "",
     "dur": "6",
     "hrs": "20",
     "needs": "",
@@ -405,6 +416,7 @@
      "text": "$50—$55 USD"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -422,7 +434,7 @@
  },
  {
   "company": "Dropbox",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [],
@@ -438,6 +450,7 @@
     "posted": "2026-12-10",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Is fluent in English, both written and spoken",
@@ -462,6 +475,7 @@
      "text": "$5,000—$6,000 USD"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -476,7 +490,7 @@
  },
  {
   "company": "Labelbox",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [],
@@ -494,6 +508,7 @@
      "text": "$40—$55 USD"
     },
     "start": "",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "",
@@ -506,7 +521,7 @@
  },
  {
   "company": "Instacart",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [],
@@ -524,6 +539,7 @@
      "text": "$36.80—$41.40 USD …"
     },
     "start": "",
+    "end": "",
     "dur": "6–12",
     "hrs": "",
     "needs": "",
@@ -550,6 +566,7 @@
      "text": "$40—$45 USD …"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -576,6 +593,7 @@
      "text": "$40—$45 USD …"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -588,7 +606,7 @@
  },
  {
   "company": "Pinterest",
-  "checked": "2026-12-31T13:03:48+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [],
@@ -606,6 +624,7 @@
      "text": "$7,000 - $9,500 monthly"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -632,6 +651,7 @@
      "text": "$11,000 monthly"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -646,32 +666,32 @@
  },
  {
   "company": "GitLab",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Canonical",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Grafana Labs",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Remote",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Mozilla",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [
@@ -696,6 +716,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "2027-01-29",
     "dur": "",
     "hrs": "",
     "needs": "Fließendes Deutsch und Englisch",
@@ -727,6 +748,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "2027-01-29",
     "dur": "",
     "hrs": "",
     "needs": "Fließendes Deutsch und Englisch",
@@ -758,6 +780,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Fließende Deutsch- und Englischkenntnisse",
@@ -793,6 +816,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Fließendes Deutsch und Englisch",
@@ -828,6 +852,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Fließendes Deutsch und Englisch",
@@ -863,6 +888,7 @@
      "base": "38,5"
     },
     "start": "",
+    "end": "2027-01-11",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutsch und gute Englischkenntnisse",
@@ -894,6 +920,7 @@
      "base": "38,5"
     },
     "start": "Februar 2027",
+    "end": "",
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
@@ -927,6 +954,7 @@
      "base": "38,5"
     },
     "start": "Februar 2027",
+    "end": "",
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Gute Deutsch- und Englischkenntnisse",
@@ -960,6 +988,7 @@
      "base": "38,5"
     },
     "start": "Februar 2027",
+    "end": "",
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und Englischkenntnisse",
@@ -975,7 +1004,7 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [
@@ -1000,6 +1029,7 @@
      "base": ""
     },
     "start": "February 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English",
@@ -1033,6 +1063,7 @@
      "base": ""
     },
     "start": "März 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "",
@@ -1066,6 +1097,7 @@
      "base": ""
     },
     "start": "April 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift",
@@ -1099,6 +1131,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fluent English skills; German language skills are a plus",
@@ -1133,6 +1166,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "10",
     "needs": "English language skills; German is a plus",
@@ -1168,6 +1202,7 @@
      "base": ""
     },
     "start": "March 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Confident spoken and written English; German is an advantage",
@@ -1201,6 +1236,7 @@
      "base": ""
     },
     "start": "January",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Fluency in English (spoken & written); German skills are an advantage",
@@ -1236,6 +1272,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fluent written and spoken English; German is an advantage but not a prerequisite",
@@ -1269,6 +1306,7 @@
      "base": ""
     },
     "start": "February 2027",
+    "end": "",
     "dur": "8",
     "hrs": "",
     "needs": "Very good command of English; German is an advantage but not a must",
@@ -1303,6 +1341,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "8",
     "hrs": "",
     "needs": "Very good command of English; German is an advantage but not a must",
@@ -1336,6 +1375,7 @@
      "base": "full"
     },
     "start": "sofort",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Gute Deutschkenntnisse",
@@ -1369,6 +1409,7 @@
      "base": ""
     },
     "start": "February 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Excellent communication skills in English (written and verbal)",
@@ -1402,6 +1443,7 @@
      "base": ""
     },
     "start": "mid February 2027",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fluent in written and spoken English",
@@ -1435,6 +1477,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "3–6",
     "hrs": "",
     "needs": "Fluent written and spoken English, German language skills are an advantage",
@@ -1468,6 +1511,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English, both written and spoken",
@@ -1501,6 +1545,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "",
@@ -1534,6 +1579,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Fluent written and spoken English",
@@ -1564,6 +1610,7 @@
     "posted": "2026-11-30",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -1597,6 +1644,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Strong written and spoken English",
@@ -1630,6 +1678,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English; German is an advantage",
@@ -1664,6 +1713,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "≥ 12",
     "hrs": "25",
     "needs": "Sehr gute Englischkenntnisse in Wort und Schrift",
@@ -1698,6 +1748,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fluent in written and spoken English",
@@ -1731,6 +1782,7 @@
      "base": ""
     },
     "start": "January 2027",
+    "end": "",
     "dur": "6",
     "hrs": "",
     "needs": "",
@@ -1765,6 +1817,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
@@ -1798,6 +1851,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
@@ -1812,7 +1866,7 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [
@@ -1833,6 +1887,7 @@
     "posted": "2026-12-01",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "Englischkenntnisse von Vorteil",
@@ -1864,6 +1919,7 @@
     "posted": "2026-10-19",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -1876,7 +1932,7 @@
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": [
    {
     "geo": [
@@ -1901,6 +1957,7 @@
      "base": "20"
     },
     "start": "sofort",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -1934,6 +1991,7 @@
      "base": "40"
     },
     "start": "sofort",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -1967,6 +2025,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2000,6 +2059,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2033,6 +2093,7 @@
      "base": "40"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2066,6 +2127,7 @@
      "base": "40"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2099,6 +2161,7 @@
      "base": "40"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2113,32 +2176,32 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:53+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": [
    {
     "geo": [
@@ -2163,6 +2226,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "",
@@ -2196,6 +2260,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2233,6 +2298,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2266,6 +2332,7 @@
      "base": "full"
     },
     "start": "Februar 2027",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "",
@@ -2299,6 +2366,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -2334,6 +2402,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2367,6 +2436,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -2404,6 +2474,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "",
@@ -2437,6 +2508,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–25",
     "needs": "",
@@ -2453,12 +2525,12 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": []
  },
  {
   "company": "JYSK",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": [
    {
     "geo": [
@@ -2483,6 +2555,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "35",
     "needs": "",
@@ -2516,6 +2589,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "8",
     "needs": "",
@@ -2550,6 +2624,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "9",
     "needs": "",
@@ -2584,6 +2659,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "8",
     "needs": "",
@@ -2619,6 +2695,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "8",
     "needs": "",
@@ -2653,6 +2730,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2686,6 +2764,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7–8",
     "needs": "",
@@ -2721,6 +2800,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2754,6 +2834,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2787,6 +2868,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25–35",
     "needs": "",
@@ -2820,6 +2902,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "35",
     "needs": "",
@@ -2853,6 +2936,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2886,6 +2970,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -2919,6 +3004,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "",
@@ -2952,6 +3038,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -2987,6 +3074,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -3020,6 +3108,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -3053,6 +3142,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -3086,6 +3176,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "",
@@ -3119,6 +3210,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "16",
     "needs": "",
@@ -3154,6 +3246,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -3189,6 +3282,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "25",
     "needs": "",
@@ -3222,6 +3316,7 @@
      "base": "full"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,5",
     "needs": "",
@@ -3238,7 +3333,7 @@
  },
  {
   "company": "Motel One",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": [
    {
     "geo": [
@@ -3259,6 +3354,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "",
@@ -3271,7 +3367,7 @@
  },
  {
   "company": "Securitas",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": [
    {
     "geo": [
@@ -3296,6 +3392,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3330,6 +3427,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "30",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
@@ -3361,6 +3459,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, weitere (Fremd)-Sprachenkenntnisse von Vorteil",
@@ -3392,6 +3491,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
@@ -3423,6 +3523,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3454,6 +3555,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3485,6 +3587,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3516,6 +3619,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3547,6 +3651,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3578,6 +3683,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3609,6 +3715,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3643,6 +3750,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3674,6 +3782,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "80",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
@@ -3705,6 +3814,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3736,6 +3846,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
@@ -3767,6 +3878,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
@@ -3797,6 +3909,7 @@
     "posted": "2026-12-22",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3822,6 +3935,7 @@
     "posted": "2026-12-22",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse",
@@ -3854,6 +3968,7 @@
     "posted": "2026-12-22",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse",
@@ -3884,6 +3999,7 @@
     "posted": "2026-12-22",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Deutschgrundkenntnisse",
@@ -3915,6 +4031,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -3946,6 +4063,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -3973,6 +4091,7 @@
     "posted": "2026-12-11",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse",
@@ -4009,6 +4128,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
@@ -4039,6 +4159,7 @@
     "posted": "2026-12-09",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -4069,6 +4190,7 @@
     "posted": "2026-11-25",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse",
@@ -4099,6 +4221,7 @@
     "posted": "2026-11-24",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Gute Deutschkenntnisse in Wort und Schrift",
@@ -4133,6 +4256,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, Englisch-Grundkenntnisse",
@@ -4164,6 +4288,7 @@
      "base": ""
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, Englisch-Grundkenntnisse",
@@ -4176,7 +4301,7 @@
  },
  {
   "company": "Lidl",
-  "checked": "2026-12-31T13:03:49+00:00",
+  "checked": "2026-12-31T15:51:54+00:00",
   "jobs": [
    {
     "geo": [
@@ -4201,6 +4326,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -4236,6 +4362,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -4267,6 +4394,7 @@
     "posted": "2026-11-30",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -4301,6 +4429,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "10–24",
     "needs": "",
@@ -4336,6 +4465,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -4371,6 +4501,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -4406,6 +4537,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -4441,6 +4573,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4476,6 +4609,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -4512,6 +4646,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4547,6 +4682,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4582,6 +4718,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4617,6 +4754,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -4652,6 +4790,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–20",
     "needs": "",
@@ -4687,6 +4826,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20",
     "needs": "",
@@ -4720,6 +4860,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -4755,6 +4896,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -4791,6 +4933,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4826,6 +4969,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4861,6 +5005,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -4896,6 +5041,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -4929,6 +5075,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–25",
     "needs": "",
@@ -4964,6 +5111,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -4999,6 +5147,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -5030,6 +5179,7 @@
     "posted": "2026-12-09",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -5064,6 +5214,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -5099,6 +5250,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -5134,6 +5286,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -5167,6 +5320,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -5202,6 +5356,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -5237,6 +5392,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -5272,6 +5428,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -5307,6 +5464,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -5343,6 +5501,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -5378,6 +5537,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -5414,6 +5574,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–20",
     "needs": "",
@@ -5449,6 +5610,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "10–20",
     "needs": "",
@@ -5484,6 +5646,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -5519,6 +5682,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -5554,6 +5718,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -5589,6 +5754,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "10–34",
     "needs": "",
@@ -5624,6 +5790,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -5656,6 +5823,7 @@
     "posted": "2026-09-17",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -5690,6 +5858,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -5721,6 +5890,7 @@
     "posted": "2026-12-10",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -5755,6 +5925,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -5790,6 +5961,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–20",
     "needs": "",
@@ -5825,6 +5997,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -5860,6 +6033,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -5895,6 +6069,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -5930,6 +6105,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -5965,6 +6141,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -6000,6 +6177,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–25",
     "needs": "",
@@ -6035,6 +6213,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -6070,6 +6249,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4–15",
     "needs": "",
@@ -6103,6 +6283,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -6138,6 +6319,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6173,6 +6355,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -6208,6 +6391,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "",
@@ -6241,6 +6425,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -6276,6 +6461,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–20",
     "needs": "",
@@ -6311,6 +6497,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "",
@@ -6340,6 +6527,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "Du bringst gute Deutschkenntnisse mit",
@@ -6373,6 +6561,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–25",
     "needs": "",
@@ -6408,6 +6597,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -6443,6 +6633,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–27",
     "needs": "",
@@ -6478,6 +6669,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -6509,6 +6701,7 @@
     "posted": "2026-12-17",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -6543,6 +6736,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6578,6 +6772,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -6613,6 +6808,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6648,6 +6844,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -6683,6 +6880,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6718,6 +6916,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -6753,6 +6952,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -6788,6 +6988,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6823,6 +7024,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6",
     "needs": "",
@@ -6852,6 +7054,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -6885,6 +7088,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -6922,6 +7126,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -6957,6 +7162,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
@@ -6988,6 +7194,7 @@
     "posted": "2026-12-17",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -7018,6 +7225,7 @@
     "posted": "2026-11-24",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7051,6 +7259,7 @@
     "posted": "2026-12-09",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7084,6 +7293,7 @@
     "posted": "2026-12-15",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7117,6 +7327,7 @@
     "posted": "2026-12-11",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7150,6 +7361,7 @@
     "posted": "2026-10-09",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7187,6 +7399,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6",
     "needs": "",
@@ -7216,6 +7429,7 @@
     "posted": "2026-09-28",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7248,6 +7462,7 @@
     "posted": "2026-12-16",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7281,6 +7496,7 @@
     "posted": "2026-12-14",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7314,6 +7530,7 @@
     "posted": "2026-12-21",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7347,6 +7564,7 @@
     "posted": "2026-12-10",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "7,4",
     "needs": "",
@@ -7377,6 +7595,7 @@
     "posted": "2026-12-14",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7410,6 +7629,7 @@
     "posted": "2026-12-22",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7447,6 +7667,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -7482,6 +7703,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",
@@ -7513,6 +7735,7 @@
     "posted": "2026-11-26",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7546,6 +7769,7 @@
     "posted": "2026-11-10",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7579,6 +7803,7 @@
     "posted": "2026-11-10",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7612,6 +7837,7 @@
     "posted": "2026-12-29",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7645,6 +7871,7 @@
     "posted": "2026-12-14",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7682,6 +7909,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -7717,6 +7945,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–27",
     "needs": "",
@@ -7748,6 +7977,7 @@
     "posted": "2026-12-29",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "6–7,4",
     "needs": "Du verfügst über gute Deutschkenntnisse",
@@ -7781,6 +8011,7 @@
     "posted": "2026-12-30",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–20",
     "needs": "",
@@ -7814,43 +8045,11 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–24",
     "needs": "",
     "time": [
-     "h20"
-    ],
-    "kind": "兼职",
-    "lang": "de",
-    "areas": [
-     "销售和客服"
-    ]
-   },
-   {
-    "geo": [
-     [
-      48.23,
-      14.234
-     ]
-    ],
-    "addr": "Kremstalstraße 92, 4050 Traun",
-    "id": "lidl-781215",
-    "title": "Samstagsjob Verkauf (w/m/d) 6-7,4 Std./Woche",
-    "place": "Traun",
-    "near": false,
-    "remote": false,
-    "open": false,
-    "url": "https://karriere.lidl.at/positionen-bei-lidl-oesterreich/samstagsjob-verkauf-w-m-d-6-7-4-std.-woche-traun-781215",
-    "api": "",
-    "posted": "2026-12-29",
-    "pay": null,
-    "start": "",
-    "dur": "",
-    "hrs": "6–7,4",
-    "needs": "",
-    "time": [
-     "sat",
-     "ger",
      "h20"
     ],
     "kind": "兼职",
@@ -7878,6 +8077,7 @@
     "posted": "2026-12-30",
     "pay": null,
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15",
     "needs": "",
@@ -7912,6 +8112,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -7947,6 +8148,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "20–30",
     "needs": "",
@@ -7982,6 +8184,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -8017,6 +8220,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -8052,6 +8256,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -8087,6 +8292,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–30",
     "needs": "",
@@ -8122,6 +8328,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "10",
     "needs": "",
@@ -8155,6 +8362,7 @@
      "base": "20"
     },
     "start": "",
+    "end": "",
     "dur": "",
     "hrs": "15–24",
     "needs": "",

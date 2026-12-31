@@ -1,6 +1,6 @@
 # 读取公司的公开招聘接口，写成 jobs.json。读取失败的公司保留上一次的数据。
 # 职位全文不保存也不公开：网页在学生点开时，直接从公司的接口（api 字段）读取。
-import html, json, os, re, sys, time, urllib.request
+import html, json, os, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -113,6 +113,10 @@ def start(title, text):
         if m: return m[1].title() if m[1].isupper() else m[1]
     return ''
 
+def deadline(text):  # 申请截止日期，只认德语写法 日.月.年
+    m = re.search(r'Bewerbungs(?:schluss|frist|ende)\b[^\n\d]{0,20}(\d{1,2})\.(\d{1,2})\.(20\d\d)', text, re.I)
+    return f'{m[3]}-{int(m[2]):02}-{int(m[1]):02}' if m else ''
+
 WORDS = {'three': '3', 'drei': '3', 'six': '6', 'sechs': '6', 'eight': '8', 'twelve': '12', 'zwölf': '12'}
 def duration(text):  # 几个月
     for m in re.finditer(rf'(?:(mindestens|at least|min\.) )?(?<![\d.,$€])\b(\d+|{"|".join(WORDS)})(?:\s?[-–]\s?(\d+))?[ -](?:Monat|months?\b)', text, re.I):
@@ -147,7 +151,7 @@ def needs(text):  # 语言要求，引用公司原文
 
 def job(jid, title, place, url, api, posted, text, employment='', loc={}):
     street = loc.get('address') or ''
-    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text), 'time': slots(title, text, hours(title, text)),
+    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'end': deadline(text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text), 'time': slots(title, text, hours(title, text)),
             'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
@@ -189,7 +193,10 @@ def lidl(host, year):
     if not urls: raise ValueError('empty list')
     out = []
     for u in filter(low_hours, urls):
-        page = get(u, raw=True)
+        try: page = get(u, raw=True)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410): continue  # 目录里还有，但职位刚下架
+            raise
         found = [d for d in (json.loads(m, strict=False) for m in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', page, re.S)) if d.get('@type') == 'JobPosting']
         if not found: continue
         d = found[0]
@@ -197,6 +204,7 @@ def lidl(host, year):
         a = loc['address']
         out.append(job(f"lidl-{u.rsplit('-', 1)[1]}", html.unescape(d['title']), a.get('addressLocality') or '', u, '', d.get('datePosted'), plain(html.unescape(d['description'])), 'part-time',
                        {'address': a.get('streetAddress'), 'postalCode': a.get('postalCode'), **{k: v for k, v in (loc.get('geo') or {}).items() if k in ('latitude', 'longitude')}}))
+    if not out: raise ValueError('no readable jobs')
     return out
 
 def company(c):
@@ -214,6 +222,16 @@ def merge(old, new):
     return [n or before[c[2]] for c, n in zip(COMPANIES, new) if n or c[2] in before]
 
 def selftest():
+    global get
+    real, page = get, '<script type="application/ld+json">{"@type":"JobPosting","title":"Verkauf","description":"x","jobLocation":{"address":{"addressLocality":"Wien"}}}</script>'
+    def get(u, raw=False):
+        if 'sitemap' in u: return '<loc>https://x.at/a-20-std-1</loc><loc>https://x.at/b-20-std-2</loc>'
+        if u.endswith('1'): raise urllib.error.HTTPError(u, 404, '', {}, None)
+        return page
+    low, globals()['low_hours'] = low_hours, bool
+    try: assert [j['id'] for j in lidl('x.at', 2027)] == ['lidl-2']
+    finally: get = real; globals()['low_hours'] = low
+    assert deadline('x\nBewerbungsschluss: 29.1.2027\n') == '2027-01-29' and deadline('meets various deadlines') == ''
     assert wanted('Praktikum Audit (m/w/d)', '', 2027) and wanted('Assistenz', 'part_time', 2027)
     assert not wanted('Ferialpraktikum HTL Wien', '', 2027) and not wanted('Praktikum ab Februar 2026', '', 2027)
     assert wanted('Intern - Summer 2027', '', 2027) and not wanted('International Sales Manager', '', 2027)
