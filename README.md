@@ -5,6 +5,7 @@
 - `feed.py`：读取职位，写入 `jobs.json`。要增加公司，改最上面的 `COMPANIES`。Lidl 从官网公开的职位目录读取，只取每周 20 小时起或更少的普通岗位。
 - `index.html`：网页。学生的选择只保存在自己的浏览器里。
 - `plz.json`：奥地利邮编的坐标，用来算距离。来源：[GeoNames](https://www.geonames.org/)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），每个邮编取中位数；维也纳各区的中心按 Statistik Austria 的区界计算。
+- 样式：参考 WU Wien 公布的网页配色，但不是 WU 的服务，不使用它的标志。字体 Besley 和 Montserrat（SIL Open Font License 1.1）直接放在网页里，不连接 Google。
 - `.github/workflows/update.yml`：每天自动更新并部署。
 
 网站在 `gh-pages` 分支，由定时任务自动覆盖，不要手动修改那里。
