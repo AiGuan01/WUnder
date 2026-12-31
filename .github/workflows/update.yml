@@ -19,7 +19,7 @@ jobs:
           git add jobs.json
           git commit -m '更新职位' || exit 0
           git pull --rebase && git push
-      - name: 放到网站分支并让 Pages 重新生成
+      - name: 放到网站分支，Pages 会自动重新生成
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           mkdir site && cp index.html jobs.json site/ && touch site/.nojekyll && cd site
@@ -27,5 +27,3 @@ jobs:
           git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm '更新网站'
           git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" gh-pages
-          # 用 GITHUB_TOKEN 推送不一定会触发生成，所以明确请求一次
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
