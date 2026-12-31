@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Studentenjobs Österreich</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self' https://boards-api.greenhouse.io https://api.smartrecruiters.com; img-src data:">
+<link rel="icon" href="data:,"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1020);--ink:light-dark(#15132b,#efeefa);--mute:light-dark(#5d5a75,#aaa8c4);--line:light-dark(#dcd9ea,#34345a);--soft:light-dark(#fdeef4,#271b33);--blue:light-dark(#2a2fd6,#a5aaff);--on:light-dark(#fff,#0f1020);--hero:light-dark(#2a2fd6,#23279f);--pink:#ffc9dc;--red:light-dark(#b0102c,#ff93a3);--redbg:light-dark(#ffe3e6,#41141f);--good:light-dark(#0b6b4f,#7fdcb9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip}
+header,.in{padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:auto}
+header{background:var(--hero);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding-block:14px 6px;max-width:none}
+header b{font-size:24px;font-weight:700;letter-spacing:-.02em;margin-right:auto}
+header a{color:inherit;text-decoration:none;padding:8px 16px;min-height:44px;border-radius:22px;display:flex;align-items:center}
+header a:hover{background:#ffffff22}header a[aria-current]{background:var(--pink);color:#15132b;font-weight:600}
+.hero{background:var(--hero);color:#fff;padding-block:28px 40px}
+.hero .mute{color:#e2e2ff}.hero a{color:#fff}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.02em;overflow-wrap:anywhere}h2{font-size:24px}h3{font-size:18px}
+p{margin:8px 0;max-width:68ch}.mute{color:var(--mute);font-size:15px}
+label{display:block;font-size:15px;font-weight:600}
+input,textarea,select{display:block;width:100%;margin-top:6px;padding:10px 14px;min-height:46px;font:inherit;font-size:16px;font-weight:400;color:inherit;background:var(--bg);border:1px solid light-dark(#8d89a8,#6d6b93);border-radius:10px}
+textarea{resize:vertical}::placeholder{color:var(--mute);opacity:1}
+input[type=checkbox]{width:24px;height:24px;min-height:0;margin:0;accent-color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}header :focus-visible,.hero :focus-visible{outline-color:#fff}
+button{font:inherit;font-weight:600;line-height:1.2;min-height:46px;padding:10px 22px;border:1.5px solid var(--blue);border-radius:23px;background:transparent;color:var(--blue);cursor:pointer}
+button:hover:not(:disabled){background:var(--soft)}button.main{background:var(--blue);color:var(--on)}button.main:hover:not(:disabled){background:light-dark(#1b1fa8,#c4c7ff)}button:disabled{opacity:.5;cursor:default}
+.hero button.main{background:var(--pink);border-color:var(--pink);color:#15132b}.hero button.main:hover{background:#fff}
+button.link{border:0;padding:8px 4px;background:none;font-size:14px;text-decoration:underline;border-radius:6px}
+button.red{color:var(--red);border-color:var(--red)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}*+.grid{margin-top:16px}
+.box,.info{padding:14px 18px;margin-top:18px;border-radius:12px}.box{background:var(--redbg);color:var(--red)}.info{background:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:16px 0 0}.chips legend{font-size:15px;font-weight:600;padding:0;margin-bottom:6px}
+.chips label{display:flex;align-items:center;gap:8px;font-weight:400;min-height:44px;padding:4px 16px;border:1px solid light-dark(#8d89a8,#6d6b93);border-radius:22px;cursor:pointer}.chips label:has(:checked){background:var(--blue);color:var(--on);border-color:var(--blue);font-weight:600}.chips label:has(:focus-visible){outline:3px solid var(--blue);outline-offset:2px}.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.find{display:grid;gap:32px 56px;padding-block:32px 60px;align-items:start}.deck{max-width:620px;width:100%;margin-inline:auto}
+.card{border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--bg);box-shadow:0 10px 30px light-dark(#15132b1f,#0006);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.card h2{font-size:26px;margin:4px 0 10px;overflow-wrap:anywhere}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.tags span{font-size:14px;padding:3px 12px;border-radius:14px;background:var(--line)}.tags .hit{background:var(--good);color:var(--bg);font-weight:600}
+.card pre{font:inherit;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;user-select:text;-webkit-user-select:text}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.hero .bar button:not(.main){color:#fff;border-color:#fff}.hero .bar button:not(.main):hover{background:#ffffff22}
+small{font-size:14px;color:var(--mute);overflow-wrap:anywhere}small.bad{color:var(--red)}
+
+header select{width:auto;margin:0;min-height:44px;background:transparent;color:#fff;border-color:#ffffff80;border-radius:22px}header option{color:#15132b}
+.find{grid-template-columns:minmax(0,1fr)}summary{cursor:pointer;font-weight:600}h2+.mute{margin-top:4px}
+.kept{list-style:none;padding:0;margin:0}.kept li{padding:20px 0;border-bottom:1px solid var(--line)}.kept strong{font-size:19px;display:block}
+footer{border-top:1px solid var(--line);padding-block:24px 48px}
+@media(min-width:960px){.find{grid-template-columns:320px minmax(0,1fr)}}@media(max-width:959px){.deck{order:-1}}
+</style></head><body>
+<header><b data-t="brand"></b><a href="#find" data-t="find"></a><a href="#kept" data-t="kept"></a><select id="ui" aria-label="Sprache / Language / 语言"><option value="de">Deutsch</option><option value="en">English</option><option value="zh">中文</option></select></header>
+<main id="app"><div class="hero"><div class="in"><h1>…</h1></div></div></main>
+<footer><div class="in mute" data-t="foot"></div></footer>
+<script>
+const $=(s,r=document)=>r.querySelector(s),app=$('#app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr=x=>Array.isArray(x)?x:[];
+// 浏览器禁止保存时照常使用，只是不会记住
+// 职位类型和方向在 jobs.json 里用中文作标识，中文界面直接显示
+const T={"zh": {"brand": "学生职位", "find": "找工作", "kept": "想申请", "title": "奥地利学生职位", "foot": "职位来自公司官网的公开招聘页，每天自动检查，不是全部职位。你的选择只保存在这个浏览器里，不会上传。点“看完整描述”时，浏览器会直接连接公司使用的招聘系统。", "findSub": "右滑放进“想申请”，左滑跳过。不会自动投递，由你自己去官网申请。", "matter": "什么对你重要", "first": "符合的职位排在前面。", "place": "地点", "near": "维也纳和周边", "all": "整个奥地利", "kind": "工作类型", "area": "方向", "lang": "职位描述的语言", "left": "还有 {0} 个职位", "full": "看完整描述", "loading": "正在从公司系统读取。", "loadFail": "没有读取成功。请直接打开公司官网查看。", "copy": "复制描述", "want": "想申请", "copied": "已复制", "copyHand": "请用 Ctrl+C 或长按复制", "site": "公司官网原文", "checked": "{0} 检查时还在招", "skip": "跳过", "undo": "退回上一个", "reseen": "重新看跳过的职位", "done": "都看完了", "doneSub": "可以换个地点，或者明天再来。", "none": "暂时没有职位", "noneSub": "请稍后再来。", "late": "上次没有更新成功：{0}。", "saved": "已放进“想申请”：{0}", "keptSub": "复制描述，粘贴到你写简历和动机信的地方，再去官网提交。", "keptNone": "还没有职位。在“找工作”里右滑一个喜欢的。", "gone": "这个职位已经不在最近的列表里，可能已经下架。请先打开官网确认。", "apply": "去官网申请", "drop": "移除", "fail": "职位没有读取成功", "failSub": "请检查网络，然后刷新页面。", "de": "德语描述", "en": "英语描述"},
+"de": {"brand": "Studentenjobs", "find": "Jobs finden", "kept": "Gemerkt", "title": "Studentenjobs in Österreich", "foot": "Die Stellen kommen von den öffentlichen Karriereseiten der Unternehmen und werden täglich automatisch geprüft. Die Liste ist nicht vollständig. Deine Auswahl bleibt in diesem Browser und wird nicht übertragen. Wenn du „Ganze Beschreibung“ öffnest, verbindet sich dein Browser direkt mit dem Bewerbungssystem des Unternehmens.", "findSub": "Nach rechts wischen zum Merken, nach links zum Überspringen. Es wird nichts automatisch abgeschickt. Du bewirbst dich selbst beim Unternehmen.", "matter": "Was ist dir wichtig?", "first": "Passende Stellen stehen oben.", "place": "Ort", "near": "Wien und Umgebung", "all": "Ganz Österreich", "kind": "Art der Stelle", "area": "Bereich", "lang": "Sprache der Anzeige", "left": "Noch {0} Stellen", "full": "Ganze Beschreibung", "loading": "Wird vom Unternehmen geladen.", "loadFail": "Das Laden hat nicht geklappt. Bitte öffne die Anzeige direkt beim Unternehmen.", "copy": "Beschreibung kopieren", "want": "Merken", "copied": "Kopiert", "copyHand": "Bitte mit Strg+C oder langem Druck kopieren", "site": "Anzeige beim Unternehmen", "checked": "am {0} noch online", "skip": "Überspringen", "undo": "Letzte zurückholen", "reseen": "Übersprungene noch einmal ansehen", "done": "Alles angesehen", "doneSub": "Ändere den Ort oder schau morgen wieder vorbei.", "none": "Zurzeit keine Stellen", "noneSub": "Bitte schau später wieder vorbei.", "late": "Zuletzt nicht aktualisiert: {0}.", "saved": "Gemerkt: {0}", "keptSub": "Kopiere die Beschreibung für Lebenslauf und Motivationsschreiben und bewirb dich dann beim Unternehmen.", "keptNone": "Noch nichts gemerkt. Wische unter „Jobs finden“ eine Stelle nach rechts.", "gone": "Diese Stelle steht nicht mehr in der aktuellen Liste und ist vielleicht nicht mehr offen. Bitte prüfe das zuerst beim Unternehmen.", "apply": "Beim Unternehmen bewerben", "drop": "Entfernen", "fail": "Die Stellen konnten nicht geladen werden", "failSub": "Prüfe deine Verbindung und lade die Seite neu.", "de": "Anzeige auf Deutsch", "en": "Anzeige auf Englisch", "实习": "Praktikum", "学生工": "Werkstudentenjob", "兼职": "Teilzeit", "数据和 IT": "Daten und IT", "市场和传播": "Marketing und Kommunikation", "财务和审计": "Finanzen und Audit", "人事": "Personal", "销售和客服": "Verkauf und Service", "项目和运营": "Projekte und Abläufe", "产品和设计": "Produkt und Design", "法律": "Recht"},
+"en": {"brand": "Student jobs", "find": "Find jobs", "kept": "Saved", "title": "Student jobs in Austria", "foot": "Jobs come from companies' public career pages and are checked automatically every day. The list is not complete. Your choices stay in this browser and are not sent anywhere. When you open “Full description”, your browser connects directly to the company's hiring system.", "findSub": "Swipe right to save, left to skip. Nothing is sent automatically. You apply on the company's site yourself.", "matter": "What matters to you?", "first": "Matching jobs come first.", "place": "Place", "near": "Vienna and surroundings", "all": "All of Austria", "kind": "Type of job", "area": "Field", "lang": "Language of the posting", "left": "{0} jobs left", "full": "Full description", "loading": "Loading from the company.", "loadFail": "This could not be loaded. Please open the posting on the company's site.", "copy": "Copy description", "want": "Save", "copied": "Copied", "copyHand": "Press Ctrl+C or long-press to copy", "site": "Posting on the company's site", "checked": "still open on {0}", "skip": "Skip", "undo": "Bring back the last one", "reseen": "Look at skipped jobs again", "done": "You have seen them all", "doneSub": "Try another place, or come back tomorrow.", "none": "No jobs right now", "noneSub": "Please come back later.", "late": "Not updated last time: {0}.", "saved": "Saved: {0}", "keptSub": "Copy the description to write your CV and cover letter, then apply on the company's site.", "keptNone": "Nothing saved yet. Swipe a job to the right under “Find jobs”.", "gone": "This job is no longer in the latest list and may be closed. Please check the company's site first.", "apply": "Apply on the company's site", "drop": "Remove", "fail": "The jobs could not be loaded", "failSub": "Check your connection and reload the page.", "de": "Posting in German", "en": "Posting in English", "实习": "Internship", "学生工": "Working student", "兼职": "Part-time", "数据和 IT": "Data and IT", "市场和传播": "Marketing and communication", "财务和审计": "Finance and audit", "人事": "HR", "销售和客服": "Sales and service", "项目和运营": "Projects and operations", "产品和设计": "Product and design", "法律": "Legal"}};
+const t=(k,...a)=>(T[me.ui][k]??k).replace('{0}',a[0]);
+let me={near:'wien',kind:[],area:[],lang:[],seen:[],kept:[],ui:['zh','de','en'].find(l=>navigator.language.startsWith(l))||'en'};try{me={...me,...JSON.parse(localStorage.jobs||'{}')}}catch{}
+if(!T[me.ui])me.ui='en';
+const save=()=>{try{localStorage.jobs=JSON.stringify(me)}catch{}};
+let feed=null,skipped=false,info='',texts={},failed={};
+const KIND=['实习','学生工','兼职'],AREA=['数据和 IT','市场和传播','财务和审计','人事','销售和客服','项目和运营','产品和设计','法律'],LANG=['de','en'];
+const DAY=864e5,age=c=>(Date.now()-Date.parse(c.checked))/DAY;
+// 超过 7 天没更新成功的公司不再显示，避免学生去申请已经下架的职位
+const openings=()=>feed.filter(c=>age(c)<7).flatMap(c=>arr(c.jobs).map(o=>({...o,company:c.company,checked:c.checked})));
+const hits=o=>[o.kind,...arr(o.areas),o.lang].filter(x=>[...me.kind,...me.area,...me.lang].includes(x));
+const score=o=>[[o.kind,me.kind],[o.areas,me.area],[o.lang,me.lang]].filter(([v,p])=>arr([].concat(v)).some(x=>p.includes(x))).length;
+const deck=()=>{const gone=new Set([...me.seen,...me.kept.map(k=>k.id)]);return openings().filter(o=>!gone.has(o.id)&&(me.near==='all'||o.near)).sort((a,b)=>score(b)-score(a)||b.near-a.near||(a.id<b.id?-1:1))};
+const stamp=x=>new Date(x).toLocaleDateString({zh:'zh-CN',de:'de-AT',en:'en-GB'}[me.ui],{day:'numeric',month:'long'});
+const https=u=>/^https:\/\//.test(u)?u:'';
+// 接口返回的是 HTML，只取文字
+function plain(h){const d=new DOMParser().parseFromString(h,'text/html');d.querySelectorAll('script,style').forEach(e=>e.remove());d.querySelectorAll('li').forEach(e=>e.prepend('\n- '));d.querySelectorAll('p,div,h1,h2,h3,h4,ul,ol,br').forEach(e=>e.after('\n'));return d.body.textContent.replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim()}
+async function load(o){
+  if(!/^https:\/\/(boards-api\.greenhouse\.io|api\.smartrecruiters\.com)\//.test(o.api))throw 0;
+  const r=await fetch(o.api,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});if(!r.ok)throw r.status;const d=await r.json();
+  if(d.content)return plain(new DOMParser().parseFromString(d.content,'text/html').body.textContent);
+  const s=d.jobAd.sections;return ['companyDescription','jobDescription','qualifications','additionalInformation'].filter(k=>s[k]?.text).map(k=>(s[k].title||'')+'\n'+plain(s[k].text)).join('\n\n');
+}
+const text=o=>`<details data-id="${esc(o.id)}" ${texts[o.id]||failed[o.id]?'open':''}><summary>${t('full')}</summary><div class="text">${body(o.id)}</div></details>`;
+const body=id=>texts[id]?`<button class="link" data-do="copy" data-id="${esc(id)}">${t('copy')}</button><pre>${esc(texts[id])}</pre>`:`<p class="mute">${t(failed[id]?'loadFail':'loading')}</p>`;
+const find=id=>openings().find(o=>o.id===id)||me.kept.find(o=>o.id===id);
+const chips=(k,name,opts)=>`<fieldset class="chips"><legend>${name}</legend>${opts.map((v,i)=>`<label><input type="checkbox" id="pf${k}${i}" data-pref="${k}" value="${v}" ${me[k].includes(v)?'checked':''}>${esc(t(v))}</label>`).join('')}</fieldset>`;
+const hero=(h,p)=>`<div class="hero"><div class="in"><h1>${h}</h1><p>${p}</p></div></div>`;
+function vFind(){
+  const l=deck(),o=l[0],h=o?hits(o):[],newest=Math.min(...arr(feed).map(age)),late=arr(feed).filter(c=>age(c)>newest+1).map(c=>c.company);
+  return hero(t('find'),t('findSub'))+`<div class="in">${info?`<div class="info" role="status">${esc(info)}</div>`:''}<div class="find">
+  <div><h2>${t('matter')}</h2><p class="mute">${t('first')}</p><label>${t('place')}<select id="near"><option value="wien">${t('near')}</option><option value="all" ${me.near==='all'?'selected':''}>${t('all')}</option></select></label>${chips('kind',t('kind'),KIND)}${chips('area',t('area'),AREA)}${chips('lang',t('lang'),LANG)}</div>
+  <div class="deck">${o?`<p class="mute">${t('left',l.length)}</p><article class="card" data-id="${esc(o.id)}"><b>${esc(o.company)}</b><h2>${esc(o.title)}</h2><span class="mute">${esc(o.place)}</span>
+  <div class="tags">${[o.kind,...arr(o.areas),o.lang].map(x=>`<span class="${h.includes(x)?'hit':''}">${h.includes(x)?'✓ ':''}${esc(t(x))}</span>`).join('')}</div>${text(o)}
+  <p class="mute"><a href="${esc(https(o.url))}" target="_blank" rel="noopener noreferrer" draggable="false">${t('site')}</a>, ${t('checked',stamp(o.checked))}</p></article>
+  <div class="pair"><button id="no" data-do="skip">${t('skip')}</button><button id="yes" class="main" data-do="want">${t('want')}</button></div>`
+  :openings().length?'<h2>'+t('done')+'</h2><p>'+t('doneSub')+'</p>':'<h2>'+t('none')+'</h2><p>'+t('noneSub')+'</p>'}
+  <div class="bar">${skipped?'<button id="undo" class="link" data-do="undo">'+t('undo')+'</button>':''}${me.seen.length&&!o?'<button class="link" data-do="reseen">'+t('reseen')+'</button>':''}</div>
+  ${late.length?`<p class="mute">${esc(t('late',late.join(', ')))}</p>`:''}</div></div></div>`;
+}
+function vKept(){
+  const live=new Set(openings().map(o=>o.id));
+  return hero(t('kept'),t(me.kept.length?'keptSub':'keptNone'))+`<div class="in"><ul class="kept">${me.kept.map(o=>`<li><strong>${esc(o.title)}</strong><span class="mute">${esc(o.company)}, ${esc(o.place)}</span>${live.has(o.id)?'':'<div class="box">'+t('gone')+'</div>'}
+  ${text(o)}<div class="bar"><a href="${esc(https(o.url))}" target="_blank" rel="noopener noreferrer">${t('apply')}</a><button class="link" data-do="drop" data-id="${esc(o.id)}">${t('drop')}</button></div></li>`).join('')}</ul></div>`;
+}
+const route=()=>location.hash==='#kept'?'#kept':'#find';
+function render(){
+  if(!feed)return;const y=scrollY,f=document.activeElement?.id;app.innerHTML=route()==='#kept'?vKept():vFind();
+  document.querySelectorAll('header a').forEach(a=>a.toggleAttribute('aria-current',a.hash===route()));scrollTo(0,y);if(f)document.getElementById(f)?.focus({preventScroll:true});
+}
+const acts={
+  skip:()=>{const o=deck()[0];if(!o)return;me.seen.push(o.id);skipped=true;info=''},
+  undo:()=>{me.seen.pop();skipped=false},reseen:()=>{me.seen=[];skipped=false},
+  want:()=>{const o=deck()[0];if(!o)return;me.kept.unshift(o);skipped=false;info=t('saved',o.company+', '+o.title)},
+  drop:b=>{me.kept=me.kept.filter(o=>o.id!==b.dataset.id)},
+};
+const act=(n,b)=>{acts[n](b);save();render()};
+app.addEventListener('click',async e=>{const b=e.target.closest('[data-do]');if(!b)return;
+  if(b.dataset.do!=='copy')return act(b.dataset.do,b);
+  try{await navigator.clipboard.writeText(texts[b.dataset.id]);b.textContent=t('copied')}catch{getSelection().selectAllChildren(b.nextElementSibling);b.textContent=t('copyHand')}});
+const busy=new Set();
+app.addEventListener('toggle',async e=>{const id=e.target.dataset?.id;if(!e.target.open||!id||texts[id]||busy.has(id))return;
+  busy.add(id);delete failed[id];try{texts[id]=await load(find(id))}catch(x){console.warn(x);failed[id]=1}busy.delete(id);render()},true);
+app.addEventListener('change',e=>{const k=e.target.dataset.pref;if(k)me[k]=e.target.checked?[...me[k],e.target.value]:me[k].filter(x=>x!==e.target.value);else if(e.target.id==='near')me.near=e.target.value;else return;skipped=false;save();render()});
+function words(){document.documentElement.lang=me.ui;document.title=t('title');document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));$('#ui').value=me.ui}
+$('#ui').onchange=e=>{me.ui=e.target.value;info='';save();words();render()};words();
+addEventListener('hashchange',()=>{info='';skipped=false;render();scrollTo(0,0)});
+// 左右滑：只跟随横向移动，上下滚动不受影响
+let drag=null;
+app.addEventListener('pointerdown',e=>{const c=e.target.closest('.card');if(c&&e.button===0&&!e.target.closest('pre'))drag={c,x:e.clientX,y:e.clientY,dx:0,on:false}});
+app.addEventListener('pointermove',e=>{
+  if(!drag)return;drag.dx=e.clientX-drag.x;
+  if(!drag.on){if(Math.abs(drag.dx)<12||Math.abs(drag.dx)<Math.abs(e.clientY-drag.y))return;drag.on=true;drag.c.setPointerCapture(e.pointerId)}
+  drag.c.style.transform=`translateX(${drag.dx}px) rotate(${drag.dx/40}deg)`;
+});
+const drop=e=>{if(!drag)return;const {c,dx,on}=drag;drag=null;if(!on)return;if(e.type==='pointerup'&&Math.abs(dx)>100)act(dx>0?'want':'skip');else c.style.transform=''};
+app.addEventListener('pointerup',drop);app.addEventListener('pointercancel',drop);
+
+fetch('jobs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{feed=arr(d);render()}).catch(e=>{console.error(e);app.innerHTML=hero(t('fail'),t('failSub'))});
+</script></body></html>

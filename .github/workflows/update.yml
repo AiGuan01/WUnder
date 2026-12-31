@@ -1,0 +1,27 @@
+name: 更新职位并部署
+on:
+  schedule: [{cron: '17 3 * * *'}]  # UTC，维也纳时间冬天 4:17，夏天 5:17
+  workflow_dispatch:
+  push: {branches: [main]}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: site}
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: {name: github-pages, url: '${{ steps.deploy.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 feed.py
+      # 每天的提交也让 GitHub 不会因为 60 天没有活动而停掉定时任务
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add jobs.json
+          git commit -m '更新职位' || exit 0
+          git pull --rebase && git push
+      - run: mkdir site && cp index.html jobs.json site/
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v4

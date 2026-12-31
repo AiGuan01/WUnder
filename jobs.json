@@ -1,0 +1,892 @@
+[
+ {
+  "company": "Bitpanda",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": [
+   {
+    "id": "bitpanda-5055922101",
+    "title": "Intern, Engineering",
+    "place": "Vienna, Vienna, Austria",
+    "near": true,
+    "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs/5055922101",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Bitmovin",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": [
+   {
+    "id": "bitmovin-8916614002",
+    "title": "AI Intern - Product, Business & Marketing - Summer 2027 (AI & Beyond Incubator)",
+    "place": "Vienna; Klagenfurt; Berlin",
+    "near": true,
+    "url": "https://bitmovin.com/careers/8916614002?gh_jid=8916614002",
+    "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916614002",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "市场和传播",
+     "产品和设计"
+    ]
+   },
+   {
+    "id": "bitmovin-8916523002",
+    "title": "Software Engineer Intern - Summer 2027 (AI & Beyond Incubator)",
+    "place": "Vienna; Klagenfurt; Berlin",
+    "near": true,
+    "url": "https://bitmovin.com/careers/8916523002?gh_jid=8916523002",
+    "api": "https://boards-api.greenhouse.io/v1/boards/bitmovin/jobs/8916523002",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "PlanRadar",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": []
+ },
+ {
+  "company": "GoStudent",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": []
+ },
+ {
+  "company": "kununu",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": [
+   {
+    "id": "kununu-5082904101",
+    "title": "Werkstudent Content Quality & Support – Content Operations (m/w/d)",
+    "place": "Vienna, Austria",
+    "near": true,
+    "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5082904101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5082904101",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "市场和传播",
+     "销售和客服",
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "kununu-5039980101",
+    "title": "Werkstudent Data Management (m/w/d)",
+    "place": "Vienna, Austria",
+    "near": true,
+    "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5039980101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5039980101",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "id": "kununu-5086858101",
+    "title": "Werkstudent People & Culture (m/w/d)",
+    "place": "Vienna, Austria",
+    "near": true,
+    "url": "https://job-boards.eu.greenhouse.io/kununu/jobs/5086858101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/kununu/jobs/5086858101",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "人事"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "fiskaly",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": [
+   {
+    "id": "fiskaly-5082225101",
+    "title": "AI Engineering Intern, Summer 2027",
+    "place": "Vienna, Vienna, Austria",
+    "near": true,
+    "url": "https://www.fiskaly.com/jobs/5082225101?gh_jid=5082225101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5082225101",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "id": "fiskaly-5036219101",
+    "title": "Sales Assistant – New Business (Part-time)",
+    "place": "Vienna, Vienna, Austria",
+    "near": true,
+    "url": "https://www.fiskaly.com/jobs/5036219101?gh_jid=5036219101",
+    "api": "https://boards-api.greenhouse.io/v1/boards/fiskaly/jobs/5036219101",
+    "kind": "兼职",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Wolt",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": []
+ },
+ {
+  "company": "SumUp",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Datadog",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Bosch",
+  "checked": "2026-12-31T12:06:24+00:00",
+  "jobs": [
+   {
+    "id": "BoschGroup-744000168542519",
+    "title": "Ferialpraktikum Uni/FH Linz (w/m/div.)",
+    "place": "Linz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168542519-ferialpraktikum-uni-fh-linz-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168542519",
+    "kind": "实习",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "id": "BoschGroup-744000168541830",
+    "title": "Ferialpraktikum TU/FH Wien (w/m/div.)",
+    "place": "Wien",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541830-ferialpraktikum-tu-fh-wien-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541830",
+    "kind": "实习",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "id": "BoschGroup-744000168541289",
+    "title": "Praktikum im technischen Projekt- & Qualitätsmanagement (w/m/div.)",
+    "place": "Wien",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168541289-praktikum-im-technischen-projekt-qualitatsmanagement-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168541289",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "BoschGroup-744000168479372",
+    "title": "Praktikum UX/UI Design (w/m/div.)",
+    "place": "Wien",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168479372-praktikum-ux-ui-design-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168479372",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "产品和设计"
+    ]
+   },
+   {
+    "id": "BoschGroup-744000168477589",
+    "title": "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
+    "place": "Wien",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477589-praktikum-hardware-erprobungsdatenverwaltung-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000168477589",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "id": "BoschGroup-744000167656659",
+    "title": "Ferialpraktikum 2027 (w/m/div.)",
+    "place": "Hallein",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167656659-ferialpraktikum-2027-w-m-div-",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000167656659",
+    "kind": "实习",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "id": "BoschGroup-744000166880945",
+    "title": "Praktikum Internationales Projektmanagement & Industrialisierung (w/m/div.) ab Februar 2027",
+    "place": "Hallein",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166880945-praktikum-internationales-projektmanagement-industrialisierung-w-m-div-ab-februar-2027",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166880945",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "BoschGroup-744000166467890",
+    "title": "Praktikum Qualitätsmanagement Abgasnachbehandlung (w/m/div.) ab Februar 2027",
+    "place": "Hallein",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166467890-praktikum-qualitatsmanagement-abgasnachbehandlung-w-m-div-ab-februar-2027",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000166467890",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "BoschGroup-744000163390435",
+    "title": "Praktikum Fertigungsprozessentwicklung & Technische IT (w/m/div.) ab Februar 2026",
+    "place": "Hallein",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390435-praktikum-fertigungsprozessentwicklung-technische-it-w-m-div-ab-februar-2026",
+    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000163390435",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "数据和 IT",
+     "项目和运营"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Red Bull",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": [
+   {
+    "id": "RedBull-744000168477269",
+    "title": "Internship Global Partnerships",
+    "place": "Fuschl",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000168477269-internship-global-partnerships",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168477269",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000168209430",
+    "title": "Praktikum Kommunikation Red Bull Österreich",
+    "place": "Fuschl",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000168209430-praktikum-kommunikation-red-bull-osterreich",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168209430",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000168202449",
+    "title": "Praktikum Culture Marketing Red Bull Österreich",
+    "place": "Vienna",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000168202449-praktikum-culture-marketing-red-bull-osterreich",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168202449",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000168171900",
+    "title": "Internship AI Product Engineering",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900-internship-ai-product-engineering",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000168171900",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "产品和设计"
+    ]
+   },
+   {
+    "id": "RedBull-744000167881339",
+    "title": "Working Student Knowledge Management",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167881339-working-student-knowledge-management-",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167881339",
+    "kind": "学生工",
+    "lang": "en",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000167861290",
+    "title": "Internship International Revenue Management",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167861290-internship-international-revenue-management-",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167861290",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "财务和审计"
+    ]
+   },
+   {
+    "id": "RedBull-744000167817669",
+    "title": "Internship Transactional Data & Process Development - Procurement",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167817669-internship-transactional-data-process-development-procurement",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167817669",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "财务和审计",
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000167707859",
+    "title": "Working Student Manufacturing",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167707859-working-student-manufacturing",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167707859",
+    "kind": "学生工",
+    "lang": "en",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000167624150",
+    "title": "Internship Portfolio Management Finance",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167624150-internship-portfolio-management-finance",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167624150",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "财务和审计",
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000167508109",
+    "title": "Internship Project- and Portfoliomanagement",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167508109-internship-project-and-portfoliomanagement",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167508109",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000167111995",
+    "title": "Abwäscher",
+    "place": "Salzburg",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167111995-abwascher",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167111995",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "id": "RedBull-744000167003620",
+    "title": "Internship International Off Premise Field Sales",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167003620-internship-international-off-premise-field-sales",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000167003620",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "RedBull-744000166633942",
+    "title": "Internship Global Music Marketing",
+    "place": "Fuschl",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000166633942-internship-global-music-marketing",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000166633942",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000165742979",
+    "title": "Internship Manufacturing",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000165742979-internship-manufacturing",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165742979",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000165305179",
+    "title": "Internship International Category",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000165305179-internship-international-category",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000165305179",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "RedBull-744000164796879",
+    "title": "Internship Automation Solutions",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164796879-internship-automation-solutions",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164796879",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT"
+    ]
+   },
+   {
+    "id": "RedBull-744000164750379",
+    "title": "Internship Transactional Data & Process Development",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164750379-internship-transactional-data-process-development",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164750379",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000164347739",
+    "title": "Spieltagsmitarbeiter/in Bullstore",
+    "place": "Salzburg",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164347739-spieltagsmitarbeiter-in-bullstore",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164347739",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "RedBull-744000164306409",
+    "title": "Internship International Q-Commerce",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164306409-internship-international-q-commerce",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164306409",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "RedBull-744000164026999",
+    "title": "Internship AI Product",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000164026999",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "产品和设计"
+    ]
+   },
+   {
+    "id": "RedBull-744000163877662",
+    "title": "Studentische Aushilfe - Legal Servus Media",
+    "place": "Wals",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000163877662-studentische-aushilfe-legal-servus-media",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163877662",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "市场和传播",
+     "法律"
+    ]
+   },
+   {
+    "id": "RedBull-744000163390684",
+    "title": "Internship Global Music Marketing",
+    "place": "Fuschl",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000163390684-internship-global-music-marketing",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000163390684",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000162456909",
+    "title": "Internship Process Mining",
+    "place": "Elsbethen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000162456909-internship-process-mining",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000162456909",
+    "kind": "实习",
+    "lang": "en",
+    "areas": [
+     "数据和 IT",
+     "项目和运营"
+    ]
+   },
+   {
+    "id": "RedBull-744000149527759",
+    "title": "Red Bull Student Marketeer - Klagenfurt",
+    "place": "Klagenfurt am Wörthersee",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000149527759-red-bull-student-marketeer-klagenfurt",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000149527759",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "id": "RedBull-744000103317985",
+    "title": "Red Bull Student Marketeer - Linz",
+    "place": "Linz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000103317985-red-bull-student-marketeer-linz",
+    "api": "https://api.smartrecruiters.com/v1/companies/RedBull/postings/744000103317985",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Continental",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": [
+   {
+    "id": "Continental-744000164537860",
+    "title": "Praktikant Buchhaltung (m/w/d) - ab 20 Wochenstunden",
+    "place": "Wiener Neudorf",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/Continental/744000164537860-praktikant-buchhaltung-m-w-d-ab-20-wochenstunden",
+    "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000164537860",
+    "kind": "实习",
+    "lang": "de",
+    "areas": [
+     "财务和审计"
+    ]
+   },
+   {
+    "id": "Continental-744000156261229",
+    "title": "Reifenmonteur (m/w/d) / Saisonaushilfe befristet",
+    "place": "Wiener Neustadt",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/Continental/744000156261229-reifenmonteur-m-w-d-saisonaushilfe-befristet-",
+    "api": "https://api.smartrecruiters.com/v1/companies/Continental/postings/744000156261229",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   }
+  ]
+ },
+ {
+  "company": "SIXT",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": [
+   {
+    "id": "SIXT-744000169415429",
+    "title": "Digital Branch Lead (m/w/d) Linz - 20 h",
+    "place": "Linz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000169415429-digital-branch-lead-m-w-d-linz-20-h",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000169415429",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "id": "SIXT-744000166649139",
+    "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit / Vollzeit",
+    "place": "Linz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000166649139-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000166649139",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "SIXT-744000162242091",
+    "title": "Nebenjob für Studenten: Sales Talent Autovermietung (m/w/d) Teilzeit",
+    "place": "Linz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000162242091-nebenjob-fur-studenten-sales-talent-autovermietung-m-w-d-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242091",
+    "kind": "学生工",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "SIXT-744000162242554",
+    "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Teilzeit/ Vollzeit",
+    "place": "Vienna",
+    "near": true,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000162242554-verkaufsberater-kundenberater-autovermietung-m-w-d-teilzeit-vollzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162242554",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "SIXT-744000162017709",
+    "title": "Nebenjob mit Zukunft: Sales Talent (m/w/d) Flughafen Teilzeit",
+    "place": "Innsbruck",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000162017709-nebenjob-mit-zukunft-sales-talent-m-w-d-flughafen-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017709",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "SIXT-744000162017619",
+    "title": "Tourismus Talent in der Kundenberatung (m/w/d) Flughafen Teilzeit",
+    "place": "Innsbruck",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000162017619-tourismus-talent-in-der-kundenberatung-m-w-d-flughafen-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017619",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "SIXT-744000162017259",
+    "title": "Verkaufsberater / Kundenberater Autovermietung (m/w/d) Flughafen Teilzeit",
+    "place": "Innsbruck",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/SIXT/744000162017259-verkaufsberater-kundenberater-autovermietung-m-w-d-flughafen-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/SIXT/postings/744000162017259",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "Sportradar",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Eurofins",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Delivery Hero",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ },
+ {
+  "company": "Accor",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ },
+ {
+  "company": "NielsenIQ",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ },
+ {
+  "company": "H&M",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": [
+   {
+    "id": "HMGroup-744000168880239",
+    "title": "Sales Advisor (m/w/d) - Kufstein (25 Wochenstunden)",
+    "place": "Kufstein",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168880239-sales-advisor-m-w-d-kufstein-25-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168880239",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168872400",
+    "title": "Sales Advisor (w/m/d) - Lienz (geringfügig Samstag 08:15-17:15)",
+    "place": "Lienz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168872400-sales-advisor-w-m-d-lienz-geringfugig-samstag-08-15-17-15-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168872400",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168866909",
+    "title": "Sales Advisor (w/m/d) - BISCHOFSHOFEN (30 Wochenstunden)",
+    "place": "Bischofshofen",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168866909-sales-advisor-w-m-d-bischofshofen-30-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168866909",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168865266",
+    "title": "Sales Advisor (w/m/d) - Getreidegasse Salzburg (25 Wochenstunden AB FEBRUAR 2027)",
+    "place": "Salzburg",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865266-sales-advisor-w-m-d-getreidegasse-salzburg-25-wochenstunden-ab-februar-2027-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865266",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168865079",
+    "title": "Sales Advisor (m/w/d) - Stadtgalerien Schwaz (20 Wochenstunden)",
+    "place": "Schwaz",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168865079-sales-advisor-m-w-d-stadtgalerien-schwaz-20-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168865079",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168864682",
+    "title": "Sales Advisor (m/w/d) - Shopping City Seiersberg (30 Wochenstunden)",
+    "place": "Seiersberg",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864682-sales-advisor-m-w-d-shopping-city-seiersberg-30-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864682",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168864199",
+    "title": "Sales Advisor (m/w/d) - Feldkirch (geringfügig Samstag 08:45-18:15)",
+    "place": "Feldkirch",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864199-sales-advisor-m-w-d-feldkirch-geringfugig-samstag-08-45-18-15-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864199",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168864119",
+    "title": "Sales Advisor (w/m/d) - KREMS (25 Wochenstunden)",
+    "place": "Krems an der Donau",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864119-sales-advisor-w-m-d-krems-25-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864119",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "id": "HMGroup-744000168864044",
+    "title": "Sales Advisor (m/w/d) - EISENSTADT (20-25 Wochenstunden)",
+    "place": "Eisenstadt",
+    "near": false,
+    "url": "https://jobs.smartrecruiters.com/HMGroup/744000168864044-sales-advisor-m-w-d-eisenstadt-20-25-wochenstunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings/744000168864044",
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   }
+  ]
+ },
+ {
+  "company": "AbbVie",
+  "checked": "2026-12-31T12:06:25+00:00",
+  "jobs": []
+ }
+]
