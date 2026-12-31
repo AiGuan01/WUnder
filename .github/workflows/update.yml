@@ -1,8 +1,9 @@
 name: 更新职位并部署
 on:
-  schedule: [{cron: '17 3 * * *'}]  # UTC，维也纳时间冬天 4:17，夏天 5:17
+  # 网站暂时下线，等许可问题问清楚。重新上线时恢复下面两行：
+  # schedule: [{cron: '17 3 * * *'}]  # UTC，维也纳时间冬天 4:17，夏天 5:17
+  # push: {branches: [main]}
   workflow_dispatch:
-  push: {branches: [main]}
 permissions: {contents: write, pages: write}
 concurrency: {group: site}
 jobs:
