@@ -16,6 +16,8 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
     ('sr', 'SIXT', 'SIXT'), ('sr', 'Sportradar', 'Sportradar'), ('sr', 'Eurofins', 'Eurofins'),
     ('sr', 'DeliveryHero', 'Delivery Hero'), ('sr', 'AccorHotel', 'Accor'), ('sr', 'NielsenIQ', 'NielsenIQ'),
     ('sr', 'HMGroup', 'H&M'), ('sr', 'AbbVie', 'AbbVie'),
+    # 门店、酒店、保安等普通兼职
+    ('sr', 'JYSK', 'JYSK'), ('sr', 'MotelOne', 'Motel One'), ('sr', 'Securitas', 'Securitas'),
 ]
 AUSTRIA = re.compile(r'\b(vienna|wien|austria|österreich|graz|linz|salzburg|innsbruck|klagenfurt)\b', re.I)
 VIENNA = re.compile(r'\b(wien|vienna|wiener neudorf|schwechat|vösendorf|klosterneuburg|mödling|brunn am gebirge)\b', re.I)
@@ -66,7 +68,7 @@ def kind(title, employment=''):
     return {'intern': '实习', 'part_time': '兼职', 'part-time': '兼职'}.get(employment)
 
 def wanted(title, employment, year):
-    years = [int(y) for y in re.findall(r'\b20\d\d\b', title)]
+    years = [int(y) for y in re.findall(r'\b202[4-9]\b|\b20[3-9]\d\b', title)]  # 更小的数字是邮编，例如 2000 Stockerau
     return bool(kind(title, employment)) and not NOT_FOR_STUDENTS.search(title) and not (years and max(years) < year)
 
 def lang(text):
@@ -131,6 +133,11 @@ def hours(title, text):  # 每周几小时；薪资计算用的全职工时不�
             return m[1] + ('–' + m[2] if m[2] else '')
     return ''
 
+def slots(title, text, hrs):  # sat 周六，ger 低于社保门槛的小时工，h20 每周 20 小时以内
+    ger = bool(re.search(r'geringfügig', title + ' ' + text, re.I))
+    low = float(re.match(r'[\d,.]+', hrs)[0].replace(',', '.')) if hrs else 99
+    return [k for k, on in (('sat', re.search(r'samstag|saturday', title, re.I)), ('ger', ger), ('h20', ger or low <= 20)) if on]
+
 def needs(text):  # 语言要求，引用公司原文
     for line in re.split(r'\n|(?<=[.!?]) ', text):
         if re.search(r'\b(Deutsch(?!land)|German(?!y)|Englisch|English)', line) and re.search(r'kenntnis|fluen|fließend|skills|command|sicher|proficien|professional|written|language', line, re.I):
@@ -141,7 +148,7 @@ def needs(text):  # 语言要求，引用公司原文
 
 def job(jid, title, place, url, api, posted, text, employment='', loc={}):
     street = loc.get('address') or ''
-    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text),
+    return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text), 'time': slots(title, text, hours(title, text)),
             'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
@@ -208,6 +215,8 @@ def selftest():
     assert duration('between $7,000 - $9,500 monthly') == '' and duration('Dauer: 6 Monate') == '6'
     assert pay('$40—$45 USD\n$38—$42 USD') == {'text': '$40—$45 USD …'} and pay('is $7,000 - $9,500 monthly.') == {'text': '$7,000 - $9,500 monthly'}
     assert no_country('Intern', 'Remote') and no_country('Intern', 'Home based - Worldwide') and not no_country('Intern', 'Remote - Ireland') and not no_country('Rep - LATAM', 'Remote')
+    assert wanted('VERKÄUFER:IN TEILZEIT (30 Std) – 2000  STOCKERAU', 'part-time', 2027)
+    assert slots('SAMSTAGSAUSHILFE (7,5 Std)', '', '7,5') == ['sat', 'h20'] and slots('Security - Geringfügig', '', '') == ['ger', 'h20'] and slots('Verkauf', '', '30') == []
     old = [{'company': 'Bitpanda', 'checked': 'gestern'}]
     assert merge(old, [None] * len(COMPANIES)) == old
     assert merge(old, [{'company': 'Bitpanda', 'checked': 'heute'}] + [None] * (len(COMPANIES) - 1))[0]['checked'] == 'heute'
