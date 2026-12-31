@@ -1,7 +1,7 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [
@@ -25,6 +25,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -35,7 +36,7 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [
@@ -63,6 +64,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -97,6 +99,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -107,17 +110,17 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [
@@ -145,6 +148,9 @@
     "dur": "",
     "hrs": "20–25",
     "needs": "Ausgezeichnete Deutsch- und Englischkenntnisse",
+    "time": [
+     "h20"
+    ],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -179,6 +185,7 @@
     "dur": "",
     "hrs": "25",
     "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
+    "time": [],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -211,6 +218,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Du fühlst dich in Deutsch und Englisch sehr sicher",
+    "time": [
+     "h20"
+    ],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -221,7 +231,7 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [
@@ -245,6 +255,7 @@
     "dur": "3",
     "hrs": "",
     "needs": "Professional English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -273,6 +284,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fluent German and English, plus fluency in Italian, Spanish or French",
+    "time": [],
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -283,7 +295,7 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -302,6 +314,7 @@
     "dur": "",
     "hrs": "",
     "needs": "You’re fluent in both Serbian and English (C1)",
+    "time": [],
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -312,17 +325,17 @@
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Roblox",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -341,6 +354,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Excellent speaking and writing skills in both English and Spanish",
+    "time": [],
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -366,6 +380,9 @@
     "dur": "6",
     "hrs": "20",
     "needs": "",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -391,6 +408,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "en",
     "areas": [
@@ -402,7 +422,7 @@
  },
  {
   "company": "Dropbox",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -421,6 +441,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Is fluent in English, both written and spoken",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": []
@@ -444,6 +465,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -454,7 +476,7 @@
  },
  {
   "company": "Labelbox",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -475,6 +497,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": []
@@ -483,7 +506,7 @@
  },
  {
   "company": "Instacart",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -504,6 +527,7 @@
     "dur": "6–12",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -529,6 +553,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -554,6 +579,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": []
@@ -562,7 +588,7 @@
  },
  {
   "company": "Pinterest",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [],
@@ -583,6 +609,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -608,6 +635,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -618,32 +646,32 @@
  },
  {
   "company": "GitLab",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Canonical",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Grafana Labs",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Remote",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Mozilla",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:57+00:00",
   "jobs": [
    {
     "geo": [
@@ -671,6 +699,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fließendes Deutsch und Englisch",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -701,6 +730,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fließendes Deutsch und Englisch",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -731,6 +761,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Fließende Deutsch- und Englischkenntnisse",
+    "time": [
+     "h20"
+    ],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -763,6 +796,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Fließendes Deutsch und Englisch",
+    "time": [
+     "h20"
+    ],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -795,6 +831,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Fließendes Deutsch und Englisch",
+    "time": [
+     "h20"
+    ],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -827,6 +866,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Sehr gute Deutsch und gute Englischkenntnisse",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": []
@@ -857,6 +897,7 @@
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und gute Englischkenntnisse",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -889,6 +930,7 @@
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Gute Deutsch- und Englischkenntnisse",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -921,6 +963,7 @@
     "dur": "≥ 6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und Englischkenntnisse",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -932,7 +975,7 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": [
    {
     "geo": [
@@ -960,6 +1003,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -992,6 +1036,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -1024,6 +1069,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift",
+    "time": [],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -1056,6 +1102,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fluent English skills; German language skills are a plus",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1089,6 +1136,9 @@
     "dur": "",
     "hrs": "10",
     "needs": "English language skills; German is a plus",
+    "time": [
+     "h20"
+    ],
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -1121,6 +1171,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Confident spoken and written English; German is an advantage",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1153,6 +1204,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Fluency in English (spoken & written); German skills are an advantage",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1187,6 +1239,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fluent written and spoken English; German is an advantage but not a prerequisite",
+    "time": [],
     "kind": "学生工",
     "lang": "en",
     "areas": [
@@ -1219,6 +1272,7 @@
     "dur": "8",
     "hrs": "",
     "needs": "Very good command of English; German is an advantage but not a must",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1252,6 +1306,7 @@
     "dur": "8",
     "hrs": "",
     "needs": "Very good command of English; German is an advantage but not a must",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1284,6 +1339,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Gute Deutschkenntnisse",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -1314,6 +1372,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Excellent communication skills in English (written and verbal)",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1346,6 +1405,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fluent in written and spoken English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1378,6 +1438,7 @@
     "dur": "3–6",
     "hrs": "",
     "needs": "Fluent written and spoken English, German language skills are an advantage",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1410,6 +1471,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English, both written and spoken",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1442,6 +1504,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1474,6 +1537,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Fluent written and spoken English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1503,6 +1567,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -1535,6 +1600,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Strong written and spoken English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1567,6 +1633,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "Fluent in English; German is an advantage",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1600,6 +1667,7 @@
     "dur": "≥ 12",
     "hrs": "25",
     "needs": "Sehr gute Englischkenntnisse in Wort und Schrift",
+    "time": [],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -1633,6 +1701,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fluent in written and spoken English",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1665,6 +1734,7 @@
     "dur": "6",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "实习",
     "lang": "en",
     "areas": [
@@ -1698,6 +1768,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
+    "time": [],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -1730,6 +1801,7 @@
     "dur": "",
     "hrs": "",
     "needs": "Fließende Deutschkenntnisse in Wort und Schrift",
+    "time": [],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -1740,7 +1812,7 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": [
    {
     "geo": [
@@ -1764,6 +1836,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "Englischkenntnisse von Vorteil",
+    "time": [
+     "h20"
+    ],
     "kind": "实习",
     "lang": "de",
     "areas": [
@@ -1792,6 +1867,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -1800,7 +1876,7 @@
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": [
    {
     "geo": [
@@ -1828,6 +1904,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": []
@@ -1858,6 +1937,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -1890,6 +1970,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "学生工",
     "lang": "de",
     "areas": [
@@ -1922,6 +2003,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -1954,6 +2036,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -1986,6 +2069,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2018,6 +2102,7 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2028,32 +2113,32 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T12:48:46+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T12:48:47+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T12:48:47+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": [
    {
     "geo": [
@@ -2081,6 +2166,7 @@
     "dur": "",
     "hrs": "25",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2113,6 +2199,11 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [
+     "sat",
+     "ger",
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2145,6 +2236,7 @@
     "dur": "",
     "hrs": "30",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2177,6 +2269,7 @@
     "dur": "",
     "hrs": "25",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2209,6 +2302,9 @@
     "dur": "",
     "hrs": "20",
     "needs": "",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2241,6 +2337,7 @@
     "dur": "",
     "hrs": "30",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2273,6 +2370,11 @@
     "dur": "",
     "hrs": "",
     "needs": "",
+    "time": [
+     "sat",
+     "ger",
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2305,6 +2407,7 @@
     "dur": "",
     "hrs": "25",
     "needs": "",
+    "time": [],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2337,6 +2440,9 @@
     "dur": "",
     "hrs": "20–25",
     "needs": "",
+    "time": [
+     "h20"
+    ],
     "kind": "兼职",
     "lang": "de",
     "areas": [
@@ -2347,7 +2453,1725 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T12:48:47+00:00",
+  "checked": "2026-12-31T12:57:58+00:00",
   "jobs": []
+ },
+ {
+  "company": "JYSK",
+  "checked": "2026-12-31T12:57:58+00:00",
+  "jobs": [
+   {
+    "geo": [
+     [
+      47.008,
+      15.401
+     ]
+    ],
+    "addr": "Seiersberg, 8054 Seiersberg",
+    "id": "JYSK-744000169400869",
+    "title": "VERKÄUFER:IN mit Lagerverantwortung (m/w/d) VOLLZEIT (35 Std) – 8054 – SEIERSBERG",
+    "place": "Seiersberg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400869-verkaufer-in-mit-lagerverantwortung-m-w-d-vollzeit-35-std-8054-seiersberg",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400869",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.431",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "35",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.717,
+      13.602
+     ]
+    ],
+    "addr": "Salzburger Straße 73, 4820 Bad Ischl",
+    "id": "JYSK-744000169400734",
+    "title": "AUSHILFE (8 Std) - 4820 Bad Ischl",
+    "place": "Bad Ischl",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400734-aushilfe-8-std-4820-bad-ischl",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400734",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.219",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "8",
+    "needs": "",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.06,
+      16.068
+     ]
+    ],
+    "addr": "Grazerstraße 12, 8280 Fürstenfeld",
+    "id": "JYSK-744000169400789",
+    "title": "AUSHILFE (9 Std) - 8280 - Fürstenfeld",
+    "place": "Fürstenfeld",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400789-aushilfe-9-std-8280-furstenfeld",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400789",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.219",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "9",
+    "needs": "",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.931,
+      13.787
+     ]
+    ],
+    "addr": "Aubauerstraße 16, 4810 Gmunden",
+    "id": "JYSK-744000169400679",
+    "title": "SAMSTAGSAUSHILFE (8 Std) 4810 Gmunden",
+    "place": "Gmunden",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400679-samstagsaushilfe-8-std-4810-gmunden",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400679",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.219",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "8",
+    "needs": "",
+    "time": [
+     "sat",
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.269,
+      9.672
+     ]
+    ],
+    "addr": "Bundesstraße 13, 6830 Rankweil",
+    "id": "JYSK-744000169400499",
+    "title": "LAGERAUSHILFE (8 Std) - 6830 - Rankweil",
+    "place": "Rankweil",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400499-lageraushilfe-8-std-6830-rankweil",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400499",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.219",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "8",
+    "needs": "",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.818,
+      14.837
+     ]
+    ],
+    "addr": "Walter-Grohs-Straße 1, 9400 Priel",
+    "id": "JYSK-744000169400179",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 9400 Wolfsberg",
+    "place": "Priel",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169400179-verkaufer-in-m-w-d-teilzeit-30-std-9400-wolfsberg",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169400179",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.107,
+      13.151
+     ]
+    ],
+    "addr": "Neudorf 39, 5230 Schalchen/Mattighofen",
+    "id": "JYSK-744000169398100",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (7-8 Std) – 5230, Mattighofen",
+    "place": "Schalchen/Mattighofen",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398100-verkaufer-in-m-w-d-teilzeit-7-8-std-5230-mattighofen",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398100",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "7–8",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.383,
+      16.167
+     ]
+    ],
+    "addr": "Horner Bundesstraße 99, 2000 Stockerau",
+    "id": "JYSK-744000169399642",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 2000  STOCKERAU",
+    "place": "Stockerau",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399642-verkaufer-in-m-w-d-teilzeit-30-std-2000-stockerau",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399642",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.931,
+      13.786
+     ]
+    ],
+    "addr": "Aubauerstraße 16, 4810 Gmunden",
+    "id": "JYSK-744000169399939",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 4810 Gmunden",
+    "place": "Gmunden",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399939-verkaufer-in-m-w-d-teilzeit-30-std-4810-gmunden",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399939",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.773,
+      13.071
+     ]
+    ],
+    "addr": "Ginzkeyplatz 10, 5020 Salzburg",
+    "id": "JYSK-744000169398304",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (25-35 Std) – 5020 -  Salzburg, Ginzkeyplatz",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398304-verkaufer-in-m-w-d-teilzeit-25-35-std-5020-salzburg-ginzkeyplatz",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398304",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25–35",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.06,
+      16.068
+     ]
+    ],
+    "addr": "Grazerstraße 12, 8280 Fürstenfeld",
+    "id": "JYSK-744000169399250",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (35 Std) – 8280 - Fürstenfeld",
+    "place": "Fürstenfeld",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399250-verkaufer-in-m-w-d-teilzeit-35-std-8280-furstenfeld",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399250",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "35",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.322,
+      16.023
+     ]
+    ],
+    "addr": "Europastraße 4, 3442 Langenrohr",
+    "id": "JYSK-744000169399437",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 3442 Langenrohr",
+    "place": "Langenrohr",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399437-verkaufer-in-m-w-d-teilzeit-30-std-3442-langenrohr",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399437",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.588,
+      15.661
+     ]
+    ],
+    "addr": "Grazer Straße 79b, 8680 Mürzzuschlag",
+    "id": "JYSK-744000169399519",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 8680 - Mürzzuschlag",
+    "place": "Mürzzuschlag",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399519-verkaufer-in-m-w-d-teilzeit-30-std-8680-murzzuschlag",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399519",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.008,
+      15.401
+     ]
+    ],
+    "addr": "Seiersberg, 8054 Seiersberg",
+    "id": "JYSK-744000169399279",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (25 Std) – 8054 – SEIERSBERG",
+    "place": "Seiersberg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399279-verkaufer-in-m-w-d-teilzeit-25-std-8054-seiersberg",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399279",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.231,
+      14.417
+     ]
+    ],
+    "addr": "Handelsring 8 - 10, 4481 Asten",
+    "id": "JYSK-744000169399069",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (20 Std) – 4481, Asten",
+    "place": "Asten",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169399069-verkaufer-in-m-w-d-teilzeit-20-std-4481-asten",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169399069",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      46.805,
+      15.561
+     ]
+    ],
+    "addr": "Gewerbepark Süd 12, 8431 Gralla",
+    "id": "JYSK-744000169398370",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 8431 Leibnitz-Gralla",
+    "place": "Gralla",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398370-verkaufer-in-m-w-d-teilzeit-30-std-8431-leibnitz-gralla",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398370",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.21,
+      16.423
+     ]
+    ],
+    "addr": "Olympiaplatz 2, 1020 Wien",
+    "id": "JYSK-744000169398849",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30Std) – 1020 Wien Stadion",
+    "place": "Wien",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398849-verkaufer-in-m-w-d-teilzeit-30std-1020-wien-stadion",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398849",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.259,
+      14.256
+     ]
+    ],
+    "addr": "Kornstraße 10, 4060 Leonding",
+    "id": "JYSK-744000169397681",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 4060 Leonding",
+    "place": "Leonding",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169397681-verkaufer-in-m-w-d-teilzeit-30-std-4060-leonding",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169397681",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.003,
+      13.65
+     ]
+    ],
+    "addr": "Robert Kunz-Straße 1, 4840 Schöndorf",
+    "id": "JYSK-744000169398699",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (30 Std) – 4840, Vöcklabruck",
+    "place": "Schöndorf",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398699-verkaufer-in-m-w-d-teilzeit-30-std-4840-vocklabruck",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398699",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.977,
+      16.855
+     ]
+    ],
+    "addr": "Richard-Erlinger-Platz 2, 7111 Parndorf",
+    "id": "JYSK-744000169398608",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (16 Std) – 7111 Parndorf",
+    "place": "Parndorf",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398608-verkaufer-in-m-w-d-teilzeit-16-std-7111-parndorf",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398608",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "16",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.21,
+      16.423
+     ]
+    ],
+    "addr": "Olympiaplatz 2, 1020 Wien",
+    "id": "JYSK-744000169397633",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (20 Std) – 1020 Wien, Stadioncenter",
+    "place": "Wien",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169397633-verkaufer-in-m-w-d-teilzeit-20-std-1020-wien-stadioncenter",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169397633",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "20",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      48.022,
+      16.777
+     ]
+    ],
+    "addr": "Eco Plus Park, 4. Straße 2, 2460 Bruck an der Leitha",
+    "id": "JYSK-744000169398519",
+    "title": "VERKÄUFER:IN (m/w/d) TEILZEIT (25 Std) – 2460 Bruck an der Leitha",
+    "place": "Bruck an der Leitha",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398519-verkaufer-in-m-w-d-teilzeit-25-std-2460-bruck-an-der-leitha",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398519",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.317",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "25",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      46.805,
+      15.561
+     ]
+    ],
+    "addr": "Gewerbepark Süd 12, 8431 Gralla",
+    "id": "JYSK-744000169398459",
+    "title": "SAMSTAGSAUSHILFE (7,5 Std) – 8431 Leibnitz-Gralla",
+    "place": "Gralla",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/JYSK/744000169398459-samstagsaushilfe-7-5-std-8431-leibnitz-gralla",
+    "api": "https://api.smartrecruiters.com/v1/companies/JYSK/postings/744000169398459",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "2.219",
+     "per": "month",
+     "base": "full"
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "7,5",
+    "needs": "",
+    "time": [
+     "sat",
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   }
+  ]
+ },
+ {
+  "company": "Motel One",
+  "checked": "2026-12-31T12:57:58+00:00",
+  "jobs": [
+   {
+    "geo": [
+     [
+      48.203,
+      16.365
+     ]
+    ],
+    "addr": "Elisabethstraße, 1010 Wien",
+    "id": "MotelOne-744000167414319",
+    "title": "Hospitality Agent Front Office mit Schwerpunkt Back Office (m/w/d)",
+    "place": "Wien",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/MotelOne/744000167414319-hospitality-agent-front-office-mit-schwerpunkt-back-office-m-w-d-",
+    "api": "https://api.smartrecruiters.com/v1/companies/MotelOne/postings/744000167414319",
+    "posted": "2026-12-16",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   }
+  ]
+ },
+ {
+  "company": "Securitas",
+  "checked": "2026-12-31T12:57:58+00:00",
+  "jobs": [
+   {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000169388919",
+    "title": "Mitarbeiter Sicherheitsdienst (m/w/d) im Einzelhandel - Wien - Teilzeit oder geringfügig",
+    "place": "Wien",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000169388919-mitarbeiter-sicherheitsdienst-m-w-d-im-einzelhandel-wien-teilzeit-oder-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000169388919",
+    "posted": "2026-12-30",
+    "pay": {
+     "amount": "1.413",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.089,
+      16.607
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000169202209",
+    "title": "Mitarbeiter Sicherheitsdienst (m/w/d) - Enzersdorf a.d. Fischa - Vollzeit oder Teilzeit (ab 30 Stunden)",
+    "place": "Enzersdorf a.d. Fischa",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000169202209-mitarbeiter-sicherheitsdienst-m-w-d-enzersdorf-a-d-fischa-vollzeit-oder-teilzeit-ab-30-stunden-",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000169202209",
+    "posted": "2026-12-29",
+    "pay": {
+     "amount": "2.482",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "30",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.841,
+      13.254
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168560630",
+    "title": "Mitarbeiter gehobener Sicherheitsdienst (m/w/d) - Thalgau - Teilzeit",
+    "place": "Thalgau",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168560630-mitarbeiter-gehobener-sicherheitsdienst-m-w-d-thalgau-teilzeit-",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168560630",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.660",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, weitere (Fremd)-Sprachenkenntnisse von Vorteil",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.367,
+      15.087
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168559285",
+    "title": "Mitarbeiter Portier- / Empfangsdienst (m/w/d) im LKH im Nachtdienst - Leoben - Teilzeit",
+    "place": "Leoben",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168559285-mitarbeiter-portier-empfangsdienst-m-w-d-im-lkh-im-nachtdienst-leoben-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168559285",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.241",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.417,
+      15.244
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168561839",
+    "title": "Mitarbeiter Portier- / Empfangsdienst (m/w/d) - Bruck an der Mur - Teilzeit",
+    "place": "Bruck an der Mur",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168561839-mitarbeiter-portier-empfangsdienst-m-w-d-bruck-an-der-mur-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168561839",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.520",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168561072",
+    "title": "Mitarbeiter Portier- / Empfangsdienst  (m/w/d) - Klagenfurt - Teilzeit",
+    "place": "Klagenfurt",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168561072-mitarbeiter-portier-empfangsdienst-m-w-d-klagenfurt-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168561072",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.241",
+     "per": "",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.254,
+      11.397
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168556759",
+    "title": "Mitarbeiter Betriebsfeuerwehr (m/w/d) - Raum Innsbruck - Teilzeit",
+    "place": "Innsbruck",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168556759-mitarbeiter-betriebsfeuerwehr-m-w-d-raum-innsbruck-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168556759",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "2.361",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.95,
+      15.883
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168554967",
+    "title": "Mitarbeiter Portier- / Empfangsdienst (m/w/d) im Spital im Nachtdienst - Feldbach - Teilzeit",
+    "place": "Feldbach",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168554967-mitarbeiter-portier-empfangsdienst-m-w-d-im-spital-im-nachtdienst-feldbach-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168554967",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.241",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168554580",
+    "title": "Mitarbeiter Sicherheitsdienst (m/w/d) - Klagenfurt - Teilzeit",
+    "place": "Klagenfurt",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168554580-mitarbeiter-sicherheitsdienst-m-w-d-klagenfurt-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168554580",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "2.172",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.304,
+      14.254
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168554389",
+    "title": "Sicherheitsdienst Baustelle (m/w/d) - Linz - Teilzeit",
+    "place": "Linz",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168554389-sicherheitsdienst-baustelle-m-w-d-linz-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168554389",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.131",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.495,
+      14.467
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168551254",
+    "title": "Mitarbeiter Empfangsdienst (m/w/d) im LKH - Rottenmann - Teilzeit oder geringfügig",
+    "place": "Rottenmann",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168551254-mitarbeiter-empfangsdienst-m-w-d-im-lkh-rottenmann-teilzeit-oder-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168551254",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.241",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168550909",
+    "title": "Fahrscheinkontrolleur (m/w/d) - Raum Klagenfurt - Teilzeit",
+    "place": "Klagenfurt",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168550909-fahrscheinkontrolleur-m-w-d-raum-klagenfurt-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168550909",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.246",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.799,
+      13.044
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168547644",
+    "title": "Hundeführer als Springer (m/w/d) - Raum Salzburg - Teilzeit",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168547644-hundefuhrer-als-springer-m-w-d-raum-salzburg-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168547644",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.461",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "80",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.799,
+      13.044
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168543303",
+    "title": "Revierstreifen- und Alarmstreifenfahrer (m/w/d) - Raum Salzburg - Teilzeit",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168543303-revierstreifen-und-alarmstreifenfahrer-m-w-d-raum-salzburg-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168543303",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "2.256",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.847,
+      13.335
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168522709",
+    "title": "Mitarbeiter Parkraumüberwachung (m/w/d) - Raum Mondsee - Teilzeit",
+    "place": "Mondsee",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168522709-mitarbeiter-parkraumuberwachung-m-w-d-raum-mondsee-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168522709",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.246",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.55,
+      14.3
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168518494",
+    "title": "Mitarbeiter Portierdienst (m/w/d) - Liezen - Teilzeit oder geringfügig",
+    "place": "Liezen",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168518494-mitarbeiter-portierdienst-m-w-d-liezen-teilzeit-oder-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168518494",
+    "posted": "2026-12-22",
+    "pay": {
+     "amount": "1.862",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      46.636,
+      14.34
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168512962",
+    "title": "Springer Objektschutz (m/w/d) - Raum Klagenfurt - geringfügig",
+    "place": "Klagenfurt",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168512962-springer-objektschutz-m-w-d-raum-klagenfurt-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168512962",
+    "posted": "2026-12-22",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "Securitas-744000168501694",
+    "title": "Eventsecurity für (Sport-)Veranstaltungen (m/w/d) - Wolfsberg - fallweise",
+    "place": "Wolfsberg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168501694-eventsecurity-fur-sport-veranstaltungen-m-w-d-wolfsberg-fallweise",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168501694",
+    "posted": "2026-12-22",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.799,
+      13.044
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168490694",
+    "title": "Flexibler Nebenjob im Sicherheitsdienst - Raum Salzburg - Geringfügig",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168490694-flexibler-nebenjob-im-sicherheitsdienst-raum-salzburg-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168490694",
+    "posted": "2026-12-22",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.799,
+      13.044
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000168485565",
+    "title": "Eventsecurity für (Sport-)Veranstaltungen (m/w/d) - Salzburg Stadt - Geringfügig",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000168485565-eventsecurity-fur-sport-veranstaltungen-m-w-d-salzburg-stadt-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000168485565",
+    "posted": "2026-12-22",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Deutschgrundkenntnisse",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "geo": [],
+    "addr": "",
+    "id": "Securitas-744000167835729",
+    "title": "Sicherheitsdienst Baustelle (m/w/d) - Kronstorf - Teilzeit",
+    "place": "Kronstorf",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000167835729-sicherheitsdienst-baustelle-m-w-d-kronstorf-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000167835729",
+    "posted": "2026-12-18",
+    "pay": {
+     "amount": "1.698",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.133,
+      16.467
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000167242099",
+    "title": "Mitarbeiter Empfangsdienst (m/w/d) - Schwechat - Teilzeit",
+    "place": "Schwechat",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000167242099-mitarbeiter-empfangsdienst-m-w-d-schwechat-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000167242099",
+    "posted": "2026-12-15",
+    "pay": {
+     "amount": "1.986",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.075,
+      15.44
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000166625820",
+    "title": "Eventsecurity für (Sport-)Veranstaltungen (m/w/d) - Graz - Geringfügig",
+    "place": "Graz",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000166625820-eventsecurity-fur-sport-veranstaltungen-m-w-d-graz-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000166625820",
+    "posted": "2026-12-11",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": [
+     "市场和传播"
+    ]
+   },
+   {
+    "geo": [
+     [
+      46.924,
+      15.491
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000166628689",
+    "title": "Mitarbeiter Portierdienst (m/w/d) - Werndorf - Teilzeit oder geringfügig",
+    "place": "Werndorf",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000166628689-mitarbeiter-portierdienst-m-w-d-werndorf-teilzeit-oder-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000166628689",
+    "posted": "2026-12-11",
+    "pay": {
+     "amount": "1.262",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Ausgezeichnete Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.254,
+      11.397
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000166275733",
+    "title": "Flexibler Nebenjob im Sicherheitsdienst - Innsbruck - Geringfügig",
+    "place": "Innsbruck",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000166275733-flexibler-nebenjob-im-sicherheitsdienst-innsbruck-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000166275733",
+    "posted": "2026-12-09",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.209,
+      16.367
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000163650269",
+    "title": "Flexibler Nebenjob im Sicherheitsdienst (m/w/d) - Wien und Umgebung - Geringfügig",
+    "place": "Wien",
+    "near": true,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000163650269-flexibler-nebenjob-im-sicherheitsdienst-m-w-d-wien-und-umgebung-geringfugig",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000163650269",
+    "posted": "2026-11-25",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.333,
+      9.633
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000163428701",
+    "title": "Revierstreifen- und Alarmstreifenfahrer (m/w/d) - Götzis - Geringfügig",
+    "place": "Götzis",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000163428701--revierstreifen-und-alarmstreifenfahrer-m-w-d-gotzis-geringfugig-",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000163428701",
+    "posted": "2026-11-24",
+    "pay": null,
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Gute Deutschkenntnisse in Wort und Schrift",
+    "time": [
+     "ger",
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.799,
+      13.044
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000140212879",
+    "title": "Sicherheitskontrollorgan am Flughafen (m/w/d) - Salzburg - Teilzeit",
+    "place": "Salzburg",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000140212879-sicherheitskontrollorgan-am-flughafen-m-w-d-salzburg-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000140212879",
+    "posted": "2026-07-28",
+    "pay": {
+     "amount": "2.510",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, Englisch-Grundkenntnisse",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      47.254,
+      11.397
+     ]
+    ],
+    "addr": "",
+    "id": "Securitas-744000096982705",
+    "title": "Sicherheitskontrollorgan am Flughafen (m/w/d) - Innsbruck - Teilzeit",
+    "place": "Innsbruck",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://jobs.smartrecruiters.com/Securitas/744000096982705-sicherheitskontrollorgan-am-flughafen-m-w-d-innsbruck-teilzeit",
+    "api": "https://api.smartrecruiters.com/v1/companies/Securitas/postings/744000096982705",
+    "posted": "2025-12-04",
+    "pay": {
+     "amount": "2.549",
+     "per": "month",
+     "base": ""
+    },
+    "start": "",
+    "dur": "",
+    "hrs": "",
+    "needs": "Sehr gute Deutschkenntnisse in Wort und Schrift, Englisch-Grundkenntnisse",
+    "time": [],
+    "kind": "兼职",
+    "lang": "de",
+    "areas": []
+   }
+  ]
  }
 ]
