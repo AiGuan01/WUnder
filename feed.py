@@ -151,10 +151,34 @@ def needs(text):  # 语言要求，引用公司原文
             return q if len(q) <= 95 else q[:95].rsplit(' ', 1)[0] + ' …'
     return ''
 
+# 卡片上的关键词：只取原文里真的出现的词，照原样显示。没认出来不代表公司没写
+KEYWORDS = {
+    'tasks': r'Kass[ae]\b|Kassier\w*|Kundenservice|Kundenberatung|Verkaufsberatung|Kundenkontakt|Kundenbetreuung|customer (?:support|service|success)|Warenpräsentation|Warenverräumung|Regal\w*|Lager\w*|Inventur\w*|Reinigung\w*|Backwaren|Frühstück\w*|Rezeption|Front Office|Kontrollgänge|Zutrittskontroll\w*|Recherche\w*|(?:market |user )?research|Datenanalyse\w*|data analys[ie]s|Reporting\w*|Präsentation(?:en|sunterlagen)|presentations|Buchhaltung|accounting|Rechnungs\w+|Budget\w*|Social[- ]Media|content creation|Newsletter|SEO|Kampagnen|campaigns|Marktanalyse\w*|Eventmanagement|Event(?:organisation|planung)|Softwareentwicklung|software development|(?:test )?automation|Testing|Dokumentation|documentation|Projektmanagement|project management|Recruiting|Vertrieb|lead generation|Übersetzung\w*|Nachhilfe|tutoring|Prototyp\w*|dashboards?|Prozessoptimierung',
+    'skills': r'Excel|PowerPoint|(?:MS|Microsoft)[- ]?(?:Office|365)|Power BI|Tableau|SQL|Python|Java(?:Script)?|TypeScript|React|C\+\+|C#|Kotlin|Swift|Docker|Kubernetes|Git|Linux|AWS|Jira|Confluence|SAP|Salesforce|HubSpot|CRM|Figma|Canva|Photoshop|InDesign|Adobe \w+|AutoCAD|CAD|MATLAB|HTML|CSS|Google (?:Analytics|Ads|Sheets|Workspace)|Machine Learning|LLMs?|Führerschein(?: B)?',
+    'offer': r'Home[- ]?Office|hybrid(?:es)? (?:Arbeiten|work)|Gleitzeit|flexible Arbeitszeit\w*|flexible (?:working )?hours|Weiterbildung\w*|(?:training|learning) budget|Mentoring|Mentorship|\w*[Rr]abatte?|discounts?|Team-?[Ee]vents|team events|Bonus\w*|Mensa|Kantine|canteen|Verpflegung|Essens\w+|free lunch|Klimaticket|Jobticket|Öffi\w*|Jobrad|Obst|snacks|Parkplatz|Unfallversicherung|Gesundheits(?:angebote|programm\w*)|Urlaubsgeld|Weihnachtsgeld',
+}
+TASKS_HEAD = re.compile(r"aufgaben|was du machst|you.ll|the role|your impact|responsibilit|mission|erwartet|you will|about the job|role (?:overview|description)", re.I)
+OTHER_HEAD = re.compile(r"bieten|angebot|we offer|in it for you|benefits|salary|qualifi|profil|mitbring|bringst du|voraussetz|who you are|about you|you have|you bring|looking for|requirement|skills$|anforderung|nice to have|bewerb|apply|interesse|über uns|who we are|^about ", re.I)
+def keywords(title, text):
+    tasks, on = [title], False
+    for l in text.split('\n'):
+        h = l.strip()
+        if h and len(h) < 65 and h[0] not in '-+•' and h[-1] not in '.,':
+            on = not OTHER_HEAD.search(h) and (on or bool(TASKS_HEAD.search(h)))
+        if on: tasks.append(l)
+    out = {}
+    for k, rx in KEYWORDS.items():
+        src, found = '\n'.join(tasks) if k == 'tasks' else text, {}
+        for m in re.finditer(rf'(?<![\w-])(?:{rx})(?![\w+#])', src, re.I if k != 'skills' else 0):
+            if not re.search(r'\b(kein\w*|no|ohne|without)\s*$', src[max(0, m.start() - 12):m.start()], re.I): found.setdefault(m[0].lower(), m[0])
+        # Rabatte 和 Mitarbeiterrabatt 只留长的；软件名不合并，Java 不是 JavaScript
+        out[k] = [w for l, w in found.items() if k == 'skills' or not any(len(x) > len(l) and l[:-1] in x for x in found)][:5]
+    return out
+
 def job(jid, title, place, url, api, posted, text, employment='', loc={}):
     street = loc.get('address') or ''
     return {'geo': points(place, loc), 'addr': f"{street}, {loc.get('postalCode') or ''} {place}".replace('  ', ' ') if street else '', 'id': jid, 'title': title.strip(), 'place': place, 'near': bool(VIENNA.search(place)), 'remote': not loc and not AUSTRIA.search(place), 'open': no_country(title, place), 'url': url, 'api': api, 'posted': (posted or '')[:10], 'pay': pay(text), 'start': start(title, text), 'end': deadline(text), 'dur': duration(text), 'hrs': hours(title, text), 'needs': needs(text), 'time': slots(title, text, hours(title, text)),
-            'kind': kind(title, employment), 'lang': lang(text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
+            'kind': kind(title, employment), 'lang': lang(text), **keywords(title, text), 'areas': [a for a, rx in AREAS if re.search(rx, title, re.I)]}
 
 def greenhouse(slug, year):
     base = f'https://boards-api.greenhouse.io/v1/boards/{slug}/jobs'
@@ -253,6 +277,8 @@ def merge(old, new):
     return [n or before[c[2]] for c, n in zip(COMPANIES, new) if n or c[2] in before]
 
 def selftest():
+    w = keywords('Praktikum Recruiting', 'Über uns\nReporting für alle\nDeine Aufgaben\n- Recherche und Dokumentation\nDein Profil\n- Excel, kein Python, Excellent, JavaScript\nWir bieten\n- Weiterbildungsmöglichkeiten, Weiterbildung, kein Homeoffice')
+    assert w == {'tasks': ['Recruiting', 'Recherche', 'Dokumentation'], 'skills': ['Excel', 'JavaScript'], 'offer': ['Weiterbildungsmöglichkeiten']}, w
     h = {'title': 'Werkstudent Sales', 'employmentType': 'Intern', 'companyName': 'X', 'applicationLink': 'https://himalayas.app/companies/x/jobs/a?utm_source=api', 'guid': 'https://himalayas.app/companies/x/jobs/a', 'description': '<p>Wir suchen dich und mehr</p>', 'pubDate': 1, 'expiryDate': 9, 'minSalary': 19, 'maxSalary': 19, 'salaryPeriod': 'hourly', 'currency': 'EUR', 'locationRestrictions': ['Austria', 'Germany']}
     r = remote_job(h, 5)
     assert (r['id'], r['remote'], r['at'], r['open'], r['kind'], r['pay']) == ('himalayas-x-a', True, True, False, '学生工', {'text': 'EUR 19 / hourly'}), r

@@ -1,7 +1,7 @@
 [
  {
   "company": "Bitpanda",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [
@@ -29,6 +29,16 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Java",
+     "SQL",
+     "AWS"
+    ],
+    "offer": [
+     "discounts",
+     "snacks"
+    ],
     "areas": [
      "数据和 IT"
     ]
@@ -37,7 +47,7 @@
  },
  {
   "company": "Bitmovin",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [
@@ -69,6 +79,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Mentorship"
+    ],
     "areas": [
      "数据和 IT",
      "市场和传播",
@@ -105,6 +120,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "Testing"
+    ],
+    "skills": [
+     "Docker"
+    ],
+    "offer": [],
     "areas": [
      "数据和 IT"
     ]
@@ -113,17 +135,17 @@
  },
  {
   "company": "PlanRadar",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": []
  },
  {
   "company": "GoStudent",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": []
  },
  {
   "company": "kununu",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [
@@ -157,6 +179,21 @@
     ],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [
+     "Customer Success"
+    ],
+    "skills": [
+     "Excel",
+     "Google Sheets",
+     "Tableau"
+    ],
+    "offer": [
+     "Team-Events",
+     "Homeoffice",
+     "Snacks",
+     "Essenszuschuss",
+     "Rabatte"
+    ],
     "areas": [
      "市场和传播",
      "销售和客服",
@@ -193,6 +230,21 @@
     "time": [],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [
+     "Recherche"
+    ],
+    "skills": [
+     "CRM",
+     "Excel",
+     "Salesforce"
+    ],
+    "offer": [
+     "Snacks",
+     "Essenszuschuss",
+     "Rabatte",
+     "flexible Arbeitszeiten",
+     "discount"
+    ],
     "areas": [
      "数据和 IT"
     ]
@@ -229,6 +281,17 @@
     ],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS Office"
+    ],
+    "offer": [
+     "Snacks",
+     "Essenszuschuss",
+     "Rabatte",
+     "flexible Arbeitszeiten",
+     "discount"
+    ],
     "areas": [
      "人事"
     ]
@@ -237,7 +300,7 @@
  },
  {
   "company": "fiskaly",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [
@@ -265,6 +328,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "LLM"
+    ],
+    "offer": [
+     "Mentoring"
+    ],
     "areas": [
      "数据和 IT"
     ]
@@ -295,6 +365,20 @@
     "time": [],
     "kind": "兼职",
     "lang": "en",
+    "tasks": [
+     "research",
+     "automation",
+     "accounting"
+    ],
+    "skills": [
+     "CRM",
+     "Google Workspace",
+     "Linux"
+    ],
+    "offer": [
+     "Flexible working hours",
+     "hybrid work"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -303,7 +387,7 @@
  },
  {
   "company": "Wolt",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -326,6 +410,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "en",
+    "tasks": [
+     "customer service"
+    ],
+    "skills": [],
+    "offer": [
+     "mentoring"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -334,17 +425,17 @@
  },
  {
   "company": "SumUp",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": []
  },
  {
   "company": "Datadog",
-  "checked": "2026-12-31T15:51:52+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": []
  },
  {
   "company": "Roblox",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -367,6 +458,11 @@
     "time": [],
     "kind": "兼职",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Bonus"
+    ],
     "areas": [
      "数据和 IT"
     ]
@@ -396,6 +492,11 @@
     ],
     "kind": "兼职",
     "lang": "en",
+    "tasks": [
+     "project management"
+    ],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT"
     ]
@@ -425,6 +526,13 @@
     ],
     "kind": "兼职",
     "lang": "en",
+    "tasks": [
+     "documentation",
+     "Reporting",
+     "recruiting"
+    ],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "销售和客服"
@@ -434,7 +542,7 @@
  },
  {
   "company": "Dropbox",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -457,6 +565,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "customer service"
+    ],
+    "skills": [],
+    "offer": [],
     "areas": []
    },
    {
@@ -482,6 +595,15 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "Campaigns",
+     "research",
+     "documentation"
+    ],
+    "skills": [],
+    "offer": [
+     "mentorship"
+    ],
     "areas": [
      "市场和传播"
     ]
@@ -490,7 +612,7 @@
  },
  {
   "company": "Labelbox",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -515,13 +637,25 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "Research",
+     "documentation"
+    ],
+    "skills": [
+     "AWS",
+     "SQL",
+     "LLM"
+    ],
+    "offer": [
+     "mentorship"
+    ],
     "areas": []
    }
   ]
  },
  {
   "company": "Instacart",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -546,6 +680,18 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "research",
+     "prototypes",
+     "testing"
+    ],
+    "skills": [
+     "SQL",
+     "Python"
+    ],
+    "offer": [
+     "Mentorship"
+    ],
     "areas": [
      "数据和 IT"
     ]
@@ -573,6 +719,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "LLM",
+     "LLMs",
+     "Python"
+    ],
+    "offer": [],
     "areas": [
      "数据和 IT"
     ]
@@ -600,13 +753,19 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Python",
+     "SQL"
+    ],
+    "offer": [],
     "areas": []
    }
   ]
  },
  {
   "company": "Pinterest",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": [
    {
     "geo": [],
@@ -631,6 +790,21 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "dashboards",
+     "presentations",
+     "reporting",
+     "research",
+     "documentation"
+    ],
+    "skills": [
+     "Excel",
+     "Google Sheets",
+     "SQL",
+     "Tableau",
+     "Power BI"
+    ],
+    "offer": [],
     "areas": [
      "销售和客服"
     ]
@@ -658,6 +832,14 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "Research"
+    ],
+    "skills": [
+     "Python",
+     "SQL"
+    ],
+    "offer": [],
     "areas": [
      "产品和设计"
     ]
@@ -666,32 +848,32 @@
  },
  {
   "company": "GitLab",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:38+00:00",
   "jobs": []
  },
  {
   "company": "Canonical",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Grafana Labs",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Remote",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Mozilla",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Bosch",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -723,6 +905,13 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "C++",
+     "Java",
+     "Python"
+    ],
+    "offer": [],
     "areas": []
    },
    {
@@ -755,6 +944,13 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "C++",
+     "Java",
+     "Python"
+    ],
+    "offer": [],
     "areas": []
    },
    {
@@ -789,6 +985,9 @@
     ],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -825,6 +1024,12 @@
     ],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Adobe XD",
+     "Figma"
+    ],
+    "offer": [],
     "areas": [
      "产品和设计"
     ]
@@ -861,6 +1066,9 @@
     ],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT"
     ]
@@ -895,6 +1103,9 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": []
    },
    {
@@ -927,6 +1138,15 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [
+     "Projektmanagement"
+    ],
+    "skills": [
+     "MS-Office",
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -961,42 +1181,12 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
-    "areas": [
-     "项目和运营"
-    ]
-   },
-   {
-    "geo": [
-     [
-      47.686,
-      13.1
-     ]
+    "tasks": [],
+    "skills": [
+     "MS-Office"
     ],
-    "addr": "Boschstraße 7, 5400 Hallein",
-    "id": "BoschGroup-744000163390435",
-    "title": "Praktikum Fertigungsprozessentwicklung & Technische IT (w/m/div.) ab Februar 2026",
-    "place": "Hallein",
-    "near": false,
-    "remote": false,
-    "open": false,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163390435-praktikum-fertigungsprozessentwicklung-technische-it-w-m-div-ab-februar-2026",
-    "api": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000163390435",
-    "posted": "2026-11-24",
-    "pay": {
-     "amount": "32.144",
-     "per": "year",
-     "base": "38,5"
-    },
-    "start": "Februar 2027",
-    "end": "",
-    "dur": "≥ 6",
-    "hrs": "",
-    "needs": "Sehr gute Deutsch- und Englischkenntnisse",
-    "time": [],
-    "kind": "实习",
-    "lang": "de",
+    "offer": [],
     "areas": [
-     "数据和 IT",
      "项目和运营"
     ]
    }
@@ -1004,7 +1194,7 @@
  },
  {
   "company": "Red Bull",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -1036,6 +1226,12 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "CRM",
+     "Excel"
+    ],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1070,6 +1266,11 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS Office"
+    ],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1104,6 +1305,11 @@
     "time": [],
     "kind": "实习",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS Office"
+    ],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1138,6 +1344,9 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "产品和设计"
@@ -1175,6 +1384,12 @@
     ],
     "kind": "学生工",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Confluence",
+     "Power BI"
+    ],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -1209,6 +1424,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Excel"
+    ],
+    "offer": [],
     "areas": [
      "财务和审计"
     ]
@@ -1243,6 +1463,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Figma"
+    ],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "财务和审计",
@@ -1279,6 +1504,15 @@
     "time": [],
     "kind": "学生工",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Jira",
+     "Microsoft 365",
+     "Excel",
+     "PowerPoint",
+     "Confluence"
+    ],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -1313,6 +1547,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "MS Office",
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "财务和审计",
      "项目和运营"
@@ -1348,6 +1589,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "MS Office",
+     "PowerPoint",
+     "Excel"
+    ],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -1384,6 +1632,9 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": []
    },
    {
@@ -1416,6 +1667,12 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "销售和客服"
     ]
@@ -1450,6 +1707,9 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1484,6 +1744,15 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Jira",
+     "Confluence",
+     "Microsoft 365",
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "项目和运营"
     ]
@@ -1518,6 +1787,13 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Microsoft Office",
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "销售和客服"
     ]
@@ -1552,6 +1828,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [
+     "Automation"
+    ],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT"
     ]
@@ -1586,6 +1867,15 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Confluence",
+     "SAP",
+     "Figma",
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "项目和运营"
@@ -1617,6 +1907,9 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "销售和客服"
     ]
@@ -1651,6 +1944,12 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "Excel",
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "销售和客服"
     ]
@@ -1685,6 +1984,9 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "产品和设计"
@@ -1720,6 +2022,11 @@
     "time": [],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS Office"
+    ],
+    "offer": [],
     "areas": [
      "市场和传播",
      "法律"
@@ -1755,6 +2062,11 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [
+     "PowerPoint"
+    ],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1789,6 +2101,9 @@
     "time": [],
     "kind": "实习",
     "lang": "en",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "数据和 IT",
      "项目和运营"
@@ -1824,6 +2139,9 @@
     "time": [],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1858,6 +2176,9 @@
     "time": [],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": [
      "市场和传播"
     ]
@@ -1866,7 +2187,7 @@
  },
  {
   "company": "Continental",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -1896,6 +2217,14 @@
     ],
     "kind": "实习",
     "lang": "de",
+    "tasks": [
+     "Buchhaltung"
+    ],
+    "skills": [
+     "MS Office",
+     "Excel"
+    ],
+    "offer": [],
     "areas": [
      "财务和审计"
     ]
@@ -1926,13 +2255,16 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [],
     "areas": []
    }
   ]
  },
  {
   "company": "SIXT",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -1966,6 +2298,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring",
+     "Weiterbildungsprogramm",
+     "Bonus"
+    ],
     "areas": []
    },
    {
@@ -1998,6 +2339,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "flexible Arbeitszeiten",
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2032,6 +2382,15 @@
     "time": [],
     "kind": "学生工",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2066,6 +2425,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "flexible Arbeitszeiten",
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2100,6 +2468,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2134,6 +2511,17 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenberatung"
+    ],
+    "skills": [],
+    "offer": [
+     "flexible Arbeitszeiten",
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2168,6 +2556,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "flexible Arbeitszeiten",
+     "Bonussystem",
+     "Rabatte",
+     "Essensgutschrift",
+     "Mentoring"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2176,32 +2573,32 @@
  },
  {
   "company": "Sportradar",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Eurofins",
-  "checked": "2026-12-31T15:51:53+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Delivery Hero",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "Accor",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "NielsenIQ",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "H&M",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -2233,6 +2630,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2271,6 +2676,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2305,6 +2718,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2339,6 +2760,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2375,6 +2804,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2409,6 +2846,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2447,6 +2892,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2481,6 +2934,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2517,6 +2978,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lager"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeiterrabatt",
+     "Bonusprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2525,12 +2994,12 @@
  },
  {
   "company": "AbbVie",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": []
  },
  {
   "company": "JYSK",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -2562,6 +3031,16 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Lagerverantwortung",
+     "Lagerordnung"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2599,6 +3078,11 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Teamevents"
+    ],
     "areas": []
    },
    {
@@ -2634,6 +3118,11 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Teamevents"
+    ],
     "areas": []
    },
    {
@@ -2670,6 +3159,11 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Teamevents"
+    ],
     "areas": []
    },
    {
@@ -2705,6 +3199,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "LAGERAUSHILFE"
+    ],
+    "skills": [],
+    "offer": [
+     "Teamevents"
+    ],
     "areas": []
    },
    {
@@ -2737,6 +3238,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2773,6 +3283,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2807,6 +3326,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2841,6 +3369,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2875,6 +3412,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2909,6 +3455,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2943,6 +3498,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -2977,6 +3541,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3011,6 +3584,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3047,6 +3629,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3081,6 +3672,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3115,6 +3715,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3149,6 +3758,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3183,6 +3801,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3219,6 +3846,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3255,6 +3891,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3289,6 +3934,15 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kundenservice"
+    ],
+    "skills": [],
+    "offer": [
+     "Bonus",
+     "Teamevents",
+     "Mitarbeiterrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -3327,13 +3981,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Teamevents"
+    ],
     "areas": []
    }
   ]
  },
  {
   "company": "Motel One",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:39+00:00",
   "jobs": [
    {
     "geo": [
@@ -3361,13 +4020,18 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Front Office"
+    ],
+    "skills": [],
+    "offer": [],
     "areas": []
    }
   ]
  },
  {
   "company": "Securitas",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:40+00:00",
   "jobs": [
    {
     "geo": [
@@ -3402,6 +4066,11 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3434,6 +4103,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3466,6 +4143,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3498,6 +4183,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3530,6 +4222,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3562,6 +4262,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3594,6 +4302,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3626,6 +4341,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3658,6 +4380,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3690,6 +4420,11 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3725,6 +4460,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3757,6 +4499,11 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3789,6 +4536,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3821,6 +4575,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3853,6 +4614,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3888,6 +4656,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3919,6 +4694,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -3945,6 +4727,12 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildung",
+     "flexible Arbeitszeiten"
+    ],
     "areas": [
      "市场和传播"
     ]
@@ -3978,6 +4766,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4009,6 +4804,11 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildung"
+    ],
     "areas": [
      "市场和传播"
     ]
@@ -4038,6 +4838,13 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4070,6 +4877,14 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4101,6 +4916,12 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "flexible Arbeitszeiten",
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": [
      "市场和传播"
     ]
@@ -4138,6 +4959,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4169,6 +4997,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein B"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4200,6 +5035,12 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildung",
+     "flexible Arbeitszeiten"
+    ],
     "areas": []
    },
    {
@@ -4231,6 +5072,13 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "Führerschein"
+    ],
+    "offer": [
+     "Weiterbildungsmöglichkeiten"
+    ],
     "areas": []
    },
    {
@@ -4263,6 +5111,11 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildung"
+    ],
     "areas": []
    },
    {
@@ -4295,13 +5148,18 @@
     "time": [],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [],
+    "offer": [
+     "Weiterbildung"
+    ],
     "areas": []
    }
   ]
  },
  {
   "company": "Lidl",
-  "checked": "2026-12-31T15:51:54+00:00",
+  "checked": "2027-01-01T03:01:40+00:00",
   "jobs": [
    {
     "geo": [
@@ -4335,6 +5193,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4371,6 +5241,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4404,6 +5286,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -4438,6 +5328,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4474,6 +5375,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4510,6 +5423,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4546,6 +5471,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4582,6 +5519,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4619,6 +5568,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4655,6 +5615,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4691,6 +5663,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4727,6 +5711,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4763,6 +5759,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4799,6 +5807,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4835,6 +5855,16 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Backwaren",
+     "Warenpräsentation",
+     "Regale"
+    ],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": []
    },
    {
@@ -4869,6 +5899,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4906,6 +5948,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4942,6 +5995,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -4978,6 +6043,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5014,6 +6091,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5050,6 +6138,16 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Backwaren",
+     "Warenpräsentation",
+     "Regale"
+    ],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": []
    },
    {
@@ -5084,6 +6182,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5120,6 +6230,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5156,6 +6278,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5189,6 +6323,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -5223,6 +6365,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5259,6 +6413,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5295,6 +6461,16 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Backwaren",
+     "Warenpräsentation",
+     "Regale"
+    ],
+    "skills": [],
+    "offer": [
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": []
    },
    {
@@ -5329,6 +6505,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5365,6 +6553,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5401,6 +6601,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5437,6 +6649,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5474,6 +6698,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5510,6 +6745,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5547,6 +6794,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5583,6 +6841,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5619,6 +6888,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5655,6 +6935,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5691,6 +6983,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5727,6 +7031,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5763,6 +7079,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5800,6 +7127,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5833,6 +7171,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -5867,6 +7213,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5900,6 +7258,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -5934,6 +7300,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -5970,6 +7347,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6006,6 +7394,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6042,6 +7442,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6078,6 +7490,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6114,6 +7538,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6150,6 +7586,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6186,6 +7634,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6222,6 +7682,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6258,6 +7730,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -6292,6 +7772,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6328,6 +7820,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6364,6 +7868,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6400,6 +7916,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -6434,6 +7958,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6470,6 +8006,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6506,6 +8054,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -6536,6 +8092,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [],
+    "skills": [
+     "MS-Office",
+     "Google Workspace"
+    ],
+    "offer": [
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
     "areas": []
    },
    {
@@ -6570,6 +8135,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6606,6 +8183,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6642,6 +8231,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6678,6 +8279,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6711,6 +8324,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -6745,6 +8366,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6781,6 +8413,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6817,6 +8461,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6853,6 +8509,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6889,6 +8557,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6925,6 +8605,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6961,6 +8653,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -6997,6 +8701,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7033,6 +8749,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -7065,6 +8789,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7099,6 +8832,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7135,6 +8877,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7171,6 +8925,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7204,6 +8970,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -7236,6 +9010,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7270,6 +9053,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7304,6 +9096,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7338,6 +9139,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7372,6 +9182,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7408,6 +9227,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -7439,6 +9266,16 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7473,6 +9310,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7507,6 +9353,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7541,6 +9396,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7574,6 +9438,14 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -7606,6 +9478,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7640,6 +9521,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7676,6 +9566,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7712,6 +9614,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7746,6 +9660,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7780,6 +9703,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7814,6 +9746,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7848,6 +9789,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7882,6 +9832,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7918,6 +9877,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7954,6 +9925,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -7988,39 +9971,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Warenverräumung"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
-   },
-   {
-    "geo": [
-     [
-      48.002,
-      13.845
-     ]
-    ],
-    "addr": "Gewerbegebiet 1, 4663 Laakirchen",
-    "id": "lidl-784759",
-    "title": "Sachbearbeitung Warengeschäft (w/m/d) 15-20 Std./Woche",
-    "place": "Laakirchen",
-    "near": false,
-    "remote": false,
-    "open": false,
-    "url": "https://karriere.lidl.at/positionen-bei-lidl-oesterreich/sachbearbeitung-warengeschaeft-w-m-d-15-20-std.-woche-laakirchen-784759",
-    "api": "",
-    "posted": "2026-12-30",
-    "pay": null,
-    "start": "",
-    "end": "",
-    "dur": "",
-    "hrs": "15–20",
-    "needs": "",
-    "time": [
-     "h20"
-    ],
-    "kind": "兼职",
-    "lang": "de",
-    "areas": []
    },
    {
     "geo": [
@@ -8054,6 +10016,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8087,6 +10061,15 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungskraft",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
    },
    {
@@ -8121,6 +10104,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8157,6 +10152,18 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8193,6 +10200,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8229,6 +10247,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8265,6 +10294,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8301,6 +10341,17 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
@@ -8337,7 +10388,102 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.002,
+      13.845
+     ]
+    ],
+    "addr": "Gewerbegebiet 1, 4663 Laakirchen",
+    "id": "lidl-784759",
+    "title": "Sachbearbeitung Warengeschäft (w/m/d) 15-20 Std./Woche",
+    "place": "Laakirchen",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://karriere.lidl.at/positionen-bei-lidl-oesterreich/sachbearbeitung-warengeschaeft-w-m-d-15-20-std.-woche-laakirchen-784759",
+    "api": "",
+    "posted": "2026-12-30",
+    "pay": null,
+    "start": "",
+    "end": "",
+    "dur": "",
+    "hrs": "15–20",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "tasks": [
+     "Vertrieb"
+    ],
+    "skills": [],
+    "offer": [
+     "Home Office",
+     "Weiterbildungsprogramm",
+     "Mitarbeitendenrabatt"
+    ],
+    "areas": []
+   },
+   {
+    "geo": [
+     [
+      48.247,
+      14.502
+     ]
+    ],
+    "addr": "Linzer Straße 71, 4310 Mauthausen",
+    "id": "lidl-785284",
+    "title": "Verkaufsmitarbeiter/in (w/m/d) 15-34 Std./Woche",
+    "place": "Mauthausen",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://karriere.lidl.at/positionen-bei-lidl-oesterreich/verkaufsmitarbeiter-in-w-m-d-15-34-std.-woche-mauthausen-785284",
+    "api": "",
+    "posted": "2026-12-31",
+    "pay": {
+     "amount": "1.277",
+     "per": "month",
+     "base": "20"
+    },
+    "start": "",
+    "end": "",
+    "dur": "",
+    "hrs": "15–34",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
+    "areas": [
+     "销售和客服"
+    ]
    },
    {
     "geo": [
@@ -8371,6 +10517,65 @@
     ],
     "kind": "兼职",
     "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm",
+     "Mitarbeiterrabatte"
+    ],
+    "areas": [
+     "销售和客服"
+    ]
+   },
+   {
+    "geo": [
+     [
+      47.278,
+      11.496
+     ]
+    ],
+    "addr": "Getznerstraße 2, 6060 Hall",
+    "id": "lidl-785169",
+    "title": "Verkaufsmitarbeiter/in (w/m/d) 20-24 Std./Woche",
+    "place": "Hall",
+    "near": false,
+    "remote": false,
+    "open": false,
+    "url": "https://karriere.lidl.at/positionen-bei-lidl-oesterreich/verkaufsmitarbeiter-in-w-m-d-20-24-std.-woche-hall-785169",
+    "api": "",
+    "posted": "2026-12-31",
+    "pay": {
+     "amount": "1.303",
+     "per": "month",
+     "base": "20"
+    },
+    "start": "",
+    "end": "",
+    "dur": "",
+    "hrs": "20–24",
+    "needs": "",
+    "time": [
+     "h20"
+    ],
+    "kind": "兼职",
+    "lang": "de",
+    "tasks": [
+     "Kassieren",
+     "Regale",
+     "Reinigungsarbeiten"
+    ],
+    "skills": [],
+    "offer": [
+     "Obst",
+     "Mitarbeitendenrabatt",
+     "Weiterbildungsprogramm"
+    ],
     "areas": [
      "销售和客服"
     ]
