@@ -18,6 +18,8 @@ COMPANIES = [  # 系统, 接口里的名字, 显示名
     ('sr', 'HMGroup', 'H&M'), ('sr', 'AbbVie', 'AbbVie'),
     # 门店、酒店、保安等普通兼职
     ('sr', 'JYSK', 'JYSK'), ('sr', 'MotelOne', 'Motel One'), ('sr', 'Securitas', 'Securitas'), ('ld', 'karriere.lidl.at', 'Lidl'),
+    # 远程工作网站，官方接口：https://himalayas.app/terms#api（标明来源，申请只能用它给的链接）
+    ('hi', 'himalayas.app', 'Himalayas'),
 ]
 AUSTRIA = re.compile(r'\b(vienna|wien|austria|österreich|graz|linz|salzburg|innsbruck|klagenfurt)\b', re.I)
 VIENNA = re.compile(r'\b(wien|vienna|wiener neudorf|schwechat|vösendorf|klosterneuburg|mödling|brunn am gebirge)\b', re.I)
@@ -207,11 +209,40 @@ def lidl(host, year):
     if not out: raise ValueError('no readable jobs')
     return out
 
+RISKY = re.compile(r'\b(crypto|forex|trad(er|ers|ing)|commission|dropship\w*|unpaid)\b', re.I)
+def remote_job(j, now):  # 远程网站上的一个职位；不适合学生、过期或看起来像炒币拉人的返回 None
+    places, kinds = j.get('locationRestrictions') or [], {'Intern': 'intern', 'Part Time': 'part_time'}
+    title = j['title'].strip()
+    if j['employmentType'] not in kinds or places and 'Austria' not in places or j['expiryDate'] < now: return
+    if RISKY.search(f"{title} {j['companyName']}") or NOT_FOR_STUDENTS.search(title) or not j['applicationLink'].startswith('https://himalayas.app/'): return
+    text = plain(j['description'])
+    if re.search(r'\bunpaid\b.{0,20}\bintern|\binternship\W{0,3}unpaid\b|\bno stipend\b', text, re.I): return
+    out = job('himalayas-' + j['guid'].split('/companies/')[1].replace('/jobs/', '-'), title, 'Remote', j['applicationLink'], '', datetime.fromtimestamp(j['pubDate'], timezone.utc).isoformat(), text, kinds[j['employmentType']])
+    lo, hi = j.get('minSalary'), j.get('maxSalary')
+    if lo and j.get('currency') and not (j['salaryPeriod'] == 'annual' and lo < 5000):  # 用网站给的薪资；“一年 14 欧”是它标错了周期，不显示
+        out['pay'] = {'text': f"{j['currency']} {lo:g}{f'–{hi:g}' if hi and hi != lo else ''} / {j['salaryPeriod']}"}
+    return {**out, 'company': j['companyName'], 'text': text, 'at': bool(places), 'open': not places, 'via': 'Himalayas'}
+
+def himalayas(host, year):
+    now, found = time.time(), {}
+    for q in ('employment_type=Intern', 'employment_type=Part+Time&seniority=Entry-level'):
+        for page in range(1, 6):
+            d = get(f'https://{host}/jobs/api/search?country=AT&ai_training=hide&sort=recent&page={page}&{q}')
+            for j in d['jobs']:
+                o = remote_job(j, now)
+                # 有的公司同一份工作发几十遍，每家最多留 3 个
+                same = [x['title'] for x in found.values() if o and x['company'] == o['company']]
+                if o and len(same) < 3 and o['title'] not in same: found[o['id']] = o
+            if len(d['jobs']) < 20: break
+            time.sleep(1)
+    if not found: raise ValueError('empty list')
+    return list(found.values())
+
 def company(c):
     system, slug, name = c
     now = datetime.now(timezone.utc)
     try:
-        jobs = {'gh': greenhouse, 'sr': smartrecruiters, 'ld': lidl}[system](slug, now.year)
+        jobs = {'gh': greenhouse, 'sr': smartrecruiters, 'ld': lidl, 'hi': himalayas}[system](slug, now.year)
         for j in jobs: assert j['url'].startswith('https://'), j['id']
         return {'company': name, 'checked': now.isoformat(timespec='seconds'), 'jobs': jobs}
     except Exception as e:
@@ -222,6 +253,12 @@ def merge(old, new):
     return [n or before[c[2]] for c, n in zip(COMPANIES, new) if n or c[2] in before]
 
 def selftest():
+    h = {'title': 'Werkstudent Sales', 'employmentType': 'Intern', 'companyName': 'X', 'applicationLink': 'https://himalayas.app/companies/x/jobs/a?utm_source=api', 'guid': 'https://himalayas.app/companies/x/jobs/a', 'description': '<p>Wir suchen dich und mehr</p>', 'pubDate': 1, 'expiryDate': 9, 'minSalary': 19, 'maxSalary': 19, 'salaryPeriod': 'hourly', 'currency': 'EUR', 'locationRestrictions': ['Austria', 'Germany']}
+    r = remote_job(h, 5)
+    assert (r['id'], r['remote'], r['at'], r['open'], r['kind'], r['pay']) == ('himalayas-x-a', True, True, False, '学生工', {'text': 'EUR 19 / hourly'}), r
+    assert remote_job({**h, 'locationRestrictions': []}, 5)['open']
+    assert not remote_job({**h, 'salaryPeriod': 'annual'}, 5)['pay']
+    for bad in ({'locationRestrictions': ['Germany']}, {'expiryDate': 4}, {'title': 'Part-Time Traders'}, {'title': 'Unpaid Intern'}, {'description': 'This is an unpaid internship.'}, {'employmentType': 'Full Time'}, {'applicationLink': 'javascript:x'}): assert not remote_job({**h, **bad}, 5), bad
     global get
     real, page = get, '<script type="application/ld+json">{"@type":"JobPosting","title":"Verkauf","description":"x","jobLocation":{"address":{"addressLocality":"Wien"}}}</script>'
     def get(u, raw=False):
